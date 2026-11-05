@@ -1,0 +1,2484 @@
+MOXTVersion: 62
+DedaultScale: 1.000000
+PlaySpeed: 1.000000
+DefaultAlpha: 1.000000
+Raytrace: 0
+FaceToViewer: 0
+FadeByDist: 0
+FadeStart: 0.000000
+FadeEnd: 0.000000
+Vec: -0.365148, -0.380852, -0.154623
+Vec: 0.196813, 0.305175, 0.344404
+UseAABB: 1
+ShakeCam: 0
+NoChangeDir: 0
+2DRender: 0
+2DBackLayer: 0
+GFXELEMENTCOUNT: 24
+GFXELEMENTID: 123
+Name: Unnamed26
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: Í¼°¸\Áù±ßÐÎ3À¶É«.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+Quota: 16
+ParticleWidth: 0.010000
+ParticleHeight: 0.010000
+3DParticle: 0
+Facing: 0
+ScaleNoOff: 0
+NoScale: 0
+NoScale: 0
+OrgPt: 0.500000
+OrgPt: 0.500000
+EmissionRate: 16.000000
+Angle: 0.000000
+Speed: 0.000000
+ParAcc: 0.000000
+AccDir: 0.000000, 0.000000, -1.000000
+Acc: 0.000000
+TTL: 1.200000
+ColorMin: -3789313
+ColorMax: -1
+ScaleMin: 0.200000
+ScaleMax: 0.600000
+RotMin: 0.000000
+RotMax: 6.283185
+IsSurface: 0
+IsBind: 0
+IsDrag: 0
+DragPow: 1.000000
+ParIniDir: 0.000000, 0.000000, 0.000000
+AreaSize: 0.000000, 0.000000, 0.000000
+AffectorCount: 3
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: -1
+Count: 2
+Color: -7558657
+TimeSpan: 500.000000
+Color: 16773180
+TimeSpan: 200.000000
+CtrlType: 109
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 2.500000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 6.283185
+Acc: 0.000000
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 1000
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 12
+Pos: -0.023739, -0.327637, 0.051010
+Pos: 0.013545, -0.316424, 0.037278
+Pos: 0.063330, -0.294596, 0.059996
+Pos: 0.115278, -0.291556, 0.043434
+Pos: 0.145057, -0.307984, -0.015074
+Pos: 0.101301, -0.327309, -0.081292
+Pos: 0.013022, -0.326284, -0.110981
+Pos: -0.144608, -0.275926, -0.063479
+Pos: -0.261435, -0.185338, 0.060194
+Pos: -0.264383, -0.025218, 0.220378
+Pos: -0.134101, 0.168934, 0.299969
+Pos: 0.001723, 0.283962, 0.151181
+InterpolateMode: 0
+TimeSpan: 1300
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.200000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+GFXELEMENTID: 110
+Name: Unnamed27
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: ¹ì¼£\trail0333.dds
+BindEle: 
+ZEnable: 0
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+OrgPos1: 0.050000, 0.050000, 0.050000
+OrgPos2: -0.050000, -0.050000, -0.050000
+EnableMat: 0
+EnableOrgPos1: 0
+EnableOrgPos2: 0
+SegLife: 2000
+Bind: 1
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 600
+Position: 0.010000, -1.703628, 0.000000
+Color: -65536
+Scale: 1.000000
+Direction: 0.000000, 0.000000, -0.130526, 0.991445
+Rad_2D: 0.000000
+CtrlMethodCount: 4
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, -1.703628, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: 3.490659
+Acc: 0.000000
+CtrlType: 111
+StartTime: 0.000000
+EndTime: -1.000000
+Scale: 0.200000
+Count: 3
+Scale: 0.500000
+TimeSpan: 400.000000
+Scale: 0.600000
+TimeSpan: 200.000000
+Scale: 0.000000
+TimeSpan: 200.000000
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 12
+Pos: -0.023739, -0.327637, 0.051010
+Pos: 0.013545, -0.316424, 0.037278
+Pos: 0.063330, -0.294596, 0.059996
+Pos: 0.115278, -0.291556, 0.043434
+Pos: 0.145057, -0.307984, -0.015074
+Pos: 0.101301, -0.327309, -0.081292
+Pos: 0.013022, -0.326284, -0.110981
+Pos: -0.144608, -0.275926, -0.063479
+Pos: -0.261435, -0.185338, 0.060194
+Pos: -0.264383, -0.025218, 0.220378
+Pos: -0.134101, 0.168934, 0.299969
+Pos: 0.001723, 0.283962, 0.151181
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 3
+Color: -1596991490
+TimeSpan: 200.000000
+Color: -1599487492
+TimeSpan: 200.000000
+Color: 14081278
+TimeSpan: 200.000000
+InterpolateMode: 0
+TimeSpan: 1700
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+GFXELEMENTID: 110
+Name: sd
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: ¹ì¼£\trail0333.dds
+BindEle: 
+ZEnable: 0
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+OrgPos1: 0.003000, 0.003000, 0.003000
+OrgPos2: -0.003000, -0.003000, -0.003000
+EnableMat: 0
+EnableOrgPos1: 0
+EnableOrgPos2: 0
+SegLife: 2000
+Bind: 1
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 600
+Position: 0.010000, -1.703628, 0.000000
+Color: -65536
+Scale: 1.000000
+Direction: 0.000000, 0.000000, -0.130526, 0.991445
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, -1.703628, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: 3.490659
+Acc: 0.000000
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 12
+Pos: -0.023739, -0.327637, 0.051010
+Pos: 0.013545, -0.316424, 0.037278
+Pos: 0.063330, -0.294596, 0.059996
+Pos: 0.115278, -0.291556, 0.043434
+Pos: 0.145057, -0.307984, -0.015074
+Pos: 0.101301, -0.327309, -0.081292
+Pos: 0.013022, -0.326284, -0.110981
+Pos: -0.144608, -0.275926, -0.063479
+Pos: -0.261435, -0.185338, 0.060194
+Pos: -0.264383, -0.025218, 0.220378
+Pos: -0.134101, 0.168934, 0.299969
+Pos: 0.001723, 0.283962, 0.151181
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 3
+Color: -931094529
+TimeSpan: 200.000000
+Color: -930305537
+TimeSpan: 200.000000
+Color: 16568063
+TimeSpan: 200.000000
+InterpolateMode: 0
+TimeSpan: 1700
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+GFXELEMENTID: 123
+Name: Unnamed53
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: Í¼°¸\Áù±ßÐÎ3À¶É«.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+Quota: 16
+ParticleWidth: 0.010000
+ParticleHeight: 0.010000
+3DParticle: 0
+Facing: 0
+ScaleNoOff: 0
+NoScale: 0
+NoScale: 0
+OrgPt: 0.500000
+OrgPt: 0.500000
+EmissionRate: 16.000000
+Angle: 0.000000
+Speed: 0.000000
+ParAcc: 0.000000
+AccDir: 0.000000, 0.000000, -1.000000
+Acc: 0.000000
+TTL: 1.200000
+ColorMin: -3789313
+ColorMax: -1
+ScaleMin: 0.200000
+ScaleMax: 0.600000
+RotMin: 0.000000
+RotMax: 6.283185
+IsSurface: 0
+IsBind: 0
+IsDrag: 0
+DragPow: 1.000000
+ParIniDir: 0.000000, 0.000000, 0.000000
+AreaSize: 0.000000, 0.000000, 0.000000
+AffectorCount: 3
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: -1
+Count: 2
+Color: -7558657
+TimeSpan: 500.000000
+Color: 16773180
+TimeSpan: 200.000000
+CtrlType: 109
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 2.500000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 6.283185
+Acc: 0.000000
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 1000
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 12
+Pos: -0.023739, -0.327637, 0.051010
+Pos: 0.013545, -0.292424, 0.045139
+Pos: 0.064994, -0.278591, 0.079987
+Pos: 0.159274, -0.295528, 0.065415
+Pos: 0.204978, -0.303742, -0.017146
+Pos: 0.149307, -0.318878, -0.077227
+Pos: 0.013022, -0.313710, -0.116978
+Pos: -0.158601, -0.281757, -0.111473
+Pos: -0.311485, -0.203315, 0.016194
+Pos: -0.314308, -0.128914, 0.208312
+Pos: -0.188012, -0.030248, 0.312633
+Pos: 0.049034, 0.056778, 0.316566
+InterpolateMode: 0
+TimeSpan: 1300
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.200000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+GFXELEMENTID: 110
+Name: Unnamed54
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: ¹ì¼£\trail0333.dds
+BindEle: 
+ZEnable: 0
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+OrgPos1: 0.050000, 0.050000, 0.050000
+OrgPos2: -0.050000, -0.050000, -0.050000
+EnableMat: 0
+EnableOrgPos1: 0
+EnableOrgPos2: 0
+SegLife: 2000
+Bind: 1
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 600
+Position: 0.010000, -1.703628, 0.000000
+Color: -65536
+Scale: 1.000000
+Direction: 0.000000, 0.000000, -0.130526, 0.991445
+Rad_2D: 0.000000
+CtrlMethodCount: 4
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, -1.703628, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: 2.443461
+Acc: 0.000000
+CtrlType: 111
+StartTime: 0.000000
+EndTime: -1.000000
+Scale: 0.200000
+Count: 3
+Scale: 0.400000
+TimeSpan: 400.000000
+Scale: 0.500000
+TimeSpan: 200.000000
+Scale: 0.000000
+TimeSpan: 200.000000
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 12
+Pos: -0.023739, -0.327637, 0.051010
+Pos: 0.013545, -0.292424, 0.045139
+Pos: 0.064994, -0.278591, 0.079987
+Pos: 0.159274, -0.295528, 0.065415
+Pos: 0.204978, -0.303742, -0.017146
+Pos: 0.149307, -0.318878, -0.077227
+Pos: 0.013022, -0.313710, -0.116978
+Pos: -0.158601, -0.281757, -0.111473
+Pos: -0.311485, -0.203315, 0.016194
+Pos: -0.314308, -0.128914, 0.208312
+Pos: -0.188012, -0.030248, 0.312633
+Pos: 0.049034, 0.056778, 0.316566
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 3
+Color: -1596991490
+TimeSpan: 200.000000
+Color: -1599487492
+TimeSpan: 200.000000
+Color: 14081278
+TimeSpan: 200.000000
+InterpolateMode: 0
+TimeSpan: 1700
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+GFXELEMENTID: 110
+Name: Unnamed55
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: ¹ì¼£\trail0333.dds
+BindEle: 
+ZEnable: 0
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+OrgPos1: 0.003000, 0.003000, 0.003000
+OrgPos2: -0.003000, -0.003000, -0.003000
+EnableMat: 0
+EnableOrgPos1: 0
+EnableOrgPos2: 0
+SegLife: 2000
+Bind: 1
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 600
+Position: 0.010000, -1.703628, 0.000000
+Color: -65536
+Scale: 1.000000
+Direction: 0.000000, 0.000000, -0.130526, 0.991445
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, -1.703628, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: 2.443461
+Acc: 0.000000
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 12
+Pos: -0.023739, -0.327637, 0.051010
+Pos: 0.013545, -0.292424, 0.045139
+Pos: 0.064994, -0.278591, 0.079987
+Pos: 0.159274, -0.295528, 0.065415
+Pos: 0.204978, -0.303742, -0.017146
+Pos: 0.149307, -0.318878, -0.077227
+Pos: 0.013022, -0.313710, -0.116978
+Pos: -0.158601, -0.281757, -0.111473
+Pos: -0.311485, -0.203315, 0.016194
+Pos: -0.314308, -0.128914, 0.208312
+Pos: -0.188012, -0.030248, 0.312633
+Pos: 0.049034, 0.056778, 0.316566
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 3
+Color: -931094529
+TimeSpan: 200.000000
+Color: -930305537
+TimeSpan: 200.000000
+Color: 16568063
+TimeSpan: 200.000000
+InterpolateMode: 0
+TimeSpan: 1700
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+GFXELEMENTID: 123
+Name: Unnamed57
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: Í¼°¸\Áù±ßÐÎ3À¶É«.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+Quota: 16
+ParticleWidth: 0.010000
+ParticleHeight: 0.010000
+3DParticle: 0
+Facing: 0
+ScaleNoOff: 0
+NoScale: 0
+NoScale: 0
+OrgPt: 0.500000
+OrgPt: 0.500000
+EmissionRate: 16.000000
+Angle: 0.000000
+Speed: 0.000000
+ParAcc: 0.000000
+AccDir: 0.000000, 0.000000, -1.000000
+Acc: 0.000000
+TTL: 1.200000
+ColorMin: -3789313
+ColorMax: -1
+ScaleMin: 0.200000
+ScaleMax: 0.600000
+RotMin: 0.000000
+RotMax: 6.283185
+IsSurface: 0
+IsBind: 0
+IsDrag: 0
+DragPow: 1.000000
+ParIniDir: 0.000000, 0.000000, 0.000000
+AreaSize: 0.000000, 0.000000, 0.000000
+AffectorCount: 3
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: -1
+Count: 2
+Color: -7558657
+TimeSpan: 500.000000
+Color: 16773180
+TimeSpan: 200.000000
+CtrlType: 109
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 2.500000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 6.283185
+Acc: 0.000000
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 1000
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 7
+Pos: 0.013545, -0.312423, 0.045139
+Pos: 0.064994, -0.282569, 0.028776
+Pos: 0.072891, -0.237826, -0.039144
+Pos: 0.013022, -0.217883, -0.090728
+Pos: -0.112627, -0.235703, -0.067473
+Pos: -0.207408, -0.253347, 0.072041
+Pos: -0.194386, -0.218681, 0.238303
+InterpolateMode: 0
+TimeSpan: 1300
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.200000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+GFXELEMENTID: 110
+Name: Unnamed58
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: ¹ì¼£\trail0333.dds
+BindEle: 
+ZEnable: 0
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+OrgPos1: 0.050000, 0.050000, 0.050000
+OrgPos2: -0.050000, -0.050000, -0.050000
+EnableMat: 0
+EnableOrgPos1: 0
+EnableOrgPos2: 0
+SegLife: 2000
+Bind: 1
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 600
+Position: 0.010000, -1.703628, 0.000000
+Color: -65536
+Scale: 1.000000
+Direction: 0.000000, 0.000000, -0.130526, 0.991445
+Rad_2D: 0.000000
+CtrlMethodCount: 4
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, -1.703628, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: 2.443461
+Acc: 0.000000
+CtrlType: 111
+StartTime: 0.000000
+EndTime: -1.000000
+Scale: 0.200000
+Count: 3
+Scale: 0.400000
+TimeSpan: 400.000000
+Scale: 0.500000
+TimeSpan: 200.000000
+Scale: 0.000000
+TimeSpan: 200.000000
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 7
+Pos: 0.013545, -0.312423, 0.045139
+Pos: 0.064994, -0.282569, 0.028776
+Pos: 0.072891, -0.237826, -0.039144
+Pos: 0.013022, -0.217883, -0.090728
+Pos: -0.112627, -0.235703, -0.067473
+Pos: -0.207408, -0.253347, 0.072041
+Pos: -0.194386, -0.218681, 0.238303
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 3
+Color: -1596991490
+TimeSpan: 200.000000
+Color: -1599487492
+TimeSpan: 200.000000
+Color: 14081278
+TimeSpan: 200.000000
+InterpolateMode: 0
+TimeSpan: 1700
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+GFXELEMENTID: 110
+Name: Unnamed59
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: ¹ì¼£\trail0333.dds
+BindEle: 
+ZEnable: 0
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+OrgPos1: 0.003000, 0.003000, 0.003000
+OrgPos2: -0.003000, -0.003000, -0.003000
+EnableMat: 0
+EnableOrgPos1: 0
+EnableOrgPos2: 0
+SegLife: 2000
+Bind: 1
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 600
+Position: 0.010000, -1.703628, 0.000000
+Color: -65536
+Scale: 1.000000
+Direction: 0.000000, 0.000000, -0.130526, 0.991445
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, -1.703628, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: 2.443461
+Acc: 0.000000
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 7
+Pos: 0.013545, -0.312423, 0.045139
+Pos: 0.064994, -0.282569, 0.028776
+Pos: 0.072891, -0.237826, -0.039144
+Pos: 0.013022, -0.217883, -0.090728
+Pos: -0.112627, -0.235703, -0.067473
+Pos: -0.207408, -0.253347, 0.072041
+Pos: -0.194386, -0.218681, 0.238303
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 3
+Color: -931094529
+TimeSpan: 200.000000
+Color: -930305537
+TimeSpan: 200.000000
+Color: 16568063
+TimeSpan: 200.000000
+InterpolateMode: 0
+TimeSpan: 1700
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+GFXELEMENTID: 123
+Name: Unnamed60
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: Í¼°¸\Áù±ßÐÎ3À¶É«.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+Quota: 16
+ParticleWidth: 0.010000
+ParticleHeight: 0.010000
+3DParticle: 0
+Facing: 0
+ScaleNoOff: 0
+NoScale: 0
+NoScale: 0
+OrgPt: 0.500000
+OrgPt: 0.500000
+EmissionRate: 16.000000
+Angle: 0.000000
+Speed: 0.000000
+ParAcc: 0.000000
+AccDir: 0.000000, 0.000000, -1.000000
+Acc: 0.000000
+TTL: 1.200000
+ColorMin: -3789313
+ColorMax: -1
+ScaleMin: 0.200000
+ScaleMax: 0.600000
+RotMin: 0.000000
+RotMax: 6.283185
+IsSurface: 0
+IsBind: 0
+IsDrag: 0
+DragPow: 1.000000
+ParIniDir: 0.000000, 0.000000, 0.000000
+AreaSize: 0.000000, 0.000000, 0.000000
+AffectorCount: 3
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: -1
+Count: 2
+Color: -7558657
+TimeSpan: 500.000000
+Color: 16773180
+TimeSpan: 200.000000
+CtrlType: 109
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 2.500000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 6.283185
+Acc: 0.000000
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 1000
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 7
+Pos: 0.013545, -0.330425, 0.045139
+Pos: 0.086989, -0.310570, 0.026776
+Pos: 0.094881, -0.295957, -0.049178
+Pos: 0.011017, -0.277881, -0.092795
+Pos: -0.096538, -0.259713, -0.049471
+Pos: -0.155878, -0.219580, 0.094047
+Pos: -0.114376, -0.178902, 0.238303
+InterpolateMode: 0
+TimeSpan: 1300
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.200000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+GFXELEMENTID: 110
+Name: Unnamed61
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: ¹ì¼£\trail0333.dds
+BindEle: 
+ZEnable: 0
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+OrgPos1: 0.050000, 0.050000, 0.050000
+OrgPos2: -0.050000, -0.050000, -0.050000
+EnableMat: 0
+EnableOrgPos1: 0
+EnableOrgPos2: 0
+SegLife: 2000
+Bind: 1
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 600
+Position: 0.010000, -1.703628, 0.000000
+Color: -65536
+Scale: 1.000000
+Direction: 0.000000, 0.000000, -0.130526, 0.991445
+Rad_2D: 0.000000
+CtrlMethodCount: 4
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, -1.703628, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: 2.443461
+Acc: 0.000000
+CtrlType: 111
+StartTime: 0.000000
+EndTime: -1.000000
+Scale: 0.200000
+Count: 3
+Scale: 0.400000
+TimeSpan: 400.000000
+Scale: 0.500000
+TimeSpan: 200.000000
+Scale: 0.000000
+TimeSpan: 200.000000
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 7
+Pos: 0.013545, -0.330425, 0.045139
+Pos: 0.086989, -0.310570, 0.026776
+Pos: 0.094881, -0.295957, -0.049178
+Pos: 0.011017, -0.277881, -0.092795
+Pos: -0.096538, -0.259713, -0.049471
+Pos: -0.155878, -0.219580, 0.094047
+Pos: -0.114376, -0.178902, 0.238303
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 3
+Color: -1596991490
+TimeSpan: 200.000000
+Color: -1599487492
+TimeSpan: 200.000000
+Color: 14081278
+TimeSpan: 200.000000
+InterpolateMode: 0
+TimeSpan: 1700
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+GFXELEMENTID: 110
+Name: dfsd
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: ¹ì¼£\trail0333.dds
+BindEle: 
+ZEnable: 0
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+OrgPos1: 0.003000, 0.003000, 0.003000
+OrgPos2: -0.003000, -0.003000, -0.003000
+EnableMat: 0
+EnableOrgPos1: 0
+EnableOrgPos2: 0
+SegLife: 2000
+Bind: 1
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 600
+Position: 0.010000, -1.703628, 0.000000
+Color: -65536
+Scale: 1.000000
+Direction: 0.000000, 0.000000, -0.130526, 0.991445
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, -1.703628, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: 2.443461
+Acc: 0.000000
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 7
+Pos: 0.013545, -0.330425, 0.045139
+Pos: 0.086989, -0.310570, 0.026776
+Pos: 0.094881, -0.295957, -0.049178
+Pos: 0.011017, -0.277881, -0.092795
+Pos: -0.096538, -0.259713, -0.049471
+Pos: -0.155878, -0.219580, 0.094047
+Pos: -0.114376, -0.178902, 0.238303
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 3
+Color: -931094529
+TimeSpan: 200.000000
+Color: -930305537
+TimeSpan: 200.000000
+Color: 16568063
+TimeSpan: 200.000000
+InterpolateMode: 0
+TimeSpan: 1700
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+GFXELEMENTID: 123
+Name: Unnamed63
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: Í¼°¸\Áù±ßÐÎ3À¶É«.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+Quota: 16
+ParticleWidth: 0.010000
+ParticleHeight: 0.010000
+3DParticle: 0
+Facing: 0
+ScaleNoOff: 0
+NoScale: 0
+NoScale: 0
+OrgPt: 0.500000
+OrgPt: 0.500000
+EmissionRate: 16.000000
+Angle: 0.000000
+Speed: 0.000000
+ParAcc: 0.000000
+AccDir: 0.000000, 0.000000, -1.000000
+Acc: 0.000000
+TTL: 1.200000
+ColorMin: -3789313
+ColorMax: -1
+ScaleMin: 0.200000
+ScaleMax: 0.600000
+RotMin: 0.000000
+RotMax: 6.283185
+IsSurface: 0
+IsBind: 0
+IsDrag: 0
+DragPow: 1.000000
+ParIniDir: 0.000000, 0.000000, 0.000000
+AreaSize: 0.000000, 0.000000, 0.000000
+AffectorCount: 3
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: -1
+Count: 2
+Color: -7558657
+TimeSpan: 500.000000
+Color: 16773180
+TimeSpan: 200.000000
+CtrlType: 109
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 2.500000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 6.283185
+Acc: 0.000000
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 1000
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 11
+Pos: -0.023739, -0.341631, 0.051010
+Pos: 0.007545, -0.298383, 0.069139
+Pos: 0.086994, -0.258592, 0.067987
+Pos: 0.137274, -0.259557, 0.017415
+Pos: 0.121307, -0.296850, -0.071227
+Pos: -0.010978, -0.333712, -0.116978
+Pos: -0.134601, -0.345803, -0.055473
+Pos: -0.191489, -0.313550, 0.056194
+Pos: -0.184319, -0.223177, 0.168312
+Pos: -0.090035, -0.106397, 0.266633
+Pos: 0.081034, -0.012154, 0.288570
+InterpolateMode: 0
+TimeSpan: 1300
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.200000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+GFXELEMENTID: 110
+Name: Unnamed64
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: ¹ì¼£\trail0333.dds
+BindEle: 
+ZEnable: 0
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+OrgPos1: 0.050000, 0.050000, 0.050000
+OrgPos2: -0.050000, -0.050000, -0.050000
+EnableMat: 0
+EnableOrgPos1: 0
+EnableOrgPos2: 0
+SegLife: 2000
+Bind: 1
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 600
+Position: 0.010000, -1.693572, 0.000000
+Color: -65536
+Scale: 1.000000
+Direction: -0.014323, -0.108796, -0.129738, 0.985457
+Rad_2D: 0.000000
+CtrlMethodCount: 4
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, -1.703628, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: 2.443461
+Acc: 0.000000
+CtrlType: 111
+StartTime: 0.000000
+EndTime: -1.000000
+Scale: 0.200000
+Count: 3
+Scale: 0.400000
+TimeSpan: 400.000000
+Scale: 0.500000
+TimeSpan: 200.000000
+Scale: 0.000000
+TimeSpan: 200.000000
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 11
+Pos: -0.023739, -0.331575, 0.051010
+Pos: 0.007545, -0.288327, 0.069139
+Pos: 0.086994, -0.248536, 0.067987
+Pos: 0.137274, -0.249501, 0.017415
+Pos: 0.121307, -0.286794, -0.071227
+Pos: -0.010978, -0.323656, -0.116978
+Pos: -0.134601, -0.335747, -0.055473
+Pos: -0.191489, -0.303494, 0.056194
+Pos: -0.184319, -0.213121, 0.168312
+Pos: -0.090035, -0.096341, 0.266633
+Pos: 0.081034, -0.002098, 0.288570
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 3
+Color: -1596991490
+TimeSpan: 200.000000
+Color: -1599487492
+TimeSpan: 200.000000
+Color: 14081278
+TimeSpan: 200.000000
+InterpolateMode: 0
+TimeSpan: 1700
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+GFXELEMENTID: 110
+Name: Unnamed62
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: ¹ì¼£\trail0333.dds
+BindEle: 
+ZEnable: 0
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+OrgPos1: 0.003000, 0.003000, 0.003000
+OrgPos2: -0.003000, -0.003000, -0.003000
+EnableMat: 0
+EnableOrgPos1: 0
+EnableOrgPos2: 0
+SegLife: 2000
+Bind: 1
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 600
+Position: 0.010000, -1.671596, 0.000000
+Color: -65536
+Scale: 1.000000
+Direction: -0.014323, -0.108796, -0.129738, 0.985457
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, -1.703628, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: 2.443461
+Acc: 0.000000
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 11
+Pos: -0.023739, -0.333662, 0.051010
+Pos: 0.007545, -0.290414, 0.069139
+Pos: 0.086994, -0.250623, 0.067987
+Pos: 0.137274, -0.251588, 0.017415
+Pos: 0.121307, -0.288881, -0.071227
+Pos: -0.010978, -0.325743, -0.116978
+Pos: -0.134601, -0.337834, -0.055473
+Pos: -0.191489, -0.305581, 0.056194
+Pos: -0.184319, -0.215207, 0.168312
+Pos: -0.090035, -0.098427, 0.266633
+Pos: 0.081034, -0.004184, 0.288570
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 3
+Color: -931094529
+TimeSpan: 200.000000
+Color: -930305537
+TimeSpan: 200.000000
+Color: 16568063
+TimeSpan: 200.000000
+InterpolateMode: 0
+TimeSpan: 1700
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+GFXELEMENTID: 123
+Name: Unnamed4
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: Í¼°¸\Áù±ßÐÎ3À¶É«.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+Quota: 16
+ParticleWidth: 0.010000
+ParticleHeight: 0.010000
+3DParticle: 0
+Facing: 0
+ScaleNoOff: 0
+NoScale: 0
+NoScale: 0
+OrgPt: 0.500000
+OrgPt: 0.500000
+EmissionRate: 16.000000
+Angle: 0.000000
+Speed: 0.000000
+ParAcc: 0.000000
+AccDir: 0.000000, 0.000000, -1.000000
+Acc: 0.000000
+TTL: 1.200000
+ColorMin: -3789313
+ColorMax: -1
+ScaleMin: 0.200000
+ScaleMax: 0.600000
+RotMin: 0.000000
+RotMax: 6.283185
+IsSurface: 0
+IsBind: 0
+IsDrag: 0
+DragPow: 1.000000
+ParIniDir: 0.000000, 0.000000, 0.000000
+AreaSize: 0.000000, 0.000000, 0.000000
+AffectorCount: 3
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: -1
+Count: 2
+Color: -7558657
+TimeSpan: 500.000000
+Color: 16773180
+TimeSpan: 200.000000
+CtrlType: 109
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 2.500000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 6.283185
+Acc: 0.000000
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 1000
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 7
+Pos: 0.013545, -0.312423, 0.045139
+Pos: 0.084994, -0.286572, 0.018776
+Pos: 0.084891, -0.245835, -0.077115
+Pos: 0.013022, -0.235896, -0.132696
+Pos: -0.116627, -0.261806, -0.101445
+Pos: -0.249409, -0.329499, 0.072041
+Pos: -0.182386, -0.353374, 0.306303
+InterpolateMode: 0
+TimeSpan: 1300
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.200000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+GFXELEMENTID: 110
+Name: Unnamed5
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: ¹ì¼£\trail0333.dds
+BindEle: 
+ZEnable: 0
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+OrgPos1: 0.050000, 0.050000, 0.050000
+OrgPos2: -0.050000, -0.050000, -0.050000
+EnableMat: 0
+EnableOrgPos1: 0
+EnableOrgPos2: 0
+SegLife: 2000
+Bind: 1
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 600
+Position: 0.010000, -1.703628, 0.000000
+Color: -65536
+Scale: 1.000000
+Direction: 0.000000, 0.000000, -0.130526, 0.991445
+Rad_2D: 0.000000
+CtrlMethodCount: 4
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, -1.703628, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: 2.443461
+Acc: 0.000000
+CtrlType: 111
+StartTime: 0.000000
+EndTime: -1.000000
+Scale: 0.200000
+Count: 3
+Scale: 0.400000
+TimeSpan: 400.000000
+Scale: 0.500000
+TimeSpan: 200.000000
+Scale: 0.000000
+TimeSpan: 200.000000
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 7
+Pos: 0.013545, -0.312423, 0.045139
+Pos: 0.084994, -0.286572, 0.018776
+Pos: 0.084891, -0.245835, -0.077115
+Pos: 0.013022, -0.235896, -0.132696
+Pos: -0.116627, -0.261806, -0.101445
+Pos: -0.249409, -0.329499, 0.072041
+Pos: -0.182386, -0.353374, 0.306303
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 3
+Color: -1596991490
+TimeSpan: 200.000000
+Color: -1599487492
+TimeSpan: 200.000000
+Color: 14081278
+TimeSpan: 200.000000
+InterpolateMode: 0
+TimeSpan: 1700
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+GFXELEMENTID: 110
+Name: Unnamed6
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: ¹ì¼£\trail0333.dds
+BindEle: 
+ZEnable: 0
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+OrgPos1: 0.003000, 0.003000, 0.003000
+OrgPos2: -0.003000, -0.003000, -0.003000
+EnableMat: 0
+EnableOrgPos1: 0
+EnableOrgPos2: 0
+SegLife: 2000
+Bind: 1
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 600
+Position: 0.010000, -1.703628, 0.000000
+Color: -65536
+Scale: 1.000000
+Direction: 0.000000, 0.000000, -0.130526, 0.991445
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, -1.703628, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: 2.443461
+Acc: 0.000000
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 7
+Pos: 0.013545, -0.312423, 0.045139
+Pos: 0.084994, -0.286572, 0.018776
+Pos: 0.084891, -0.245835, -0.077115
+Pos: 0.013022, -0.235896, -0.132696
+Pos: -0.116627, -0.261806, -0.101445
+Pos: -0.249409, -0.329499, 0.072041
+Pos: -0.182386, -0.353374, 0.306303
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 3
+Color: -931094529
+TimeSpan: 200.000000
+Color: -930305537
+TimeSpan: 200.000000
+Color: 16568063
+TimeSpan: 200.000000
+InterpolateMode: 0
+TimeSpan: 1700
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+GFXELEMENTID: 123
+Name: Unnamed56
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: Í¼°¸\Áù±ßÐÎ3×ÏÉ«.dds
+BindEle: Unnamed57
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+Quota: 60
+ParticleWidth: 0.010000
+ParticleHeight: 0.010000
+3DParticle: 0
+Facing: 0
+ScaleNoOff: 0
+NoScale: 0
+NoScale: 0
+OrgPt: 0.500000
+OrgPt: 0.500000
+EmissionRate: 20.000000
+Angle: 0.000000
+Speed: 0.000000
+ParAcc: 0.000000
+AccDir: 0.000000, 0.000000, -1.000000
+Acc: 0.000000
+TTL: 1.000000
+ColorMin: -128
+ColorMax: -1
+ScaleMin: 0.200000
+ScaleMax: 0.500000
+RotMin: 0.000000
+RotMax: 6.283185
+IsSurface: 0
+IsBind: 0
+IsDrag: 0
+DragPow: 1.000000
+ParIniDir: 0.000000, 0.000000, 0.000000
+AreaSize: 0.050000, 0.050000, 0.050000
+AffectorCount: 3
+CtrlType: 109
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 6.283185
+Acc: 0.000000
+CtrlType: 104
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Vel: 0.060000
+Acc: -0.100000
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 1000
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 12
+Pos: -0.023739, -0.327637, 0.051010
+Pos: 0.013545, -0.312423, 0.045139
+Pos: 0.064994, -0.258592, 0.085987
+Pos: 0.159274, -0.265556, 0.071415
+Pos: 0.204978, -0.299793, -0.017146
+Pos: 0.149307, -0.314878, -0.121227
+Pos: 0.013022, -0.293721, -0.160978
+Pos: -0.156601, -0.251711, -0.103473
+Pos: -0.269488, -0.211307, 0.032194
+Pos: -0.290370, -0.146932, 0.218312
+Pos: -0.198083, -0.044091, 0.354624
+Pos: -0.048387, 0.104386, 0.376374
+InterpolateMode: 0
+TimeSpan: 1300
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.200000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+GFXELEMENTID: 123
+Name: ree
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: Í¼°¸\Áù±ßÐÎ3×ÏÉ«.dds
+BindEle: Unnamed26
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+Quota: 60
+ParticleWidth: 0.010000
+ParticleHeight: 0.010000
+3DParticle: 0
+Facing: 0
+ScaleNoOff: 0
+NoScale: 0
+NoScale: 0
+OrgPt: 0.500000
+OrgPt: 0.500000
+EmissionRate: 20.000000
+Angle: 0.000000
+Speed: 0.000000
+ParAcc: 0.000000
+AccDir: 0.000000, 0.000000, -1.000000
+Acc: 0.000000
+TTL: 1.000000
+ColorMin: -128
+ColorMax: -1
+ScaleMin: 0.200000
+ScaleMax: 0.500000
+RotMin: 0.000000
+RotMax: 6.283185
+IsSurface: 0
+IsBind: 0
+IsDrag: 0
+DragPow: 1.000000
+ParIniDir: 0.000000, 0.000000, 0.000000
+AreaSize: 0.050000, 0.050000, 0.050000
+AffectorCount: 3
+CtrlType: 109
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 6.283185
+Acc: 0.000000
+CtrlType: 104
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Vel: 0.060000
+Acc: -0.100000
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 1000
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+InterpolateMode: 0
+TimeSpan: 1300
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.200000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+GFXELEMENTID: 123
+Name: sfsdf
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: Í¼°¸\Áù±ßÐÎ3×ÏÉ«.dds
+BindEle: Unnamed53
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+Quota: 60
+ParticleWidth: 0.010000
+ParticleHeight: 0.010000
+3DParticle: 0
+Facing: 0
+ScaleNoOff: 0
+NoScale: 0
+NoScale: 0
+OrgPt: 0.500000
+OrgPt: 0.500000
+EmissionRate: 20.000000
+Angle: 0.000000
+Speed: 0.000000
+ParAcc: 0.000000
+AccDir: 0.000000, 0.000000, -1.000000
+Acc: 0.000000
+TTL: 1.000000
+ColorMin: -128
+ColorMax: -1
+ScaleMin: 0.200000
+ScaleMax: 0.500000
+RotMin: 0.000000
+RotMax: 6.283185
+IsSurface: 0
+IsBind: 0
+IsDrag: 0
+DragPow: 1.000000
+ParIniDir: 0.000000, 0.000000, 0.000000
+AreaSize: 0.050000, 0.050000, 0.050000
+AffectorCount: 3
+CtrlType: 109
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 6.283185
+Acc: 0.000000
+CtrlType: 104
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Vel: 0.060000
+Acc: -0.100000
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 1000
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 12
+Pos: -0.023739, -0.327637, 0.051010
+Pos: 0.013545, -0.312423, 0.045139
+Pos: 0.064994, -0.258592, 0.085987
+Pos: 0.159274, -0.265556, 0.071415
+Pos: 0.204978, -0.299793, -0.017146
+Pos: 0.149307, -0.314878, -0.121227
+Pos: 0.013022, -0.293721, -0.160978
+Pos: -0.156601, -0.251711, -0.103473
+Pos: -0.269488, -0.211307, 0.032194
+Pos: -0.290370, -0.146932, 0.218312
+Pos: -0.198083, -0.044091, 0.354624
+Pos: -0.048387, 0.104386, 0.376374
+InterpolateMode: 0
+TimeSpan: 1300
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.200000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+GFXELEMENTID: 123
+Name: Unnamed7
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: Í¼°¸\Áù±ßÐÎ3×ÏÉ«.dds
+BindEle: Unnamed60
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+Quota: 60
+ParticleWidth: 0.010000
+ParticleHeight: 0.010000
+3DParticle: 0
+Facing: 0
+ScaleNoOff: 0
+NoScale: 0
+NoScale: 0
+OrgPt: 0.500000
+OrgPt: 0.500000
+EmissionRate: 20.000000
+Angle: 0.000000
+Speed: 0.000000
+ParAcc: 0.000000
+AccDir: 0.000000, 0.000000, -1.000000
+Acc: 0.000000
+TTL: 1.000000
+ColorMin: -128
+ColorMax: -1
+ScaleMin: 0.200000
+ScaleMax: 0.500000
+RotMin: 0.000000
+RotMax: 6.283185
+IsSurface: 0
+IsBind: 0
+IsDrag: 0
+DragPow: 1.000000
+ParIniDir: 0.000000, 0.000000, 0.000000
+AreaSize: 0.050000, 0.050000, 0.050000
+AffectorCount: 3
+CtrlType: 109
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 6.283185
+Acc: 0.000000
+CtrlType: 104
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Vel: 0.060000
+Acc: -0.100000
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 1000
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 12
+Pos: -0.023739, -0.327637, 0.051010
+Pos: 0.013545, -0.312423, 0.045139
+Pos: 0.064994, -0.258592, 0.085987
+Pos: 0.159274, -0.265556, 0.071415
+Pos: 0.204978, -0.299793, -0.017146
+Pos: 0.149307, -0.314878, -0.121227
+Pos: 0.013022, -0.293721, -0.160978
+Pos: -0.156601, -0.251711, -0.103473
+Pos: -0.269488, -0.211307, 0.032194
+Pos: -0.290370, -0.146932, 0.218312
+Pos: -0.198083, -0.044091, 0.354624
+Pos: -0.048387, 0.104386, 0.376374
+InterpolateMode: 0
+TimeSpan: 1300
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.200000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+GFXELEMENTID: 123
+Name: Unnamed8
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: Í¼°¸\Áù±ßÐÎ3×ÏÉ«.dds
+BindEle: Unnamed63
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+Quota: 60
+ParticleWidth: 0.010000
+ParticleHeight: 0.010000
+3DParticle: 0
+Facing: 0
+ScaleNoOff: 0
+NoScale: 0
+NoScale: 0
+OrgPt: 0.500000
+OrgPt: 0.500000
+EmissionRate: 20.000000
+Angle: 0.000000
+Speed: 0.000000
+ParAcc: 0.000000
+AccDir: 0.000000, 0.000000, -1.000000
+Acc: 0.000000
+TTL: 1.000000
+ColorMin: -128
+ColorMax: -1
+ScaleMin: 0.200000
+ScaleMax: 0.500000
+RotMin: 0.000000
+RotMax: 6.283185
+IsSurface: 0
+IsBind: 0
+IsDrag: 0
+DragPow: 1.000000
+ParIniDir: 0.000000, 0.000000, 0.000000
+AreaSize: 0.050000, 0.050000, 0.050000
+AffectorCount: 3
+CtrlType: 109
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 6.283185
+Acc: 0.000000
+CtrlType: 104
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Vel: 0.060000
+Acc: -0.100000
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 1000
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 12
+Pos: -0.023739, -0.327637, 0.051010
+Pos: 0.013545, -0.312423, 0.045139
+Pos: 0.064994, -0.258592, 0.085987
+Pos: 0.159274, -0.265556, 0.071415
+Pos: 0.204978, -0.299793, -0.017146
+Pos: 0.149307, -0.314878, -0.121227
+Pos: 0.013022, -0.293721, -0.160978
+Pos: -0.156601, -0.251711, -0.103473
+Pos: -0.269488, -0.211307, 0.032194
+Pos: -0.290370, -0.146932, 0.218312
+Pos: -0.198083, -0.044091, 0.354624
+Pos: -0.048387, 0.104386, 0.376374
+InterpolateMode: 0
+TimeSpan: 1300
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.200000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+GFXELEMENTID: 123
+Name: Unnamed9
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: Í¼°¸\Áù±ßÐÎ3×ÏÉ«.dds
+BindEle: Unnamed64
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+Quota: 60
+ParticleWidth: 0.010000
+ParticleHeight: 0.010000
+3DParticle: 0
+Facing: 0
+ScaleNoOff: 0
+NoScale: 0
+NoScale: 0
+OrgPt: 0.500000
+OrgPt: 0.500000
+EmissionRate: 20.000000
+Angle: 0.000000
+Speed: 0.000000
+ParAcc: 0.000000
+AccDir: 0.000000, 0.000000, -1.000000
+Acc: 0.000000
+TTL: 1.000000
+ColorMin: -128
+ColorMax: -1
+ScaleMin: 0.200000
+ScaleMax: 0.500000
+RotMin: 0.000000
+RotMax: 6.283185
+IsSurface: 0
+IsBind: 0
+IsDrag: 0
+DragPow: 1.000000
+ParIniDir: 0.000000, 0.000000, 0.000000
+AreaSize: 0.050000, 0.050000, 0.050000
+AffectorCount: 3
+CtrlType: 109
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 6.283185
+Acc: 0.000000
+CtrlType: 104
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Vel: 0.060000
+Acc: -0.100000
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 1000
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 12
+Pos: -0.023739, -0.327637, 0.051010
+Pos: 0.013545, -0.312423, 0.045139
+Pos: 0.064994, -0.258592, 0.085987
+Pos: 0.159274, -0.265556, 0.071415
+Pos: 0.204978, -0.299793, -0.017146
+Pos: 0.149307, -0.314878, -0.121227
+Pos: 0.013022, -0.293721, -0.160978
+Pos: -0.156601, -0.251711, -0.103473
+Pos: -0.269488, -0.211307, 0.032194
+Pos: -0.290370, -0.146932, 0.218312
+Pos: -0.198083, -0.044091, 0.354624
+Pos: -0.048387, 0.104386, 0.376374
+InterpolateMode: 0
+TimeSpan: 1300
+Position: 0.000000, -1.703628, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.200000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
