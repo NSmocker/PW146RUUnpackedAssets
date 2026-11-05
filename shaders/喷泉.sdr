@@ -1,0 +1,31 @@
+//  ************* Angelica 3D shader ***************
+
+fountain
+{
+	//  General properties
+
+	//  Stage 0
+	{
+		texture          TEX_NORMAL  ÅçÈª.tga
+		colorop          TOP_SELECTARG1
+		colorarg1        TA_TEXTURE
+		colorarg2        TA_CURRENT
+		alphaop          TOP_SELECTARG1
+		alphaarg1        TA_TEXTURE
+		alphaarg2        TA_CURRENT
+		tcscroll         0.000000  -0.600000
+	}
+
+	//  Stage 1
+	{
+		texture          TEX_NORMAL  ÅçÈª.tga
+		colorop          TOP_ADDSIGNED
+		colorarg1        TA_TEXTURE
+		colorarg2        TA_CURRENT
+		alphaop          TOP_SELECTARG1
+		alphaarg1        TA_TEXTURE
+		alphaarg2        TA_CURRENT
+		tcscroll         0.000000  -0.700000
+	}
+
+}

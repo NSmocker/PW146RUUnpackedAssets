@@ -1,0 +1,31 @@
+//  ************* Angelica 3D shader ***************
+
+ÃÏ“ÙÀ¬∆Ÿ≤º2
+{
+	//  General properties
+
+	//  Stage 0
+	{
+		texture          TEX_NORMAL  Õı–¶∑Ÿœ„π»∆Ÿ≤º2.tga
+		colorop          TOP_SELECTARG1
+		colorarg1        TA_TEXTURE
+		colorarg2        TA_CURRENT
+		alphaop          TOP_SELECTARG1
+		alphaarg1        TA_TEXTURE
+		alphaarg2        TA_CURRENT
+		tcscroll         -0.050000  -1.200000
+	}
+
+	//  Stage 1
+	{
+		texture          TEX_NORMAL  Õı–¶∑Ÿœ„π»∆Ÿ≤º2.tga
+		colorop          TOP_ADDSMOOTH
+		colorarg1        TA_TEXTURE
+		colorarg2        TA_CURRENT
+		alphaop          TOP_SELECTARG1
+		alphaarg1        TA_TEXTURE
+		alphaarg2        TA_CURRENT
+		tcscroll         0.000000  -0.600000
+	}
+
+}

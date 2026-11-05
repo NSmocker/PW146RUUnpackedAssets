@@ -1,0 +1,31 @@
+//  ************* Angelica 3D shader ***************
+
+天音寺瀑布2
+{
+	//  General properties
+
+	//  Stage 0
+	{
+		texture          TEX_NORMAL  王笑天音寺瀑布3.tga
+		colorop          TOP_SELECTARG1
+		colorarg1        TA_TEXTURE
+		colorarg2        TA_CURRENT
+		alphaop          TOP_SELECTARG1
+		alphaarg1        TA_TEXTURE
+		alphaarg2        TA_CURRENT
+		tcscroll         0.000000  -1.200000
+	}
+
+	//  Stage 1
+	{
+		texture          TEX_NORMAL  王笑天音寺瀑布2.tga
+		colorop          TOP_MODULATE2X
+		colorarg1        TA_TEXTURE
+		colorarg2        TA_CURRENT
+		alphaop          TOP_SELECTARG1
+		alphaarg1        TA_TEXTURE
+		alphaarg2        TA_CURRENT
+		tcscroll         0.000000  -0.800000
+	}
+
+}

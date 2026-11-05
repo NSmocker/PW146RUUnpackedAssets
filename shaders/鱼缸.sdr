@@ -1,0 +1,29 @@
+//  ************* Angelica 3D shader ***************
+
+version 5
+
+"Óã¸×"
+{
+	//  General properties
+
+	//  Stage 0
+	{
+		texture          TEX_NORMAL  0  Shaders\Textures\glass.dds
+		alphaop          TOP_MODULATE
+		alphaarg1        TA_TEXTURE
+		alphaarg2        TA_CURRENT
+	}
+
+	//  Stage 1
+	{
+		texture          TEX_ANIMATION  0  32  30  Shaders\Textures\caust\caust.tga
+		filter           TEXF_LINEAR
+		colorop          TOP_ADD
+		colorarg1        TA_TEXTURE
+		colorarg2        TA_CURRENT
+		alphaop          TOP_SELECTARG2
+		alphaarg1        TA_TEXTURE
+		alphaarg2        TA_CURRENT
+	}
+
+}

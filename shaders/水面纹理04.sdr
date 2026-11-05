@@ -1,0 +1,33 @@
+//  ************* Angelica 3D shader ***************
+
+水面纹理04
+{
+	//  General properties
+
+	//  Stage 0
+	{
+		texture          TEX_NORMAL  水面纹理04.tga
+		colorop          TOP_SELECTARG1
+		colorarg1        TA_TEXTURE
+		colorarg2        TA_CURRENT
+		alphaop          TOP_SELECTARG1
+		alphaarg1        TA_TEXTURE
+		alphaarg2        TA_CURRENT
+		tcscroll         0.200000  -0.300000
+		tcscale          0.700000  0.700000
+	}
+
+	//  Stage 1
+	{
+		texture          TEX_NORMAL  水面纹理04.tga
+		colorop          TOP_MODULATE2X
+		colorarg1        TA_TEXTURE
+		colorarg2        TA_CURRENT
+		alphaop          TOP_SELECTARG1
+		alphaarg1        TA_TEXTURE
+		alphaarg2        TA_CURRENT
+		tcscale          0.600000  0.600000
+		tcscroll         -0.030000  -0.200000
+	}
+
+}

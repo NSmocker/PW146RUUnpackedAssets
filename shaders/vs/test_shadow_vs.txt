@@ -1,0 +1,9 @@
+vs.1.0
+m4x4 r0, v0, c4	
+m4x4 r1, r0, c0	
+mov oPos,r1
+mov r0.x, r1.z 
+mov r0.y, r1.z
+mov r0.z, r1.z
+mov r0.w, r1.z
+m4x4 oD0, r0, c8	

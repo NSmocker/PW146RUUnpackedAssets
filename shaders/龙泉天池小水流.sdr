@@ -1,0 +1,31 @@
+//  ************* Angelica 3D shader ***************
+
+version 7
+
+"龙泉天池小水流"
+{
+	//  General properties
+	alphatexflag     0
+
+	//  Stage 0
+	{
+		texture          TEX_NORMAL  0  "Shaders\Textures\彦龙泉天池小水流01.tga"
+		colorop          TOP_SELECTARG1
+		colorarg1        TA_TEXTURE
+		colorarg2        TA_CURRENT
+		alphaop          TOP_SELECTARG1
+		alphaarg1        TA_TEXTURE
+		alphaarg2        TA_CURRENT
+	}
+
+	//  Stage 1
+	{
+		texture          TEX_NORMAL  0  "Shaders\Textures\彦龙泉天池小水流02.tga"
+		colorop          TOP_SELECTARG1
+		colorarg1        TA_TEXTURE
+		colorarg2        TA_CURRENT
+		tcscale          0.600000  0.600000
+		tcscroll         0.000000  -0.500000
+	}
+
+}
