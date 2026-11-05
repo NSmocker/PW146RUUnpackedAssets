@@ -1,0 +1,173 @@
+MOXTVersion: 29
+SkinModelPath: Models\NPCs\怪物\植物\黑节竹\黑节竹.SMD
+OrgColor: ffffffff
+SrcBlend: 5
+DestBlend: 6
+OuterNum: 8
+Float: 1.000000
+Float: 1.000000
+Float: 1.000000
+Float: 1.000000
+Float: 1.000000
+Float: 1.000000
+Float: 1.000000
+Float: 1.000000
+NewScale: 0
+BoneNum: 1
+BoneIndex: 0
+BoneSclType: 1
+BoneScale: 1.400000, 1.400000, 1.400000
+
+DefSpeed: 1.000000
+CoGfxNum: 0
+ComActCount: 2
+CombineActName: 死亡
+LoopCount: 1
+BaseActCount: 1
+BaseActName: 死亡
+ActStartTime: 0
+LoopCount: 1
+EventCount: 7
+EventType: 101
+StartTime: 300
+TimeSpan: -1
+Once: 1
+FxFilePath: Monster\行动\飞行小型1.wav
+HookName: 
+HookOffset: 0.000000, 0.000000, 0.000000
+HookYaw: 0.000000
+HookPitch: 0.000000
+HookRot: 0.000000
+BindParent: 1
+FadeOut: 1
+UseModelAlpha: 1
+SoundVer: 1
+Force2D: 0
+IsLoop: 0
+Volume: 100
+MinDist: 5.000000
+MaxDist: 25.000000
+EventType: 101
+StartTime: 700
+TimeSpan: -1
+Once: 1
+FxFilePath: Monster\行动\颤动.wav
+HookName: 
+HookOffset: 0.000000, 0.000000, 0.000000
+HookYaw: 0.000000
+HookPitch: 0.000000
+HookRot: 0.000000
+BindParent: 1
+FadeOut: 1
+UseModelAlpha: 1
+SoundVer: 1
+Force2D: 0
+IsLoop: 0
+Volume: 100
+MinDist: 5.000000
+MaxDist: 25.000000
+EventType: 101
+StartTime: 1150
+TimeSpan: -1
+Once: 1
+FxFilePath: Monster\行动\颤动.wav
+HookName: 
+HookOffset: 0.000000, 0.000000, 0.000000
+HookYaw: 0.000000
+HookPitch: 0.000000
+HookRot: 0.000000
+BindParent: 1
+FadeOut: 1
+UseModelAlpha: 1
+SoundVer: 1
+Force2D: 0
+IsLoop: 0
+Volume: 100
+MinDist: 5.000000
+MaxDist: 25.000000
+EventType: 101
+StartTime: 1750
+TimeSpan: -1
+Once: 1
+FxFilePath: Monster\行动\飞行小型1.wav
+HookName: 
+HookOffset: 0.000000, 0.000000, 0.000000
+HookYaw: 0.000000
+HookPitch: 0.000000
+HookRot: 0.000000
+BindParent: 1
+FadeOut: 1
+UseModelAlpha: 1
+SoundVer: 1
+Force2D: 0
+IsLoop: 0
+Volume: 100
+MinDist: 5.000000
+MaxDist: 25.000000
+EventType: 101
+StartTime: 2025
+TimeSpan: -1
+Once: 1
+FxFilePath: Monster\行动\飞行小型1.wav
+HookName: 
+HookOffset: 0.000000, 0.000000, 0.000000
+HookYaw: 0.000000
+HookPitch: 0.000000
+HookRot: 0.000000
+BindParent: 1
+FadeOut: 1
+UseModelAlpha: 1
+SoundVer: 1
+Force2D: 0
+IsLoop: 0
+Volume: 100
+MinDist: 5.000000
+MaxDist: 25.000000
+EventType: 101
+StartTime: 2525
+TimeSpan: -1
+Once: 1
+FxFilePath: Monster\行动\落地.wav
+HookName: 
+HookOffset: 0.000000, 0.000000, 0.000000
+HookYaw: 0.000000
+HookPitch: 0.000000
+HookRot: 0.000000
+BindParent: 1
+FadeOut: 1
+UseModelAlpha: 1
+SoundVer: 1
+Force2D: 0
+IsLoop: 0
+Volume: 100
+MinDist: 5.000000
+MaxDist: 25.000000
+EventType: 101
+StartTime: 2600
+TimeSpan: -1
+Once: 1
+FxFilePath: Monster\行动\落地.wav
+HookName: 
+HookOffset: 0.000000, 0.000000, 0.000000
+HookYaw: 0.000000
+HookPitch: 0.000000
+HookRot: 0.000000
+BindParent: 1
+FadeOut: 1
+UseModelAlpha: 1
+SoundVer: 1
+Force2D: 0
+IsLoop: 0
+Volume: 100
+MinDist: 5.000000
+MaxDist: 25.000000
+CombineActName: 站立
+LoopCount: 1
+BaseActCount: 1
+BaseActName: 站立
+ActStartTime: 0
+LoopCount: -1
+EventCount: 0
+ScriptCount: 0
+AddiSkinCount: 0
+ChildCount: 0
