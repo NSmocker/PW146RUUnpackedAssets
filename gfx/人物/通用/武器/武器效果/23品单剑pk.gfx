@@ -1,0 +1,2901 @@
+MOXTVersion: 101
+IsAngelica3: 0
+DedaultScale: 1.000000
+PlaySpeed: 1.000000
+DefaultAlpha: 1.000000
+Raytrace: 0
+FaceToViewer: 0
+FadeByDist: 0
+FadeStart: 0.000000
+FadeEnd: 0.000000
+Vec: -0.236727, -0.467064, -0.710866
+Vec: 0.087638, 2.066512, 0.426556
+UseAABB: 1
+AccurateAABB: 0
+ShakeCam: 0
+ShakeDamp: 0
+NoChangeDir: 0
+2DRender: 0
+2DBackLayer: 0
+PhysExist: 0
+GFXELEMENTCOUNT: 33
+GFXELEMENTID: 210
+Name: Unnamed5
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\穿越时空－7326.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: 0.200000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 6
+-0.004681 1.021119 0.142761
+dwColor: 0
+-0.004681 1.020350 0.140376
+dwColor: 0
+-0.004681 1.017197 0.138598
+dwColor: 0
+-0.004681 1.018404 0.134999
+dwColor: 0
+-0.023037 1.120939 0.104159
+dwColor: 0
+-0.023037 1.105973 0.094570
+dwColor: ffff80ff
+-0.023037 1.078879 0.078272
+dwColor: ffffffff
+-0.023037 1.064193 0.066257
+dwColor: 0
+-0.030913 1.193506 0.039564
+dwColor: 0
+-0.030913 1.175395 0.028588
+dwColor: ffffffff
+-0.030913 1.139405 0.000351
+dwColor: ffffffff
+-0.030913 1.110981 -0.005940
+dwColor: 0
+-0.030913 1.210242 -0.024217
+dwColor: fffbfbfb
+-0.030913 1.187549 -0.030452
+dwColor: ffffffff
+-0.030913 1.155180 -0.039856
+dwColor: ffffffff
+-0.030913 1.131794 -0.044939
+dwColor: 0
+-0.051225 1.201750 -0.080815
+dwColor: 0
+-0.051225 1.181754 -0.084498
+dwColor: fffbfbfb
+-0.051225 1.155173 -0.088962
+dwColor: fffbfbfb
+-0.051225 1.134612 -0.088938
+dwColor: 0
+-0.048982 1.185701 -0.137412
+dwColor: 0
+-0.048982 1.168401 -0.138543
+dwColor: 0
+-0.048982 1.147609 -0.138067
+dwColor: 0
+-0.048982 1.129874 -0.132936
+dwColor: 0
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed4
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\穿越时空－7326.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: 0.050000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 5
+0.061385 1.314740 -0.434738
+dwColor: 0
+0.061385 1.354763 -0.348910
+dwColor: 0
+0.061385 1.394785 -0.263081
+dwColor: 0
+0.061385 1.434808 -0.177253
+dwColor: 0
+0.061385 1.227319 -0.335516
+dwColor: 0
+0.061385 1.254661 -0.282613
+dwColor: ffffffff
+0.061385 1.282001 -0.229709
+dwColor: ffffffff
+0.061385 1.309342 -0.176806
+dwColor: 0
+0.070870 1.137152 -0.314752
+dwColor: 0
+0.070870 1.165628 -0.267644
+dwColor: ffffffff
+0.070870 1.210043 -0.185304
+dwColor: ffffffff
+0.070870 1.243253 -0.128697
+dwColor: 0
+0.076079 0.981241 -0.230673
+dwColor: 0
+0.075670 1.007670 -0.191232
+dwColor: ffffffff
+0.075261 1.034127 -0.141916
+dwColor: ffffffff
+0.074852 1.060569 -0.097537
+dwColor: 0
+0.081288 0.903413 -0.184530
+dwColor: 0
+0.080470 0.923089 -0.152379
+dwColor: 1010101
+0.079652 0.942765 -0.120229
+dwColor: 1010101
+0.078834 0.962441 -0.088078
+dwColor: 0
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -2097152001
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed2
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\穿越时空－7326.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: 0.050000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 5
+-0.061385 1.314740 -0.434738
+dwColor: 0
+-0.061385 1.354763 -0.348910
+dwColor: 0
+-0.061385 1.394785 -0.263081
+dwColor: 0
+-0.061385 1.434808 -0.177253
+dwColor: 0
+-0.061385 1.227319 -0.335516
+dwColor: 0
+-0.061385 1.254661 -0.282613
+dwColor: ffffffff
+-0.061385 1.282001 -0.229709
+dwColor: ffffffff
+-0.061385 1.309342 -0.176806
+dwColor: 0
+-0.070870 1.133448 -0.320432
+dwColor: 0
+-0.070870 1.168185 -0.269470
+dwColor: ffffffff
+-0.070870 1.210043 -0.185304
+dwColor: ffffffff
+-0.070870 1.243253 -0.128697
+dwColor: 0
+-0.076079 0.991293 -0.242626
+dwColor: 0
+-0.075670 1.019236 -0.189387
+dwColor: ffffffff
+-0.075261 1.045678 -0.145009
+dwColor: ffffffff
+-0.074852 1.072120 -0.100630
+dwColor: 0
+-0.081288 0.889166 -0.184398
+dwColor: 0
+-0.080470 0.908842 -0.152247
+dwColor: 1010101
+-0.079652 0.928518 -0.120098
+dwColor: 1010101
+-0.078834 0.948194 -0.087947
+dwColor: 0
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -2097152001
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed8
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\穿越时空－7326.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: 0.200000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 6
+-0.004681 0.847037 -0.443530
+dwColor: 0
+-0.004681 0.847677 -0.441107
+dwColor: 0
+-0.004681 0.845982 -0.437909
+dwColor: 0
+-0.004681 0.848940 -0.435530
+dwColor: 0
+-0.023037 0.951906 -0.464898
+dwColor: 0
+-0.023037 0.944481 -0.448749
+dwColor: ffff80ff
+-0.023037 0.930465 -0.420406
+dwColor: ffffffff
+-0.023037 0.924585 -0.402366
+dwColor: 0
+-0.030913 1.047858 -0.449674
+dwColor: 0
+-0.030913 1.038533 -0.430661
+dwColor: ffffffff
+-0.030913 1.023471 -0.387467
+dwColor: ffffffff
+-0.030913 1.002935 -0.366832
+dwColor: 0
+-0.030913 1.096365 -0.405009
+dwColor: fffbfbfb
+-0.030913 1.080625 -0.387513
+dwColor: ffffffff
+-0.030913 1.058449 -0.362129
+dwColor: ffffffff
+-0.030913 1.041503 -0.345230
+dwColor: 0
+-0.051225 1.119758 -0.352777
+dwColor: 0
+-0.051225 1.104911 -0.338885
+dwColor: fffbfbfb
+-0.051225 1.084942 -0.320783
+dwColor: fffbfbfb
+-0.051225 1.067619 -0.309708
+dwColor: 0
+-0.048982 1.136788 -0.296466
+dwColor: 0
+-0.048982 1.122835 -0.286179
+dwColor: 0
+-0.048982 1.105072 -0.275359
+dwColor: 0
+-0.048982 1.087372 -0.270109
+dwColor: 0
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed9
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\穿越时空－7326.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: 0.200000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 6
+-0.018343 1.415014 -0.183326
+dwColor: 0
+-0.018343 1.414131 -0.185671
+dwColor: 0
+-0.018343 1.415493 -0.189025
+dwColor: 0
+-0.018343 1.395788 -0.191091
+dwColor: 0
+-0.031702 1.375524 -0.053271
+dwColor: 0
+-0.031702 1.366837 -0.068778
+dwColor: ffff80ff
+-0.031702 1.347474 -0.111580
+dwColor: ffffffff
+-0.031702 1.339554 -0.126924
+dwColor: 0
+-0.030913 1.308887 -0.002257
+dwColor: 0
+-0.030913 1.305540 -0.025982
+dwColor: ffffffff
+-0.030913 1.305354 -0.063257
+dwColor: ffffffff
+-0.030913 1.301856 -0.082394
+dwColor: 0
+-0.030913 1.220036 -0.029496
+dwColor: fffbfbfb
+-0.030913 1.233921 -0.048498
+dwColor: ffffffff
+-0.030913 1.253409 -0.076000
+dwColor: ffffffff
+-0.030913 1.268554 -0.094531
+dwColor: 0
+-0.051225 1.191467 -0.079086
+dwColor: 0
+-0.051225 1.204828 -0.094412
+dwColor: fffbfbfb
+-0.051225 1.222859 -0.114446
+dwColor: fffbfbfb
+-0.051225 1.238970 -0.127220
+dwColor: 0
+-0.048982 1.168813 -0.133379
+dwColor: 0
+-0.048982 1.181652 -0.145029
+dwColor: 0
+-0.048982 1.198226 -0.157594
+dwColor: 0
+-0.048982 1.215302 -0.164612
+dwColor: 0
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed10
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\穿越时空－7326.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: 0.200000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 6
+-0.018344 1.355666 -0.376338
+dwColor: 0
+-0.018344 1.355892 -0.373843
+dwColor: 0
+-0.018344 1.358577 -0.371415
+dwColor: 0
+-0.018344 1.341733 -0.360984
+dwColor: 0
+-0.031702 1.263539 -0.476269
+dwColor: 0
+-0.031702 1.262461 -0.458527
+dwColor: ffff80ff
+-0.031702 1.263644 -0.411564
+dwColor: ffffffff
+-0.031702 1.263186 -0.394303
+dwColor: 0
+-0.030913 1.181346 -0.493219
+dwColor: 0
+-0.030913 1.188653 -0.470401
+dwColor: ffffffff
+-0.030913 1.204698 -0.436756
+dwColor: ffffffff
+-0.030913 1.209872 -0.418003
+dwColor: 0
+-0.030913 1.113189 -0.430045
+dwColor: fffbfbfb
+-0.030913 1.133956 -0.418975
+dwColor: ffffffff
+-0.030913 1.163467 -0.402687
+dwColor: ffffffff
+-0.030913 1.185164 -0.392589
+dwColor: 0
+-0.051225 1.109034 -0.372965
+dwColor: 0
+-0.051225 1.127731 -0.364977
+dwColor: fffbfbfb
+-0.051225 1.152681 -0.354781
+dwColor: fffbfbfb
+-0.051225 1.172744 -0.350285
+dwColor: 0
+-0.048982 1.112251 -0.314224
+dwColor: 0
+-0.048982 1.128879 -0.309319
+dwColor: 0
+-0.048982 1.149269 -0.305214
+dwColor: 0
+-0.048982 1.167697 -0.306321
+dwColor: 0
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed11
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\穿越时空－7326.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: 0.200000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 6
+0.004681 1.021119 0.142761
+dwColor: 0
+0.004681 1.020350 0.140376
+dwColor: 0
+0.004681 1.017197 0.138598
+dwColor: 0
+0.004681 1.018404 0.134999
+dwColor: 0
+0.023037 1.120939 0.104159
+dwColor: 0
+0.023037 1.105973 0.094570
+dwColor: ffff80ff
+0.023037 1.078879 0.078272
+dwColor: ffffffff
+0.023037 1.064193 0.066257
+dwColor: 0
+0.030913 1.193506 0.039564
+dwColor: 0
+0.030913 1.175395 0.028588
+dwColor: ffffffff
+0.030913 1.139405 0.000351
+dwColor: ffffffff
+0.030913 1.110981 -0.005940
+dwColor: 0
+0.030913 1.210242 -0.024217
+dwColor: fffbfbfb
+0.030913 1.187549 -0.030452
+dwColor: ffffffff
+0.030913 1.155180 -0.039856
+dwColor: ffffffff
+0.030913 1.131794 -0.044939
+dwColor: 0
+0.051225 1.201750 -0.080815
+dwColor: 0
+0.051225 1.181754 -0.084498
+dwColor: fffbfbfb
+0.051225 1.155173 -0.088962
+dwColor: fffbfbfb
+0.051225 1.134612 -0.088938
+dwColor: 0
+0.048982 1.185701 -0.137412
+dwColor: 0
+0.048982 1.168401 -0.138543
+dwColor: 0
+0.048982 1.147609 -0.138067
+dwColor: 0
+0.048982 1.129874 -0.132936
+dwColor: 0
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed12
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\穿越时空－7326.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: 0.200000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 6
+0.004681 0.847037 -0.443530
+dwColor: 0
+0.004681 0.847677 -0.441107
+dwColor: 0
+0.004681 0.845982 -0.437909
+dwColor: 0
+0.004681 0.848940 -0.435530
+dwColor: 0
+0.023037 0.951906 -0.464898
+dwColor: 0
+0.023037 0.944481 -0.448749
+dwColor: ffff80ff
+0.023037 0.930465 -0.420406
+dwColor: ffffffff
+0.023037 0.924585 -0.402366
+dwColor: 0
+0.030913 1.047858 -0.449674
+dwColor: 0
+0.030913 1.038533 -0.430661
+dwColor: ffffffff
+0.030913 1.023471 -0.387467
+dwColor: ffffffff
+0.030913 1.002935 -0.366832
+dwColor: 0
+0.030913 1.096365 -0.405009
+dwColor: fffbfbfb
+0.030913 1.080625 -0.387513
+dwColor: ffffffff
+0.030913 1.058449 -0.362129
+dwColor: ffffffff
+0.030913 1.041503 -0.345230
+dwColor: 0
+0.051225 1.119758 -0.352777
+dwColor: 0
+0.051225 1.104911 -0.338885
+dwColor: fffbfbfb
+0.051225 1.084942 -0.320783
+dwColor: fffbfbfb
+0.051225 1.067619 -0.309708
+dwColor: 0
+0.048982 1.136788 -0.296466
+dwColor: 0
+0.048982 1.122835 -0.286179
+dwColor: 0
+0.048982 1.105072 -0.275359
+dwColor: 0
+0.048982 1.087372 -0.270109
+dwColor: 0
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed13
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\穿越时空－7326.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: 0.200000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 6
+0.018343 1.415014 -0.183326
+dwColor: 0
+0.018343 1.414131 -0.185671
+dwColor: 0
+0.018343 1.415493 -0.189025
+dwColor: 0
+0.018343 1.395788 -0.191091
+dwColor: 0
+0.031702 1.375524 -0.053271
+dwColor: 0
+0.031702 1.366837 -0.068778
+dwColor: ffff80ff
+0.031702 1.347474 -0.111580
+dwColor: ffffffff
+0.031702 1.339554 -0.126924
+dwColor: 0
+0.030913 1.308887 -0.002257
+dwColor: 0
+0.030913 1.305540 -0.025982
+dwColor: ffffffff
+0.030913 1.305354 -0.063257
+dwColor: ffffffff
+0.030913 1.301856 -0.082394
+dwColor: 0
+0.030913 1.220036 -0.029496
+dwColor: fffbfbfb
+0.030913 1.233921 -0.048498
+dwColor: ffffffff
+0.030913 1.253409 -0.076000
+dwColor: ffffffff
+0.030913 1.268554 -0.094531
+dwColor: 0
+0.051225 1.191467 -0.079086
+dwColor: 0
+0.051225 1.204828 -0.094412
+dwColor: fffbfbfb
+0.051225 1.222859 -0.114446
+dwColor: fffbfbfb
+0.051225 1.238970 -0.127220
+dwColor: 0
+0.048982 1.168813 -0.133379
+dwColor: 0
+0.048982 1.181652 -0.145029
+dwColor: 0
+0.048982 1.198226 -0.157594
+dwColor: 0
+0.048982 1.215302 -0.164612
+dwColor: 0
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed14
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\穿越时空－7326.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: 0.200000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 6
+0.018344 1.355666 -0.376338
+dwColor: 0
+0.018344 1.355892 -0.373843
+dwColor: 0
+0.018344 1.358577 -0.371415
+dwColor: 0
+0.018344 1.341733 -0.360984
+dwColor: 0
+0.031702 1.263539 -0.476269
+dwColor: 0
+0.031702 1.262461 -0.458527
+dwColor: ffff80ff
+0.031702 1.263644 -0.411564
+dwColor: ffffffff
+0.031702 1.263186 -0.394303
+dwColor: 0
+0.030913 1.181346 -0.493219
+dwColor: 0
+0.030913 1.188653 -0.470401
+dwColor: ffffffff
+0.030913 1.204698 -0.436756
+dwColor: ffffffff
+0.030913 1.209872 -0.418003
+dwColor: 0
+0.030913 1.113189 -0.430045
+dwColor: fffbfbfb
+0.030913 1.133956 -0.418975
+dwColor: ffffffff
+0.030913 1.163467 -0.402687
+dwColor: ffffffff
+0.030913 1.185164 -0.392589
+dwColor: 0
+0.051225 1.109034 -0.372965
+dwColor: 0
+0.051225 1.127731 -0.364977
+dwColor: fffbfbfb
+0.051225 1.152681 -0.354781
+dwColor: fffbfbfb
+0.051225 1.172744 -0.350285
+dwColor: 0
+0.048982 1.112251 -0.314224
+dwColor: 0
+0.048982 1.128879 -0.309319
+dwColor: 0
+0.048982 1.149269 -0.305214
+dwColor: 0
+0.048982 1.167697 -0.306321
+dwColor: 0
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed15
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\穿越时空－7326.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: 0.200000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 5
+-0.000128 0.843764 0.078198
+dwColor: 0
+-0.000128 0.842995 0.075813
+dwColor: 0
+-0.000128 0.839842 0.074035
+dwColor: 0
+-0.000128 0.841050 0.070436
+dwColor: 0
+-0.027529 0.943585 0.053428
+dwColor: 0
+-0.034313 0.928619 0.043839
+dwColor: 9bfcfcfc
+-0.034313 0.901525 0.027541
+dwColor: 9bfcfcfc
+-0.034313 0.886839 0.015526
+dwColor: 0
+-0.020703 1.016153 -0.038992
+dwColor: 0
+-0.042161 0.998043 -0.031093
+dwColor: 9bfcfcfc
+-0.058536 0.962051 -0.050380
+dwColor: 9bfcfcfc
+-0.058536 0.933627 -0.056671
+dwColor: 0
+-0.029237 1.044765 -0.091291
+dwColor: 0
+-0.050696 1.022072 -0.078651
+dwColor: 9bfcfcfc
+-0.067071 0.989704 -0.079105
+dwColor: 9bfcfcfc
+-0.067071 0.966317 -0.084188
+dwColor: 0
+-0.087383 1.061527 -0.118702
+dwColor: 0
+-0.087383 1.041531 -0.122385
+dwColor: 0
+-0.087383 1.014951 -0.126849
+dwColor: 0
+-0.087383 0.994392 -0.126825
+dwColor: 0
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed17
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\穿越时空－7326.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: 0.200000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 5
+-0.000128 0.737648 -0.283914
+dwColor: 0
+-0.000128 0.738335 -0.281505
+dwColor: 0
+-0.000128 0.736705 -0.278273
+dwColor: 0
+-0.000128 0.739710 -0.275954
+dwColor: 0
+-0.027529 0.842068 -0.320641
+dwColor: 0
+-0.034313 0.834967 -0.304347
+dwColor: 9bfcfcfc
+-0.034313 0.821522 -0.275730
+dwColor: 9bfcfcfc
+-0.034313 0.816004 -0.257576
+dwColor: 0
+-0.020703 0.953788 -0.284220
+dwColor: 0
+-0.042161 0.934344 -0.280708
+dwColor: 9bfcfcfc
+-0.058536 0.915167 -0.244657
+dwColor: 9bfcfcfc
+-0.058536 0.895049 -0.223615
+dwColor: 0
+-0.029237 1.006660 -0.256682
+dwColor: 0
+-0.050696 0.980771 -0.254559
+dwColor: 9bfcfcfc
+-0.067071 0.954127 -0.236173
+dwColor: 9bfcfcfc
+-0.067071 0.937521 -0.218937
+dwColor: 0
+-0.087383 1.035839 -0.243231
+dwColor: 0
+-0.087383 1.021272 -0.229045
+dwColor: 0
+-0.087383 1.001669 -0.210548
+dwColor: 0
+-0.087383 0.984572 -0.199129
+dwColor: 0
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed18
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\穿越时空－7326.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: 0.200000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 5
+0.010328 0.784568 0.037389
+dwColor: 0
+0.010328 0.784413 0.034888
+dwColor: 0
+0.010328 0.781798 0.032385
+dwColor: 0
+0.010328 0.783858 0.029197
+dwColor: 0
+-0.035345 0.890835 0.023176
+dwColor: 0
+-0.035345 0.878707 0.010182
+dwColor: 9bfcfcfc
+-0.035345 0.856488 -0.012313
+dwColor: 9bfcfcfc
+-0.035345 0.845231 -0.027588
+dwColor: 0
+-0.071051 0.984013 -0.048418
+dwColor: 0
+-0.071051 0.964511 -0.045244
+dwColor: 9bfcfcfc
+-0.071051 0.934410 -0.072837
+dwColor: 9bfcfcfc
+-0.071051 0.908426 -0.085964
+dwColor: 0
+-0.071051 1.024674 -0.092012
+dwColor: 0
+-0.071051 0.999560 -0.085379
+dwColor: 9bfcfcfc
+-0.071051 0.968310 -0.093827
+dwColor: 9bfcfcfc
+-0.071051 0.946907 -0.104538
+dwColor: 0
+-0.071051 1.047697 -0.114423
+dwColor: 0
+-0.071051 1.029234 -0.122939
+dwColor: 0
+-0.071051 1.004584 -0.133840
+dwColor: 0
+-0.071051 0.984659 -0.138903
+dwColor: 0
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed20
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\穿越时空－7326.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: 0.200000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 5
+-0.006259 0.712033 -0.223574
+dwColor: 0
+-0.006259 0.713073 -0.221294
+dwColor: 0
+-0.006259 0.711944 -0.217855
+dwColor: 0
+-0.006259 0.715262 -0.216011
+dwColor: 0
+-0.051932 0.812485 -0.261044
+dwColor: 0
+-0.051932 0.807899 -0.243872
+dwColor: 9bfcfcfc
+-0.051932 0.798881 -0.213567
+dwColor: 9bfcfcfc
+-0.051932 0.796138 -0.194792
+dwColor: 0
+-0.087638 0.928392 -0.241727
+dwColor: 0
+-0.087638 0.909692 -0.235349
+dwColor: 9bfcfcfc
+-0.087638 0.896118 -0.196837
+dwColor: 9bfcfcfc
+-0.087638 0.879370 -0.173025
+dwColor: 0
+-0.087638 0.984787 -0.222399
+dwColor: 0
+-0.087638 0.959504 -0.216432
+dwColor: 9bfcfcfc
+-0.087638 0.935908 -0.194270
+dwColor: 9bfcfcfc
+-0.087638 0.922065 -0.174747
+dwColor: 0
+-0.087638 1.015648 -0.213460
+dwColor: 0
+-0.087638 1.003365 -0.197257
+dwColor: 0
+-0.087638 0.986745 -0.176037
+dwColor: 0
+-0.087638 0.971547 -0.162193
+dwColor: 0
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed36
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\穿越时空－7326.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: 0.200000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 5
+0.000128 0.843764 0.078198
+dwColor: 0
+0.000128 0.842995 0.075813
+dwColor: 0
+0.000128 0.839842 0.074035
+dwColor: 0
+0.000128 0.841050 0.070436
+dwColor: 0
+0.027529 0.943585 0.053428
+dwColor: 0
+0.034313 0.928619 0.043839
+dwColor: 9bfcfcfc
+0.034313 0.901525 0.027541
+dwColor: 9bfcfcfc
+0.034313 0.886839 0.015526
+dwColor: 0
+0.020703 1.016153 -0.038992
+dwColor: 0
+0.042161 0.998043 -0.031093
+dwColor: 9bfcfcfc
+0.058536 0.962051 -0.050380
+dwColor: 9bfcfcfc
+0.058536 0.933627 -0.056671
+dwColor: 0
+0.029237 1.044765 -0.091291
+dwColor: 0
+0.050696 1.022072 -0.078651
+dwColor: 9bfcfcfc
+0.067071 0.989704 -0.079105
+dwColor: 9bfcfcfc
+0.067071 0.966317 -0.084188
+dwColor: 0
+0.087383 1.061527 -0.118702
+dwColor: 0
+0.087383 1.041531 -0.122385
+dwColor: 0
+0.087383 1.014951 -0.126849
+dwColor: 0
+0.087383 0.994392 -0.126825
+dwColor: 0
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed37
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\穿越时空－7326.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: 0.200000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 5
+0.000128 0.737648 -0.283914
+dwColor: 0
+0.000128 0.738335 -0.281505
+dwColor: 0
+0.000128 0.736705 -0.278273
+dwColor: 0
+0.000128 0.739710 -0.275954
+dwColor: 0
+0.027529 0.842068 -0.320641
+dwColor: 0
+0.034313 0.834967 -0.304347
+dwColor: 9bfcfcfc
+0.034313 0.821522 -0.275730
+dwColor: 9bfcfcfc
+0.034313 0.816004 -0.257576
+dwColor: 0
+0.020703 0.953788 -0.284220
+dwColor: 0
+0.042161 0.934344 -0.280708
+dwColor: 9bfcfcfc
+0.058536 0.915167 -0.244657
+dwColor: 9bfcfcfc
+0.058536 0.895049 -0.223615
+dwColor: 0
+0.029237 1.006660 -0.256682
+dwColor: 0
+0.050696 0.980771 -0.254559
+dwColor: 9bfcfcfc
+0.067071 0.954127 -0.236173
+dwColor: 9bfcfcfc
+0.067071 0.937521 -0.218937
+dwColor: 0
+0.087383 1.035839 -0.243231
+dwColor: 0
+0.087383 1.021272 -0.229045
+dwColor: 0
+0.087383 1.001669 -0.210548
+dwColor: 0
+0.087383 0.984572 -0.199129
+dwColor: 0
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed38
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\穿越时空－7326.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: 0.200000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 5
+-0.010328 0.784568 0.037389
+dwColor: 0
+-0.010328 0.784413 0.034888
+dwColor: 0
+-0.010328 0.781798 0.032385
+dwColor: 0
+-0.010328 0.783858 0.029197
+dwColor: 0
+0.035345 0.890835 0.023176
+dwColor: 0
+0.035345 0.878707 0.010182
+dwColor: 9bfcfcfc
+0.035345 0.856488 -0.012313
+dwColor: 9bfcfcfc
+0.035345 0.845231 -0.027588
+dwColor: 0
+0.071051 0.984013 -0.048418
+dwColor: 0
+0.071051 0.964511 -0.045244
+dwColor: 9bfcfcfc
+0.071051 0.934410 -0.072837
+dwColor: 9bfcfcfc
+0.071051 0.908426 -0.085964
+dwColor: 0
+0.071051 1.024674 -0.092012
+dwColor: 0
+0.071051 0.999560 -0.085379
+dwColor: 9bfcfcfc
+0.071051 0.968310 -0.093827
+dwColor: 9bfcfcfc
+0.071051 0.946907 -0.104538
+dwColor: 0
+0.071051 1.047697 -0.114423
+dwColor: 0
+0.071051 1.029234 -0.122939
+dwColor: 0
+0.071051 1.004584 -0.133840
+dwColor: 0
+0.071051 0.984659 -0.138903
+dwColor: 0
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed39
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\穿越时空－7326.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: 0.200000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 5
+0.006259 0.712033 -0.223574
+dwColor: 0
+0.006259 0.713073 -0.221294
+dwColor: 0
+0.006259 0.711944 -0.217855
+dwColor: 0
+0.006259 0.715262 -0.216011
+dwColor: 0
+0.051932 0.812485 -0.261044
+dwColor: 0
+0.051932 0.807899 -0.243872
+dwColor: 9bfcfcfc
+0.051932 0.798881 -0.213567
+dwColor: 9bfcfcfc
+0.051932 0.796138 -0.194792
+dwColor: 0
+0.087638 0.928392 -0.241727
+dwColor: 0
+0.087638 0.909692 -0.235349
+dwColor: 9bfcfcfc
+0.087638 0.896118 -0.196837
+dwColor: 9bfcfcfc
+0.087638 0.879370 -0.173025
+dwColor: 0
+0.087638 0.984787 -0.222399
+dwColor: 0
+0.087638 0.959504 -0.216432
+dwColor: 9bfcfcfc
+0.087638 0.935908 -0.194270
+dwColor: 9bfcfcfc
+0.087638 0.922065 -0.174747
+dwColor: 0
+0.087638 1.015648 -0.213460
+dwColor: 0
+0.087638 1.003365 -0.197257
+dwColor: 0
+0.087638 0.986745 -0.176037
+dwColor: 0
+0.087638 0.971547 -0.162193
+dwColor: 0
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed40
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\穿越时空－7326.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: -0.500000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 6
+0.058777 0.781515 -0.279393
+dwColor: 0
+0.061576 0.821440 -0.193565
+dwColor: 0
+0.064375 0.861364 -0.107736
+dwColor: 0
+0.067175 0.901289 -0.021908
+dwColor: 0
+0.040036 0.694308 -0.180171
+dwColor: 0
+0.041949 0.721583 -0.127268
+dwColor: ffffffff
+0.043861 0.748856 -0.074364
+dwColor: ffffffff
+0.045773 0.776130 -0.021461
+dwColor: 0
+0.043644 0.439065 -0.085238
+dwColor: 0
+0.045967 0.472194 -0.028631
+dwColor: ffffffff
+0.048290 0.505322 0.027976
+dwColor: ffffffff
+0.050613 0.538451 0.084583
+dwColor: 0
+0.032561 0.120095 0.034084
+dwColor: 0
+0.034003 0.146502 0.078463
+dwColor: ffffffff
+0.035444 0.172909 0.122842
+dwColor: ffffffff
+0.036886 0.199316 0.167221
+dwColor: ffe625ef
+0.031535 -0.229454 0.152586
+dwColor: 0
+0.032536 -0.206408 0.190851
+dwColor: ffe625ef
+0.033537 -0.183362 0.229115
+dwColor: ffe625ef
+0.034538 -0.160316 0.267380
+dwColor: 0
+0.030510 -0.467064 0.237329
+dwColor: 0
+0.031070 -0.447379 0.269480
+dwColor: 1010101
+0.031630 -0.427694 0.301629
+dwColor: 1010101
+0.032190 -0.408009 0.333780
+dwColor: 0
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed44
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\穿越时空－7326.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: -0.500000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 6
+-0.058777 0.781515 -0.279393
+dwColor: 0
+-0.061576 0.821440 -0.193565
+dwColor: 0
+-0.064375 0.861364 -0.107736
+dwColor: 0
+-0.067175 0.901289 -0.021908
+dwColor: 0
+-0.040036 0.694308 -0.180171
+dwColor: 0
+-0.041949 0.721583 -0.127268
+dwColor: ffffffff
+-0.043861 0.748856 -0.074364
+dwColor: ffffffff
+-0.045773 0.776130 -0.021461
+dwColor: 0
+-0.043644 0.439065 -0.085238
+dwColor: 0
+-0.045967 0.472194 -0.028631
+dwColor: ffffffff
+-0.048290 0.505322 0.027976
+dwColor: ffffffff
+-0.050613 0.538451 0.084583
+dwColor: 0
+-0.032561 0.120095 0.034084
+dwColor: 0
+-0.034003 0.146502 0.078463
+dwColor: ffffffff
+-0.035444 0.172909 0.122842
+dwColor: ffffffff
+-0.036886 0.199316 0.167221
+dwColor: ffe625ef
+-0.031535 -0.229454 0.152586
+dwColor: 0
+-0.032536 -0.206408 0.190851
+dwColor: ffe625ef
+-0.033537 -0.183362 0.229115
+dwColor: ffe625ef
+-0.034538 -0.160316 0.267380
+dwColor: 0
+-0.030510 -0.467064 0.237329
+dwColor: 0
+-0.031070 -0.447379 0.269480
+dwColor: 1010101
+-0.031630 -0.427694 0.301629
+dwColor: 1010101
+-0.032190 -0.408009 0.333780
+dwColor: 0
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed42
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\穿越时空－7326.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: -0.300000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 4
+-0.028809 1.691027 -0.485655
+dwColor: 0
+-0.028809 1.714948 -0.434232
+dwColor: 0
+-0.028809 1.738868 -0.382809
+dwColor: 0
+-0.028809 1.762789 -0.331385
+dwColor: 0
+-0.028809 1.638778 -0.426207
+dwColor: 0
+-0.028809 1.655120 -0.394511
+dwColor: ffffffff
+-0.028809 1.671460 -0.362814
+dwColor: ffffffff
+-0.028809 1.687801 -0.331118
+dwColor: 0
+-0.028809 1.485851 -0.369329
+dwColor: 0
+-0.028809 1.505700 -0.335413
+dwColor: ffffffff
+-0.028809 1.525549 -0.301498
+dwColor: ffffffff
+-0.028809 1.545398 -0.267582
+dwColor: 0
+-0.028809 1.294743 -0.297838
+dwColor: 0
+-0.028809 1.310565 -0.271249
+dwColor: 0
+-0.028809 1.326386 -0.244660
+dwColor: 0
+-0.028809 1.342208 -0.218071
+dwColor: 0
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed45
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\穿越时空－7326.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: -0.300000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 4
+0.028809 1.691027 -0.485655
+dwColor: 0
+0.028809 1.714948 -0.434232
+dwColor: 0
+0.028809 1.738868 -0.382809
+dwColor: 0
+0.028809 1.762789 -0.331385
+dwColor: 0
+0.028809 1.638778 -0.426207
+dwColor: 0
+0.028809 1.655120 -0.394511
+dwColor: ffffffff
+0.028809 1.671460 -0.362814
+dwColor: ffffffff
+0.028809 1.687801 -0.331118
+dwColor: 0
+0.028809 1.485851 -0.369329
+dwColor: 0
+0.028809 1.505700 -0.335413
+dwColor: ffffffff
+0.028809 1.525549 -0.301498
+dwColor: ffffffff
+0.028809 1.545398 -0.267582
+dwColor: 0
+0.028809 1.294743 -0.297838
+dwColor: 0
+0.028809 1.310565 -0.271249
+dwColor: 0
+0.028809 1.326386 -0.244660
+dwColor: 0
+0.028809 1.342208 -0.218071
+dwColor: 0
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 100
+Name: Unnamed49
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 放射光\009放射光.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+Width: 0.150000
+Height: 0.350000
+RotFromView: 0
+GrndNormOnly: 0
+NoScale: 0
+NoScale: 0
+OrgPt: 0.500000
+OrgPt: 0.500000
+ZOffset: 0.000000
+MatchSurface: 0
+SurfaceUseParentDir: 0
+MaxExtent: 0.525000
+YawEffect: 0
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 1.687095, -0.384873
+Color: -9822979
+Scale: 1.000000
+Direction: -0.112655, 0.698075, -0.112655, 0.698075
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 100
+Name: Unnamed50
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 光晕\通道粒子.tga
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+Width: 0.150000
+Height: 0.250000
+RotFromView: 0
+GrndNormOnly: 0
+NoScale: 0
+NoScale: 0
+OrgPt: 0.500000
+OrgPt: 0.500000
+ZOffset: 0.000000
+MatchSurface: 0
+SurfaceUseParentDir: 0
+MaxExtent: 0.375000
+YawEffect: 0
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 1.644715, -0.369682
+Color: -1427978242
+Scale: 1.000000
+Direction: -0.112655, 0.698075, -0.112655, 0.698075
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 100
+Name: Unnamed51
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 光晕\通道粒子.tga
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+Width: 0.450000
+Height: 0.450000
+RotFromView: 0
+GrndNormOnly: 0
+NoScale: 0
+NoScale: 0
+OrgPt: 0.500000
+OrgPt: 0.500000
+ZOffset: 0.000000
+MatchSurface: 0
+SurfaceUseParentDir: 0
+MaxExtent: 0.600000
+YawEffect: 0
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.923912, -0.142155
+Color: -11007236
+Scale: 1.000000
+Direction: -0.112655, 0.698075, -0.112655, 0.698075
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed1
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\纹理60_td.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: 0.050000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 5
+-0.061385 1.314740 -0.434738
+dwColor: 0
+-0.061385 1.354763 -0.348910
+dwColor: 0
+-0.061385 1.394785 -0.263081
+dwColor: 0
+-0.061385 1.434808 -0.177253
+dwColor: 0
+-0.061385 1.227319 -0.335516
+dwColor: 0
+-0.061385 1.254661 -0.282613
+dwColor: ffffffff
+-0.061385 1.282001 -0.229709
+dwColor: ffffffff
+-0.061385 1.309342 -0.176806
+dwColor: 0
+-0.070870 1.136411 -0.327336
+dwColor: 0
+-0.070870 1.168277 -0.271940
+dwColor: ffffffff
+-0.070870 1.210043 -0.185304
+dwColor: ffffffff
+-0.070870 1.243253 -0.128697
+dwColor: 0
+-0.076079 0.910873 -0.211745
+dwColor: 0
+-0.075670 0.937316 -0.167366
+dwColor: ffffffff
+-0.075261 0.963759 -0.122988
+dwColor: ffffffff
+-0.074852 0.990202 -0.078609
+dwColor: 0
+-0.081288 0.807246 -0.162377
+dwColor: 0
+-0.080470 0.826922 -0.130226
+dwColor: 1010101
+-0.079652 0.846598 -0.098077
+dwColor: 1010101
+-0.078834 0.866274 -0.065926
+dwColor: 0
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed3
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\纹理60_td.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: 0.050000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 5
+0.061385 1.314740 -0.434738
+dwColor: 0
+0.061385 1.354763 -0.348910
+dwColor: 0
+0.061385 1.394785 -0.263081
+dwColor: 0
+0.061385 1.434808 -0.177253
+dwColor: 0
+0.061385 1.227319 -0.335516
+dwColor: 0
+0.061385 1.254661 -0.282613
+dwColor: ffffffff
+0.061385 1.282001 -0.229709
+dwColor: ffffffff
+0.061385 1.309342 -0.176806
+dwColor: 0
+0.070870 1.141991 -0.324411
+dwColor: 0
+0.070870 1.162498 -0.273994
+dwColor: ffffffff
+0.070870 1.210043 -0.185304
+dwColor: ffffffff
+0.070870 1.243253 -0.128697
+dwColor: 0
+0.076079 0.889705 -0.201318
+dwColor: 0
+0.075670 0.916148 -0.156939
+dwColor: ffffffff
+0.075261 0.942591 -0.112561
+dwColor: ffffffff
+0.074852 0.969034 -0.068182
+dwColor: 0
+0.081288 0.811877 -0.155175
+dwColor: 0
+0.080470 0.831553 -0.123024
+dwColor: 1010101
+0.079652 0.851229 -0.090874
+dwColor: 1010101
+0.078834 0.870905 -0.058723
+dwColor: 0
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 100
+Name: Unnamed6
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 闪光\Effects_Textures_1333-1.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+Width: 0.500000
+Height: 0.500000
+RotFromView: 0
+GrndNormOnly: 0
+NoScale: 0
+NoScale: 0
+OrgPt: 0.500000
+OrgPt: 0.500000
+ZOffset: 0.000000
+MatchSurface: 0
+SurfaceUseParentDir: 0
+MaxExtent: 0.750000
+YawEffect: 0
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: -0.079600, 0.962826, -0.155128
+Color: -922746881
+Scale: 0.200000
+Direction: -0.017676, 0.706886, 0.017676, 0.706886
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: -0.174533
+Acc: 0.000000
+CtrlType: 109
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 0.030000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+GFXELEMENTID: 100
+Name: Unnamed21
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 闪光\Effects_Textures_1333-1.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+Width: 0.500000
+Height: 0.500000
+RotFromView: 0
+GrndNormOnly: 0
+NoScale: 0
+NoScale: 0
+OrgPt: 0.500000
+OrgPt: 0.500000
+ZOffset: 0.000000
+MatchSurface: 0
+SurfaceUseParentDir: 0
+MaxExtent: 0.750000
+YawEffect: 0
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.079600, 0.962826, -0.155128
+Color: -922746881
+Scale: 0.200000
+Direction: -0.017676, -0.706886, -0.017676, 0.706886
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: -0.174533
+Acc: 0.000000
+CtrlType: 109
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 0.030000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+GFXELEMENTID: 101
+Name: Unnamed23
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 1000
+TexFile: 闪光\Effects_Textures_105-1.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+Width: 0.200000
+Height: 0.200000
+RotFromView: 0
+GrndNormOnly: 0
+NoScale: 0
+NoScale: 0
+OrgPt: 0.500000
+OrgPt: 0.500000
+ZOffset: 0.100000
+MatchSurface: 0
+SurfaceUseParentDir: 0
+MaxExtent: 0.300000
+YawEffect: 0
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 500
+Position: -0.089426, 0.963315, -0.158668
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 109
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+GFXELEMENTID: 101
+Name: Unnamed24
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 1000
+TexFile: 闪光\Effects_Textures_105-1.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+Width: 0.200000
+Height: 0.200000
+RotFromView: 0
+GrndNormOnly: 0
+NoScale: 0
+NoScale: 0
+OrgPt: 0.500000
+OrgPt: 0.500000
+ZOffset: 0.100000
+MatchSurface: 0
+SurfaceUseParentDir: 0
+MaxExtent: 0.300000
+YawEffect: 0
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.089426, 0.963315, -0.158668
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 109
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+GFXELEMENTID: 210
+Name: Unnamed25
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\humianbowen.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: -0.200000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 6
+0.058777 0.781515 -0.279393
+dwColor: 0
+0.061576 0.821440 -0.193565
+dwColor: 0
+0.064375 0.861364 -0.107736
+dwColor: 0
+0.067175 0.901289 -0.021908
+dwColor: 0
+0.040036 0.694308 -0.180171
+dwColor: 0
+0.041949 0.721583 -0.127268
+dwColor: ff41f1ed
+0.043861 0.748856 -0.074364
+dwColor: ff41f1ed
+0.045773 0.776130 -0.021461
+dwColor: 0
+0.043644 0.439065 -0.085238
+dwColor: 0
+0.045967 0.472194 -0.028631
+dwColor: ffff8000
+0.048290 0.505322 0.027976
+dwColor: ffff8000
+0.050613 0.538451 0.084583
+dwColor: 0
+0.032561 0.120095 0.034084
+dwColor: 0
+0.034003 0.146502 0.078463
+dwColor: ffff8000
+0.035444 0.172909 0.122842
+dwColor: ffff8000
+0.036886 0.199316 0.167221
+dwColor: ff000000
+0.031535 -0.229454 0.152586
+dwColor: 0
+0.032536 -0.206408 0.190851
+dwColor: 96e625ef
+0.033537 -0.183362 0.229115
+dwColor: 96e625ef
+0.034538 -0.160316 0.267380
+dwColor: 0
+0.030510 -0.467064 0.237329
+dwColor: 0
+0.031070 -0.447379 0.269480
+dwColor: 1010101
+0.031630 -0.427694 0.301629
+dwColor: 1010101
+0.032190 -0.408009 0.333780
+dwColor: 0
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -922746881
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed26
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\humianbowen.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: -0.500000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 6
+-0.058777 0.781515 -0.279393
+dwColor: 0
+-0.061576 0.821440 -0.193565
+dwColor: 0
+-0.064375 0.861364 -0.107736
+dwColor: 0
+-0.067175 0.901289 -0.021908
+dwColor: 0
+-0.040036 0.694308 -0.180171
+dwColor: 0
+-0.041949 0.721583 -0.127268
+dwColor: ff41f1ed
+-0.043861 0.748856 -0.074364
+dwColor: ff41f1ed
+-0.045773 0.776130 -0.021461
+dwColor: 0
+-0.043644 0.439065 -0.085238
+dwColor: 0
+-0.045967 0.472194 -0.028631
+dwColor: ffff8000
+-0.048290 0.505322 0.027976
+dwColor: ffff8000
+-0.050613 0.538451 0.084583
+dwColor: 0
+-0.032561 0.120095 0.034084
+dwColor: 0
+-0.034003 0.146502 0.078463
+dwColor: ffff8000
+-0.035444 0.172909 0.122842
+dwColor: ffff8000
+-0.036886 0.199316 0.167221
+dwColor: ff000000
+-0.031535 -0.229454 0.152586
+dwColor: 0
+-0.032536 -0.206408 0.190851
+dwColor: 96e625ef
+-0.033537 -0.183362 0.229115
+dwColor: 96e625ef
+-0.034538 -0.160316 0.267380
+dwColor: 0
+-0.030510 -0.467064 0.237329
+dwColor: 0
+-0.031070 -0.447379 0.269480
+dwColor: 1010101
+-0.031630 -0.427694 0.301629
+dwColor: 1010101
+-0.032190 -0.408009 0.333780
+dwColor: 0
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -922746881
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0

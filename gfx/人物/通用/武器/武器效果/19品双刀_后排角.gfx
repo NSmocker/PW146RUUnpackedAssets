@@ -1,0 +1,416 @@
+MOXTVersion: 84
+DedaultScale: 1.000000
+PlaySpeed: 0.500000
+DefaultAlpha: 1.000000
+Raytrace: 0
+FaceToViewer: 0
+FadeByDist: 0
+FadeStart: 0.000000
+FadeEnd: 0.000000
+Vec: -0.072354, 1.061982, -0.491088
+Vec: 0.071152, 1.169660, -0.315109
+UseAABB: 1
+AccurateAABB: 0
+ShakeCam: 0
+ShakeDamp: 0
+NoChangeDir: 0
+2DRender: 0
+2DBackLayer: 0
+PhysExist: 0
+GFXELEMENTCOUNT: 4
+GFXELEMENTID: 210
+Name: Unnamed3
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\tx_warrior_zhuangji_fire_02.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 3
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: -0.700000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+wNumber: 5
+hNumber: 4
+-0.016022 1.061982 -0.315109
+dwColor: affeace
+-0.072354 1.144065 -0.315109
+dwColor: affeace
+0.000000 1.156025 -0.315109
+dwColor: affeace
+0.071152 1.140861 -0.315109
+dwColor: affeace
+-0.015475 1.083286 -0.315109
+dwColor: affeace
+-0.013417 1.100103 -0.363014
+dwColor: ffffffff
+-0.047187 1.157699 -0.363014
+dwColor: ffffffff
+-0.002690 1.169660 -0.363014
+dwColor: ffffffff
+0.047591 1.155439 -0.363014
+dwColor: ffffffff
+-0.013051 1.120960 -0.363014
+dwColor: ffffffff
+-0.010812 1.090615 -0.419348
+dwColor: ffffffff
+-0.029909 1.123724 -0.419348
+dwColor: ffffffff
+-0.005380 1.135684 -0.419348
+dwColor: ffffffff
+0.024029 1.122409 -0.419348
+dwColor: ffffffff
+-0.010627 1.111025 -0.419348
+dwColor: ffffffff
+-0.008207 1.106322 -0.491088
+dwColor: ffffffff
+-0.008687 1.093158 -0.491087
+dwColor: ffffffff
+-0.008070 1.105118 -0.491087
+dwColor: ffffffff
+0.000468 1.092786 -0.491088
+dwColor: ffffffff
+-0.008202 1.104498 -0.491088
+dwColor: ffffffff
+fGridSize: 0.200000
+fZOffset: 0.000000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 107
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 40.000000
+WaveLen: 10
+Persistence: 0.250000
+OctaveNum: 5
+BaseColor: -423182337
+CtrlType: 109
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 0.100000
+WaveLen: 5
+Persistence: 0.250000
+OctaveNum: 5
+GFXELEMENTID: 210
+Name: Unnamed13
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\纹理09_td.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 3
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: -0.700000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+wNumber: 5
+hNumber: 4
+-0.016022 1.061982 -0.315109
+dwColor: affeace
+-0.072354 1.144065 -0.315109
+dwColor: affeace
+0.000000 1.156025 -0.315109
+dwColor: affeace
+0.071152 1.140861 -0.315109
+dwColor: affeace
+-0.015475 1.083286 -0.315109
+dwColor: affeace
+-0.013417 1.100103 -0.363014
+dwColor: ffffffff
+-0.047187 1.157699 -0.363014
+dwColor: ffffffff
+-0.002690 1.169660 -0.363014
+dwColor: ffffffff
+0.047591 1.155439 -0.363014
+dwColor: ffffffff
+-0.013051 1.120960 -0.363014
+dwColor: ffffffff
+-0.010812 1.090615 -0.419348
+dwColor: ffffffff
+-0.029909 1.123724 -0.419348
+dwColor: ffffffff
+-0.005380 1.135684 -0.419348
+dwColor: ffffffff
+0.024029 1.122409 -0.419348
+dwColor: ffffffff
+-0.010627 1.111025 -0.419348
+dwColor: ffffffff
+-0.008207 1.106322 -0.491088
+dwColor: ffffffff
+-0.008687 1.093158 -0.491087
+dwColor: ffffffff
+-0.008070 1.105118 -0.491087
+dwColor: ffffffff
+0.000468 1.092786 -0.491088
+dwColor: ffffffff
+-0.008202 1.104498 -0.491088
+dwColor: ffffffff
+fGridSize: 0.200000
+fZOffset: 0.000000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 107
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 40.000000
+WaveLen: 10
+Persistence: 0.250000
+OctaveNum: 5
+BaseColor: -423182337
+CtrlType: 109
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 0.100000
+WaveLen: 5
+Persistence: 0.250000
+OctaveNum: 5
+GFXELEMENTID: 210
+Name: Unnamed1
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\tx_warrior_zhuangji_fire_02.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 3
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: -0.700000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+wNumber: 5
+hNumber: 4
+-0.016022 1.061982 -0.315109
+dwColor: affeace
+-0.072354 1.144065 -0.315109
+dwColor: affeace
+0.000000 1.156025 -0.315109
+dwColor: affeace
+0.071152 1.140861 -0.315109
+dwColor: affeace
+-0.015475 1.083286 -0.315109
+dwColor: affeace
+-0.013417 1.100103 -0.363014
+dwColor: ffffffff
+-0.047187 1.157699 -0.363014
+dwColor: ffffffff
+-0.002690 1.169660 -0.363014
+dwColor: ffffffff
+0.047591 1.155439 -0.363014
+dwColor: ffffffff
+-0.013051 1.120960 -0.363014
+dwColor: ffffffff
+-0.010812 1.090615 -0.419348
+dwColor: ffffffff
+-0.029909 1.123724 -0.419348
+dwColor: ffffffff
+-0.005380 1.135684 -0.419348
+dwColor: ffffffff
+0.024029 1.122409 -0.419348
+dwColor: ffffffff
+-0.010627 1.111025 -0.419348
+dwColor: ffffffff
+-0.008207 1.106322 -0.491088
+dwColor: ffffffff
+-0.008687 1.093158 -0.491087
+dwColor: ffffffff
+-0.008070 1.105118 -0.491087
+dwColor: ffffffff
+0.000468 1.092786 -0.491088
+dwColor: ffffffff
+-0.008202 1.104498 -0.491088
+dwColor: ffffffff
+fGridSize: 0.200000
+fZOffset: 0.000000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 107
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 40.000000
+WaveLen: 10
+Persistence: 0.250000
+OctaveNum: 5
+BaseColor: -423182337
+CtrlType: 109
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 0.100000
+WaveLen: 5
+Persistence: 0.250000
+OctaveNum: 5
+GFXELEMENTID: 210
+Name: Unnamed2
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\纹理09_td.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 3
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: -0.700000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+wNumber: 5
+hNumber: 4
+-0.016022 1.061982 -0.315109
+dwColor: affeace
+-0.072354 1.144065 -0.315109
+dwColor: affeace
+0.000000 1.156025 -0.315109
+dwColor: affeace
+0.071152 1.140861 -0.315109
+dwColor: affeace
+-0.015475 1.083286 -0.315109
+dwColor: affeace
+-0.013417 1.100103 -0.363014
+dwColor: ffffffff
+-0.047187 1.157699 -0.363014
+dwColor: ffffffff
+-0.002690 1.169660 -0.363014
+dwColor: ffffffff
+0.047591 1.155439 -0.363014
+dwColor: ffffffff
+-0.013051 1.120960 -0.363014
+dwColor: ffffffff
+-0.010812 1.090615 -0.419348
+dwColor: ffffffff
+-0.029909 1.123724 -0.419348
+dwColor: ffffffff
+-0.005380 1.135684 -0.419348
+dwColor: ffffffff
+0.024029 1.122409 -0.419348
+dwColor: ffffffff
+-0.010627 1.111025 -0.419348
+dwColor: ffffffff
+-0.008207 1.106322 -0.491088
+dwColor: ffffffff
+-0.008687 1.093158 -0.491087
+dwColor: ffffffff
+-0.008070 1.105118 -0.491087
+dwColor: ffffffff
+0.000468 1.092786 -0.491088
+dwColor: ffffffff
+-0.008202 1.104498 -0.491088
+dwColor: ffffffff
+fGridSize: 0.200000
+fZOffset: 0.000000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 107
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 40.000000
+WaveLen: 10
+Persistence: 0.250000
+OctaveNum: 5
+BaseColor: -423182337
+CtrlType: 109
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 0.100000
+WaveLen: 5
+Persistence: 0.250000
+OctaveNum: 5
