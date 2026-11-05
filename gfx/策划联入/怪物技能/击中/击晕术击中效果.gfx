@@ -1,0 +1,210 @@
+MOXTVersion: 30
+DedaultScale: 2.000000
+PlaySpeed: 1.000000
+DefaultAlpha: 1.000000
+Raytrace: 0
+FadeByDist: 0
+FadeStart: 10.000000
+FadeEnd: 50.000000
+Vec: -3.648586, -3.482835, -3.156003
+Vec: 3.305713, 3.010011, 3.049728
+ShakeCam: 0
+GFXELEMENTCOUNT: 4
+GFXELEMENTID: 123
+Name: Unnamed13
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 粒子\xing3.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+Quota: 10
+ParticleWidth: 0.200000
+ParticleHeight: 0.150000
+3DParticle: 0
+Facing: 0
+ScaleNoOff: 0
+EmissionRate: 120.000000
+Angle: 6.283185
+Speed: 0.000000
+ParAcc: 0.000000
+AccDir: 0.000000, 0.000000, -1.000000
+Acc: 0.000000
+TTL: 1.000000
+ColorMin: -1
+ColorMax: -1
+ScaleMin: 0.200000
+ScaleMax: 1.000000
+RotMin: 0.000000
+RotMax: 0.000000
+IsSurface: 0
+IsBind: 1
+AreaSize: 1.000000, 1.000000, 1.000000
+AffectorCount: 3
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: -1.000000, 0.010000, 9999.000000
+CtrlType: 104
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Vel: 2.000000
+Acc: 0.000000
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 1.745329
+Acc: 0.000000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 825
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 101
+Name: Unnamed12
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 放射光\ray012.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+Width: 0.250000
+Height: 0.250000
+RotFromView: 0
+GrndNormOnly: 0
+StartTime: 100
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 125
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: -0.707107, 0.000000, 0.000000, 0.707107
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: 15.000000, 0.010000, 9999.000000
+CtrlType: 107
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+BaseColor: -409253
+InterpolateMode: 0
+TimeSpan: 375
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: 6.000000, 0.010000, 9999.000000
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -800
+GFXELEMENTID: 101
+Name: Unnamed11
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 放射光\ray012.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+Width: 0.350000
+Height: 0.350000
+RotFromView: 0
+GrndNormOnly: 0
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 125
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: -0.707107, 0.000000, 0.000000, 0.707107
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: 15.000000, 0.010000, 9999.000000
+InterpolateMode: 0
+TimeSpan: 375
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: 6.000000, 0.010000, 9999.000000
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -800
+GFXELEMENTID: 170
+Name: Unnamed2
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+Path: Skill\05Fairy\五色符_A.wav
+SoundVer: 1
+Force2D: 0
+IsLoop: 0
+Volume: 100
+MinDist: 10.000000
+MaxDist: 150.000000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 1500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
