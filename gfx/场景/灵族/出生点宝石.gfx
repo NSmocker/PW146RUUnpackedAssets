@@ -1,0 +1,423 @@
+MOXTVersion: 90
+IsAngelica3: 0
+DedaultScale: 1.000000
+PlaySpeed: 1.000000
+DefaultAlpha: 1.000000
+Raytrace: 0
+FaceToViewer: 0
+FadeByDist: 1
+FadeStart: 10.000000
+FadeEnd: 450.000000
+Vec: -5.630373, -9.564610, -1.462931
+Vec: 5.630379, 4.767273, 1.436242
+UseAABB: 1
+AccurateAABB: 0
+ShakeCam: 0
+ShakeDamp: 0
+NoChangeDir: 0
+2DRender: 0
+2DBackLayer: 0
+PhysExist: 0
+GFXELEMENTCOUNT: 6
+GFXELEMENTID: 160
+Name: Unnamed1
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 1
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+ModelPath: 灵族场景模型\出生点作特效\黄色.SMD
+ModelActName: 
+Loops: 1
+AlphaCmp: 0
+WriteZ: 0
+Use3DCam: 0
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1677748122
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 101
+Name: Unnamed2
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 粒子\通道粒子.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 1
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+Width: 5.500000
+Height: 7.000000
+RotFromView: 0
+GrndNormOnly: 0
+NoScale: 0
+NoScale: 0
+OrgPt: 0.500000
+OrgPt: 0.500000
+ZOffset: 0.000000
+MatchSurface: 0
+SurfaceUseParentDir: 0
+MaxExtent: 5.250000
+YawEffect: 0
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, -2.398654, 0.000000
+Color: -908288
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 109
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 0.030000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+GFXELEMENTID: 160
+Name: Unnamed3
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+ModelPath: 灵族场景模型\出生点作特效\黄色.SMD
+ModelActName: 
+Loops: 1
+AlphaCmp: 0
+WriteZ: 0
+Use3DCam: 0
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed4
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\0000147.tga
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: 0.050000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+wNumber: 4
+hNumber: 8
+0.036231 0.034062 -0.058165
+dwColor: ffffff
+0.023023 0.022883 -0.029198
+dwColor: ffffff
+0.032036 0.026918 -0.061623
+dwColor: ffffff
+0.031025 0.007378 -0.057201
+dwColor: 9bffffff
+-1.358436 -0.888145 -0.279307
+dwColor: ffffff
+-0.836606 -0.821690 1.048105
+dwColor: ffffffff
+0.570316 -0.835202 1.099208
+dwColor: ffffffff
+1.347365 -0.999786 -0.109178
+dwColor: 9bffffff
+-1.527142 -1.525075 -0.134303
+dwColor: ffffff
+-0.911564 -1.521118 1.197330
+dwColor: ffffffff
+0.613467 -1.493431 1.264694
+dwColor: ffffffff
+1.542851 -1.606000 0.023474
+dwColor: 9bffffff
+-1.713787 -2.219630 -0.014988
+dwColor: ffffff
+-0.986521 -2.220550 1.408916
+dwColor: ffffffff
+0.656618 -2.151667 1.436242
+dwColor: ffffffff
+1.715042 -2.262376 0.092480
+dwColor: 9bffffff
+-1.512102 -2.782231 0.094943
+dwColor: ffffff
+-0.973400 -2.959784 1.282658
+dwColor: ffffffff
+0.693449 -2.945357 1.357210
+dwColor: ffffffff
+1.540682 -2.806759 0.077355
+dwColor: 9bffffff
+-1.310418 -3.344832 0.126581
+dwColor: ffffff
+-0.801789 -3.699018 1.064754
+dwColor: ffffffff
+0.691108 -3.646049 1.204911
+dwColor: ffffffff
+1.322826 -3.351144 -0.003299
+dwColor: 9bffffff
+-1.153948 -4.029356 -0.041933
+dwColor: ffffff
+-0.718363 -4.272012 0.901778
+dwColor: ffffffff
+0.458814 -4.328972 0.886169
+dwColor: ffffffff
+1.107918 -3.960813 -0.086289
+dwColor: 9bffffff
+-1.078895 -4.662415 -0.151444
+dwColor: ffffff
+-0.717621 -4.845008 0.627599
+dwColor: ffffff
+0.295567 -4.972848 0.515144
+dwColor: ffffff
+0.853144 -4.570479 -0.200267
+dwColor: 9bffffff
+fGridSize: 1.000000
+fZOffset: 0.000000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: 1191170973
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed5
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\0000147.tga
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: 0.050000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+wNumber: 4
+hNumber: 7
+0.044433 -0.001610 -0.039382
+dwColor: ffffff
+0.035264 0.014961 -0.031407
+dwColor: ffffff
+0.019888 0.021875 -0.035660
+dwColor: ffffff
+0.026637 0.005170 -0.042815
+dwColor: ffffff
+-1.373621 -0.883765 -0.256875
+dwColor: ffffff
+-0.594235 -1.121892 -1.380091
+dwColor: ffffffff
+0.798668 -1.086954 -1.227391
+dwColor: ffffffff
+1.325090 -0.975990 -0.002880
+dwColor: ffffffff
+-1.708324 -2.301080 -0.002806
+dwColor: ffffff
+-0.571539 -2.205075 -1.462931
+dwColor: ffffffff
+1.047042 -2.326777 -1.360298
+dwColor: ffffffff
+1.686228 -2.326777 0.097754
+dwColor: ffffffff
+-1.288219 -3.332033 0.169490
+dwColor: ffffff
+-0.571539 -3.338278 -1.114938
+dwColor: ffffffff
+0.813719 -3.079085 -0.981776
+dwColor: ffffffff
+1.335559 -3.427035 0.031889
+dwColor: ffffffff
+-1.091721 -4.655682 -0.131876
+dwColor: ffffff
+-0.347754 -4.795697 -0.732941
+dwColor: ffffff
+0.478627 -4.375717 -0.890511
+dwColor: ffffff
+0.873382 -4.625612 -0.130233
+dwColor: ffffff
+-1.085314 -4.662908 -0.129505
+dwColor: ffffff
+-0.528248 -4.846354 -0.043194
+dwColor: ffffffff
+-0.255755 -4.843139 -0.432922
+dwColor: ffffffff
+0.600343 -4.803901 0.182777
+dwColor: ffffffff
+-1.078907 -4.670133 -0.127133
+dwColor: ffffff
+-0.708743 -4.873012 0.646552
+dwColor: ffffff
+0.317913 -4.961259 0.496777
+dwColor: ffffff
+0.327304 -4.982190 0.495788
+dwColor: ffffff
+fGridSize: 1.000000
+fZOffset: 0.000000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: 603979775
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 101
+Name: Unnamed9
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 粒子\通道粒子.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 5
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+Width: 4.000000
+Height: 5.000000
+RotFromView: 0
+GrndNormOnly: 0
+NoScale: 0
+NoScale: 0
+OrgPt: 0.500000
+OrgPt: 0.500000
+ZOffset: 0.000000
+MatchSurface: 0
+SurfaceUseParentDir: 0
+MaxExtent: 5.250000
+YawEffect: 0
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, -2.398654, 0.000000
+Color: -9695232
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0

@@ -1,0 +1,479 @@
+MOXTVersion: 90
+IsAngelica3: 0
+DedaultScale: 5.000000
+PlaySpeed: 1.000000
+DefaultAlpha: 1.000000
+Raytrace: 0
+FaceToViewer: 0
+FadeByDist: 1
+FadeStart: 10.000000
+FadeEnd: 300.000000
+Vec: -4.244705, -1.154339, -3.490700
+Vec: 4.194964, 0.899764, 3.535160
+UseAABB: 1
+AccurateAABB: 0
+ShakeCam: 0
+ShakeDamp: 0
+NoChangeDir: 0
+2DRender: 0
+2DBackLayer: 0
+PhysExist: 0
+GFXELEMENTCOUNT: 5
+GFXELEMENTID: 210
+Name: Unnamed2
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\Water00.bmp
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.010000
+TexSpeed: 0.010000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 1
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+wNumber: 5
+hNumber: 5
+-0.534822 0.467372 0.006440
+dwColor: ffffff
+-0.370375 0.609750 0.006440
+dwColor: ffffff
+0.003270 0.699069 0.006440
+dwColor: ffffff
+0.426487 0.567133 0.006440
+dwColor: ffffff
+0.603157 0.402724 0.006440
+dwColor: ffffff
+-0.706721 0.250037 0.006440
+dwColor: ffffff
+-0.435153 0.392286 0.006440
+dwColor: ffffffff
+0.007444 0.521390 0.006440
+dwColor: ffffffff
+0.443019 0.370713 0.006440
+dwColor: ffffffff
+0.704850 0.251909 0.006440
+dwColor: ffffff
+-0.831375 0.000000 0.006440
+dwColor: ffffff
+-0.613850 -0.014326 0.006440
+dwColor: ffffffff
+0.000000 0.000000 0.006440
+dwColor: ffffffff
+0.602984 0.001346 0.006440
+dwColor: ffffffff
+0.822171 0.000000 0.006440
+dwColor: ffffff
+-0.687099 -0.275246 0.006440
+dwColor: ffffff
+-0.461337 -0.360649 0.006440
+dwColor: ffffffff
+0.001026 -0.525250 0.006440
+dwColor: ffffffff
+0.398231 -0.410194 0.006440
+dwColor: ffffffff
+0.707898 -0.251844 0.006440
+dwColor: ffffff
+-0.568535 -0.487821 0.015371
+dwColor: ffffff
+-0.427007 -0.596173 0.006440
+dwColor: ffffff
+-0.005603 -0.698114 0.006440
+dwColor: ffffff
+0.431853 -0.599751 0.006440
+dwColor: ffffff
+0.578477 -0.478585 0.006440
+dwColor: ffffff
+fGridSize: 0.500000
+fZOffset: 0.000000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: 1852554494
+Scale: 1.000000
+Direction: 0.707107, 0.000000, 0.000000, 0.707107
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed3
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\humianbowen.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.035000
+TexSpeed: -0.030000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+wNumber: 5
+hNumber: 5
+-0.534822 0.467372 0.006440
+dwColor: ffffff
+-0.370375 0.609750 0.006440
+dwColor: ffffff
+0.003270 0.699069 0.006440
+dwColor: ffffff
+0.426487 0.567133 0.006440
+dwColor: ffffff
+0.603157 0.402724 0.006440
+dwColor: ffffff
+-0.706721 0.250037 0.006440
+dwColor: ffffff
+-0.435153 0.392286 0.006440
+dwColor: ffffffff
+0.007444 0.521390 0.006440
+dwColor: ffffffff
+0.443019 0.370713 0.006440
+dwColor: ffffffff
+0.704850 0.251909 0.006440
+dwColor: ffffff
+-0.831375 0.000000 0.006440
+dwColor: ffffff
+-0.613850 -0.014326 0.006440
+dwColor: ffffffff
+0.000000 0.000000 0.006440
+dwColor: ffffffff
+0.602984 0.001346 0.006440
+dwColor: ffffffff
+0.822171 0.000000 0.006440
+dwColor: ffffff
+-0.687099 -0.275246 0.006440
+dwColor: ffffff
+-0.461337 -0.360649 0.006440
+dwColor: ffffffff
+0.001026 -0.525250 0.006440
+dwColor: ffffffff
+0.398231 -0.410194 0.006440
+dwColor: ffffffff
+0.707898 -0.251844 0.006440
+dwColor: ffffff
+-0.568535 -0.487821 0.015371
+dwColor: ffffff
+-0.427007 -0.596173 0.006440
+dwColor: ffffff
+-0.005603 -0.698114 0.006440
+dwColor: ffffff
+0.431853 -0.599751 0.006440
+dwColor: ffffff
+0.578477 -0.478585 0.006440
+dwColor: ffffff
+fGridSize: 0.500000
+fZOffset: 0.000000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1426063361
+Scale: 1.000000
+Direction: 0.707107, 0.000000, 0.000000, 0.707107
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed6
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\humianbowen.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 1
+TileMode: 1
+TexSpeed: 0.100000
+TexSpeed: -0.100000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+wNumber: 5
+hNumber: 5
+-0.470646 0.419469 0.006302
+dwColor: ffffff
+-0.268077 0.558384 0.006302
+dwColor: ffffff
+0.003270 0.707032 0.006302
+dwColor: ffffff
+0.313361 0.506823 0.006302
+dwColor: ffffff
+0.591698 0.359846 0.006302
+dwColor: ffffff
+-0.742361 0.250037 0.006302
+dwColor: ffffff
+-0.360162 0.291688 0.006302
+dwColor: ffffffff
+-0.007102 0.382727 0.006302
+dwColor: ffffffff
+0.352555 0.289257 0.006302
+dwColor: ffffffff
+0.724083 0.251909 0.006302
+dwColor: ffffff
+-0.848941 0.000000 0.006302
+dwColor: ffffff
+-0.433445 0.000000 0.006302
+dwColor: ffffffff
+0.000000 0.000000 0.006302
+dwColor: ffffffff
+0.437812 0.001346 0.006302
+dwColor: ffffffff
+0.829521 0.000000 0.006302
+dwColor: ffffff
+-0.741721 -0.250000 0.006302
+dwColor: ffffff
+-0.328038 -0.276634 0.006302
+dwColor: ffffffff
+0.002759 -0.383085 0.006302
+dwColor: ffffffff
+0.297952 -0.301881 0.006302
+dwColor: ffffffff
+0.714785 -0.251844 0.006302
+dwColor: ffffff
+-0.533860 -0.389316 0.015233
+dwColor: ffffff
+-0.274377 -0.544844 0.006302
+dwColor: ffffff
+0.000000 -0.698140 0.006302
+dwColor: ffffff
+0.250000 -0.537606 0.006302
+dwColor: ffffff
+0.500000 -0.391144 0.006302
+dwColor: ffffff
+fGridSize: 0.500000
+fZOffset: 0.000000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: 100663295
+Scale: 1.000000
+Direction: 0.707107, 0.000000, 0.000000, 0.707107
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed4
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\纹理74_td.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: -0.030000
+TexSpeed: 0.025000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+wNumber: 5
+hNumber: 5
+-0.534822 0.467372 0.006440
+dwColor: ffffff
+-0.370375 0.609750 0.006440
+dwColor: ffffff
+0.003270 0.699069 0.006440
+dwColor: ffffff
+0.323173 0.601015 0.006440
+dwColor: ffffff
+0.603157 0.402724 0.006440
+dwColor: ffffff
+-0.742361 0.250037 0.006440
+dwColor: ffffff
+-0.454748 0.400262 0.006440
+dwColor: ffffffff
+0.002376 0.479009 0.006440
+dwColor: ffffffff
+0.479596 0.373885 0.033166
+dwColor: ffffffff
+0.710938 0.266832 0.006440
+dwColor: ffffff
+-0.843157 -0.011032 0.006440
+dwColor: ffffff
+-0.613850 -0.014326 0.006440
+dwColor: ffffffff
+0.000000 0.000000 0.006440
+dwColor: ffffffff
+0.602984 0.001346 0.006440
+dwColor: ffffffff
+0.838993 0.007372 0.006440
+dwColor: ffffff
+-0.753467 -0.247431 0.006440
+dwColor: ffffff
+-0.498755 -0.370429 0.006440
+dwColor: ffffffff
+-0.011771 -0.515693 0.006440
+dwColor: ffffffff
+0.453900 -0.365032 0.006440
+dwColor: ffffffff
+0.738037 -0.246188 0.006440
+dwColor: ffffff
+-0.568535 -0.487821 0.015371
+dwColor: ffffff
+-0.351358 -0.611924 0.006440
+dwColor: ffffff
+-0.005603 -0.698114 0.006440
+dwColor: ffffff
+0.337844 -0.620120 0.006440
+dwColor: ffffff
+0.578477 -0.478585 0.006440
+dwColor: ffffff
+fGridSize: 0.500000
+fZOffset: 0.000000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -922746881
+Scale: 1.000000
+Direction: 0.707107, 0.000000, 0.000000, 0.707107
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 123
+Name: Unnamed5
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\烟纹.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+Quota: -1
+ParticleWidth: 0.400000
+ParticleHeight: 0.400000
+3DParticle: 1
+Facing: 0
+ScaleNoOff: 0
+NoScale: 0
+NoScale: 0
+OrgPt: 0.500000
+OrgPt: 0.500000
+IsUseParUV: 0
+IsStartOnGrnd: 0
+EmissionRate: 3.000000
+Angle: 0.000000
+Speed: 0.000000
+ParAcc: 0.000000
+AccDir: 0.000000, 0.000000, -1.000000
+Acc: 0.000000
+TTL: 2.500000
+ColorMin: -1
+ColorMax: -1
+ScaleMin: 0.300000
+ScaleMax: 1.000000
+RotMin: 0.000000
+RotMax: 6.283185
+IsSurface: 0
+IsBind: 1
+IsDrag: 0
+DragPow: 1.000000
+ParIniDir: 0.000000, 0.000000, 0.000000
+IsUseHSVInterp: 0
+AreaSize: 1.200000, 0.700000, 0.000000
+IsAvgGen: 0
+AlphaSeg: 10
+BetaSeg: 10
+AffectorCount: 2
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 3
+Color: 2030043135
+TimeSpan: 1000.000000
+Color: 2030043135
+TimeSpan: 500.000000
+Color: 16777215
+TimeSpan: 1000.000000
+AlphaOnly: 1
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: 0.300000, 0.010000, 9999.000000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.707107, 0.000000, 0.000000, 0.707107
+Rad_2D: 0.000000
+CtrlMethodCount: 0

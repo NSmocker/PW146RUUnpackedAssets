@@ -1,0 +1,167 @@
+MOXTVersion: 32
+DedaultScale: 1.000000
+PlaySpeed: 1.000000
+DefaultAlpha: 1.000000
+Raytrace: 0
+FadeByDist: 0
+FadeStart: 0.000000
+FadeEnd: 0.000000
+Vec: -10.606231, -8.466231, -1.635472
+Vec: 10.606231, 12.746230, 2.066865
+ShakeCam: 0
+GFXELEMENTCOUNT: 4
+GFXELEMENTID: 180
+Name: Unnamed2
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: 闪电\lightning008.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+IsDummy: 0
+DummyEle: 
+Pos: 1.000000, 0.000000, 0.000000
+Pos: -1.000000, 0.000000, 0.000000
+SegLife: 2000
+Amp: 0.300000
+Amp: 0.800000
+Bind: 1
+EnableMat: 0
+EnablePos: 0
+EnablePos: 0
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 2000
+Position: -2.101524, 0.000000, 0.000000
+Color: -16711936
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+Count: 6
+Pos: -2.101524, 0.000000, 0.000000
+Pos: -2.101524, 3.739998, -0.593583
+Pos: -0.521522, 4.839998, 0.533213
+Pos: 2.027048, 3.398076, 0.000000
+Pos: 2.171867, -0.359817, 0.000000
+Pos: -2.097950, 0.000000, 0.000000
+GFXELEMENTID: 180
+Name: Unnamed3
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: 闪电\lightning008.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+IsDummy: 0
+DummyEle: 
+Pos: 1.500000, 0.000000, 0.000000
+Pos: -1.000000, 0.000000, 0.000000
+SegLife: 2000
+Amp: 0.300000
+Amp: 1.000000
+Bind: 1
+EnableMat: 0
+EnablePos: 0
+EnablePos: 0
+StartTime: 250
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 2000
+Position: 2.425179, 0.000000, 0.000000
+Color: -16711936
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+Count: 6
+Pos: 2.425179, 0.000000, 0.000000
+Pos: 1.505571, 3.739998, -0.479585
+Pos: 0.845179, 4.839998, 1.165719
+Pos: -1.703390, 2.728961, 0.876521
+Pos: -2.188620, 0.000000, 0.000000
+Pos: 2.439072, -0.002167, 0.000000
+GFXELEMENTID: 100
+Name: Unnamed1
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 序列\电球.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 3
+TexCol: 3
+TexInterval: 100
+Priority: 4
+IsDummy: 0
+DummyEle: 
+Width: 3.000000
+Height: 3.000000
+RotFromView: 0
+GrndNormOnly: 0
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.119954, 2.139999, 0.000000
+Color: 1350631168
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 100
+Name: Unnamed4
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 粒子\通道粒子.tga
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+IsDummy: 0
+DummyEle: 
+Width: 7.500000
+Height: 7.500000
+RotFromView: 0
+GrndNormOnly: 0
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 2.139999, 0.000000
+Color: 838926169
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 0.174533
+Acc: 0.000000

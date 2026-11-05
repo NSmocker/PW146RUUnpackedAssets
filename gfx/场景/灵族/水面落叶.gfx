@@ -1,0 +1,535 @@
+MOXTVersion: 90
+IsAngelica3: 0
+DedaultScale: 1.000000
+PlaySpeed: 0.200000
+DefaultAlpha: 1.000000
+Raytrace: 0
+FaceToViewer: 0
+FadeByDist: 0
+FadeStart: 0.000000
+FadeEnd: 0.000000
+Vec: -6.500336, -0.000002, -6.163573
+Vec: 6.653504, 0.000002, 4.899003
+UseAABB: 1
+AccurateAABB: 0
+ShakeCam: 0
+ShakeDamp: 0
+NoChangeDir: 0
+2DRender: 0
+2DBackLayer: 0
+PhysExist: 0
+GFXELEMENTCOUNT: 6
+GFXELEMENTID: 200
+Name: Unnamed2
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 2500
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+GfxPath: 场景\灵族\水面落叶子效果.gfx
+OutColor: 0
+LoopFlag: 0
+PlaySpeed: 1.000000
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 10000
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 0.500000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 14
+Pos: 0.837797, 0.000000, 0.394605
+Pos: 1.292287, 0.000000, 1.344351
+Pos: 0.659943, 0.000000, 2.146200
+Pos: -0.340588, 0.000000, 2.166528
+Pos: -1.299241, 0.000000, 1.331417
+Pos: -1.792425, 0.000000, 0.501930
+Pos: -1.540664, 0.000000, -0.295675
+Pos: -0.567146, 0.000000, -0.595189
+Pos: 0.084061, 0.000000, -1.014318
+Pos: 0.651380, 0.000000, -1.716995
+Pos: 1.665484, 0.000000, -1.764122
+Pos: 2.306503, 0.000000, -0.798093
+Pos: 1.738624, 0.000000, 0.225398
+Pos: 0.835520, 0.000000, 0.389219
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: -2.094395
+Acc: 0.000000
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 4
+Color: -1
+TimeSpan: 500.000000
+Color: -1
+TimeSpan: 4500.000000
+Color: -1
+TimeSpan: 4500.000000
+Color: 16777215
+TimeSpan: 500.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: 25
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 200
+Name: Unnamed3
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 1500
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+GfxPath: 场景\灵族\水面落叶子效果.gfx
+OutColor: 0
+LoopFlag: 0
+PlaySpeed: 1.000000
+StartTime: 1000
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 12000
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 0.600000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 1
+Count: 14
+Pos: 0.061824, 0.000000, -0.325801
+Pos: 0.486219, 0.000000, -0.219580
+Pos: 0.573826, 0.000000, 0.193644
+Pos: 0.313787, 0.000000, 0.517510
+Pos: -0.153722, 0.000000, 0.679429
+Pos: -0.604731, 0.000000, 0.540086
+Pos: -0.783587, 0.000000, 0.225035
+Pos: -0.628689, 0.000000, -0.139730
+Pos: -0.589014, 0.000000, -0.457766
+Pos: -0.662236, 0.000000, -0.823917
+Pos: -0.385880, 0.000000, -1.151701
+Pos: 0.072331, 0.000000, -1.108507
+Pos: 0.279574, 0.000000, -0.744571
+Pos: 0.059496, 0.000000, -0.326498
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: 1.745329
+Acc: 0.000000
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 4
+Color: -1
+TimeSpan: 500.000000
+Color: -1
+TimeSpan: 4600.000000
+Color: -1
+TimeSpan: 4600.000000
+Color: 16777215
+TimeSpan: 500.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: 25
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 200
+Name: Unnamed4
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 1500
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+GfxPath: 场景\灵族\水面落叶子效果.gfx
+OutColor: 0
+LoopFlag: 0
+PlaySpeed: 1.000000
+StartTime: 375
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 10000
+Position: 0.537768, 0.000000, -5.725886
+Color: -1
+Scale: 0.500000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, -4.200000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: -1.745329
+Acc: 0.000000
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 4
+Color: -1
+TimeSpan: 500.000000
+Color: -1
+TimeSpan: 4500.000000
+Color: -1
+TimeSpan: 4500.000000
+Color: 16777215
+TimeSpan: 500.000000
+AlphaOnly: 0
+CtrlType: 104
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Vel: 0.100000
+Acc: 0.000000
+InterpolateMode: 0
+TimeSpan: 25
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 200
+Name: Unnamed9
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 1500
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+GfxPath: 场景\灵族\水面落叶子效果.gfx
+OutColor: 0
+LoopFlag: 0
+PlaySpeed: 1.000000
+StartTime: 700
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 12000
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 0.400000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 1
+Count: 14
+Pos: -0.101819, 0.000000, 4.545450
+Pos: -0.045988, 0.000000, 3.728348
+Pos: 0.685625, 0.000000, 3.414060
+Pos: 1.367069, 0.000000, 3.769266
+Pos: 1.818853, 0.000000, 4.564725
+Pos: 1.711077, 0.000000, 5.443183
+Pos: 1.190408, 0.000000, 5.889040
+Pos: 0.468140, 0.000000, 5.741515
+Pos: -0.130119, 0.000000, 5.787048
+Pos: -0.779641, 0.000000, 6.056706
+Pos: -1.473946, 0.000000, 5.670870
+Pos: -1.545509, 0.000000, 4.815039
+Pos: -0.944070, 0.000000, 4.301264
+Pos: -0.102337, 0.000000, 4.549974
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: -2.094395
+Acc: 0.000000
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 4
+Color: -1
+TimeSpan: 500.000000
+Color: -1
+TimeSpan: 4600.000000
+Color: -1
+TimeSpan: 4600.000000
+Color: 16777215
+TimeSpan: 500.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: 25
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 200
+Name: Unnamed10
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 1500
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+GfxPath: 场景\灵族\水面落叶子效果.gfx
+OutColor: 0
+LoopFlag: 0
+PlaySpeed: 1.000000
+StartTime: 1225
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 12000
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 0.700000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 1
+Count: 14
+Pos: -5.410792, 0.000000, -0.075100
+Pos: -5.881790, 0.000000, -0.708814
+Pos: -5.540103, 0.000000, -1.391310
+Pos: -4.815758, 0.000000, -1.551773
+Pos: -3.984340, 0.000000, -1.247555
+Pos: -3.512761, 0.000000, -0.536913
+Pos: -3.616669, 0.000000, 0.111592
+Pos: -4.241237, 0.000000, 0.449687
+Pos: -4.653534, 0.000000, 0.852630
+Pos: -4.963284, 0.000000, 1.451514
+Pos: -5.716832, 0.000000, 1.597562
+Pos: -6.305648, 0.000000, 1.014355
+Pos: -6.184313, 0.000000, 0.266114
+Pos: -5.408345, 0.000000, -0.071461
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: -1.745329
+Acc: 0.000000
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 4
+Color: -1
+TimeSpan: 500.000000
+Color: -1
+TimeSpan: 4600.000000
+Color: -1
+TimeSpan: 4600.000000
+Color: 16777215
+TimeSpan: 500.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: 25
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 200
+Name: Unnamed11
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 1500
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+GfxPath: 场景\灵族\水面落叶子效果.gfx
+OutColor: 0
+LoopFlag: 0
+PlaySpeed: 1.000000
+StartTime: 125
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 10000
+Position: 6.360541, 0.000000, 0.744125
+Color: -1
+Scale: 0.350000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 4.500000, 0.000000, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: -1.745329
+Acc: 0.000000
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 4
+Color: -1
+TimeSpan: 500.000000
+Color: -1
+TimeSpan: 4500.000000
+Color: -1
+TimeSpan: 4500.000000
+Color: 16777215
+TimeSpan: 500.000000
+AlphaOnly: 0
+CtrlType: 104
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Vel: 0.250000
+Acc: 0.000000
+InterpolateMode: 0
+TimeSpan: 25
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
