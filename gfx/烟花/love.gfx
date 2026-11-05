@@ -1,0 +1,165 @@
+MOXTVersion: 30
+DedaultScale: 1.000000
+PlaySpeed: 1.000000
+DefaultAlpha: 1.000000
+Raytrace: 0
+FadeByDist: 0
+FadeStart: 0.000000
+FadeEnd: 0.000000
+Vec: -30.233686, -5.527214, -2.635245
+Vec: 26.422932, 17.240936, 2.576793
+ShakeCam: 0
+GFXELEMENTCOUNT: 2
+GFXELEMENTID: 123
+Name: Unnamed3
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: СЃзг\particle001.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+Quota: 750
+ParticleWidth: 0.050000
+ParticleHeight: 0.050000
+3DParticle: 0
+Facing: 0
+ScaleNoOff: 0
+EmissionRate: 300.000000
+Angle: 0.000000
+Speed: 0.000000
+ParAcc: 0.000000
+AccDir: 0.000000, 0.000000, -1.000000
+Acc: 0.000000
+TTL: 7.000000
+ColorMin: -1
+ColorMax: -1
+ScaleMin: 1.000000
+ScaleMax: 1.000000
+RotMin: 0.000000
+RotMax: 0.000000
+IsSurface: 0
+IsBind: 0
+AreaSize: 0.150000, 0.150000, 0.150000
+AffectorCount: 4
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: -0.300000, 0.010000, 9999.000000
+CtrlType: 109
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+CtrlType: 104
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Vel: 0.500000
+Acc: 0.000000
+CtrlType: 100
+StartTime: 0.000000
+EndTime: -1.000000
+Dir: 0.000000, 1.000000, 0.000000
+Vel: -0.500000
+Acc: 0.000000
+StartTime: 0
+KEYPOINTCOUNT: 3
+InterpolateMode: 0
+TimeSpan: 1950
+Position: -1.999821, 0.000000, 0.000000
+Color: -1
+Scale: 6.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+Count: 20
+Pos: -4.919556, 0.000041, 0.000000
+Pos: -2.659591, 0.520378, 0.000000
+Pos: -1.937991, 1.873713, 0.000000
+Pos: -2.239821, 2.778813, 0.000000
+Pos: -2.959819, 0.059998, 0.000000
+Pos: -1.639821, 0.079797, 0.000000
+Pos: -1.299820, -0.039999, 0.000000
+Pos: -0.799822, 0.259973, 0.000000
+Pos: -0.979821, 0.698687, 0.000000
+Pos: -1.279686, 0.596914, 0.007991
+Pos: -1.499893, 0.278207, 0.000000
+Pos: -1.179688, 0.159917, 0.000000
+Pos: -0.339805, 0.599842, 0.000000
+Pos: -0.219819, -0.139876, 0.000000
+Pos: 0.340179, 0.600015, 0.000000
+Pos: 0.560245, 0.097777, 0.000000
+Pos: 1.119047, 0.397938, 0.000000
+Pos: 0.820210, 0.639539, 0.000000
+Pos: 0.600190, 0.100055, 0.000000
+Pos: 0.780191, -0.116676, 0.000000
+InterpolateMode: 0
+TimeSpan: 550
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+Count: 3
+Pos: 0.800747, -0.119993, 0.000000
+Pos: 2.200401, 0.073800, 0.000000
+Pos: 4.222697, -0.579324, 0.000000
+InterpolateMode: 0
+TimeSpan: 2375
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 1.500000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+GFXELEMENTID: 170
+Name: Unnamed9
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+Path: Effect\Scene\Firework_ExplosionMulti02.wav
+SoundVer: 1
+Force2D: 0
+IsLoop: 0
+Volume: 100
+MinDist: 250.000000
+MaxDist: 250.000000
+StartTime: 375
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 3500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0

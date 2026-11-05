@@ -1,0 +1,191 @@
+MOXTVersion: 32
+DedaultScale: 1.000000
+PlaySpeed: 2.000000
+DefaultAlpha: 1.000000
+Raytrace: 0
+FadeByDist: 0
+FadeStart: 0.000000
+FadeEnd: 0.000000
+Vec: -2.865278, -0.212613, -2.846786
+Vec: 2.839688, 1.608583, 2.851414
+ShakeCam: 0
+GFXELEMENTCOUNT: 3
+GFXELEMENTID: 123
+Name: Unnamed1
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 图案\shuiquan3.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+IsDummy: 0
+DummyEle: Unnamed37
+Quota: -1
+ParticleWidth: 0.200000
+ParticleHeight: 0.200000
+3DParticle: 1
+Facing: 0
+ScaleNoOff: 0
+EmissionRate: 5.000000
+Angle: 0.000000
+Speed: 2.000000
+ParAcc: 0.000000
+AccDir: 0.000000, 0.000000, -1.000000
+Acc: 3.000000
+TTL: 1.800000
+ColorMin: -50944
+ColorMax: -65536
+ScaleMin: 0.500000
+ScaleMax: 1.000000
+RotMin: 0.000000
+RotMax: 6.283185
+IsSurface: 0
+IsBind: 1
+AreaSize: 0.100000, 0.100000, 0.100000
+AffectorCount: 2
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: 9.000000, 0.010000, 9999.000000
+CtrlType: 105
+StartTime: 1.500000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -800
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 4375
+Position: 0.000000, 1.220000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: -0.707107, 0.000000, 0.000000, 0.707107
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 105
+StartTime: 4.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -1000
+CtrlType: 111
+StartTime: 0.000000
+EndTime: -1.000000
+Scale: 0.150000
+Count: 2
+Scale: 0.750000
+TimeSpan: 3000.000000
+Scale: 0.900000
+TimeSpan: 2000.000000
+CtrlType: 100
+StartTime: 0.000000
+EndTime: -1.000000
+Dir: 0.000000, 0.000000, 0.000000
+Vel: 0.000000
+Acc: 0.000000
+GFXELEMENTID: 140
+Name: Unnamed37
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 圆环光\maoci.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+IsDummy: 1
+DummyEle: 
+Radius: 0.170000
+Height: 0.070000
+Pitch: -0.698132
+Sects: 0
+NoRadScale: 0
+NoHeiScale: 0
+OrgAtCenter: 1
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 2000
+Position: 0.000000, 0.000000, 0.000000
+Color: 1694498815
+Scale: 1.000000
+Direction: -0.707107, 0.000000, 0.000000, 0.707107
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 123
+Name: Unnamed2
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 图案\shuiquan3.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+IsDummy: 0
+DummyEle: 
+Quota: -1
+ParticleWidth: 0.200000
+ParticleHeight: 0.200000
+3DParticle: 1
+Facing: 0
+ScaleNoOff: 0
+EmissionRate: 8.000000
+Angle: 0.000000
+Speed: 1.900000
+ParAcc: 0.000000
+AccDir: 0.000000, 0.000000, -1.000000
+Acc: 3.000000
+TTL: 1.750000
+ColorMin: -14848
+ColorMax: -18368
+ScaleMin: 0.500000
+ScaleMax: 1.000000
+RotMin: 0.000000
+RotMax: 6.283185
+IsSurface: 0
+IsBind: 1
+AreaSize: 0.100000, 0.100000, 0.100000
+AffectorCount: 2
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: 9.000000, 0.010000, 9999.000000
+CtrlType: 105
+StartTime: 1.500000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -1000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 4375
+Position: 0.000000, 1.220000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: -0.707107, 0.000000, 0.000000, 0.707107
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 105
+StartTime: 4.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -1000
+CtrlType: 111
+StartTime: 0.000000
+EndTime: -1.000000
+Scale: 0.150000
+Count: 2
+Scale: 0.750000
+TimeSpan: 3000.000000
+Scale: 0.900000
+TimeSpan: 2000.000000
