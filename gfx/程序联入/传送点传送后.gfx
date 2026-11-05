@@ -1,0 +1,491 @@
+MOXTVersion: 32
+DedaultScale: 0.700000
+PlaySpeed: 1.000000
+DefaultAlpha: 1.000000
+Raytrace: 0
+FadeByDist: 0
+FadeStart: 0.000000
+FadeEnd: 0.000000
+Vec: -0.572876, -6.580003, -0.648900
+Vec: 0.551052, 8.119997, 0.503104
+ShakeCam: 0
+GFXELEMENTCOUNT: 9
+GFXELEMENTID: 140
+Name: Unnamed15
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 圆环光\circle005.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Radius: 0.500000
+Height: 5.000000
+Pitch: 0.087266
+Sects: 0
+NoRadScale: 1
+NoHeiScale: 0
+OrgAtCenter: 1
+StartTime: 0
+KEYPOINTCOUNT: 3
+InterpolateMode: 0
+TimeSpan: 825
+Position: 0.000000, 7.500000, 0.000000
+Color: -16777216
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 4
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: 5.235988
+Acc: 0.000000
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 500, 500, 500, 500
+CtrlType: 100
+StartTime: 0.000000
+EndTime: -1.000000
+Dir: 0.000000, -1.000000, 0.000000
+Vel: 8.000000
+Acc: 0.000000
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: 4.000000, 0.010000, 9999.000000
+InterpolateMode: 0
+TimeSpan: 100
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: 1.047198
+Acc: 0.000000
+InterpolateMode: 0
+TimeSpan: 400
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: 1.047198
+Acc: 0.000000
+GFXELEMENTID: 160
+Name: Unnamed2
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+IsDummy: 0
+DummyEle: 
+ModelPath: 
+ModelActName: 
+Loops: 1
+AlphaCmp: 0
+StartTime: 800
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 2000
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 100
+Name: Unnamed3
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 图案\pattern008.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 1
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+IsDummy: 0
+DummyEle: 
+Width: 0.500000
+Height: 0.500000
+RotFromView: 0
+GrndNormOnly: 0
+StartTime: 500
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 350
+Position: 0.000000, 0.200000, 0.000000
+Color: -15533020
+Scale: 1.000000
+Direction: -0.500000, -0.500000, -0.500000, 0.500000
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 0.523599
+Acc: 0.000000
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: 10.000000, 0.010000, 9999.000000
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 400, 400, 400, 400
+InterpolateMode: 0
+TimeSpan: 400
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 0.349066
+Acc: 0.000000
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: -200, -200, -200, -600
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: 5.000000, 0.010000, 9999.000000
+GFXELEMENTID: 100
+Name: Unnamed4
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 图案\pattern008.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 1
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+IsDummy: 0
+DummyEle: 
+Width: 0.500000
+Height: 0.500000
+RotFromView: 0
+GrndNormOnly: 0
+StartTime: 850
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 350
+Position: 0.000000, 0.200000, 0.000000
+Color: -16649965
+Scale: 1.000000
+Direction: -0.500000, -0.500000, -0.500000, 0.500000
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 0.523599
+Acc: 0.000000
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: 10.000000, 0.010000, 9999.000000
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 400, 400, 400, 400
+InterpolateMode: 0
+TimeSpan: 400
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 0.349066
+Acc: 0.000000
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: -200, -200, -200, -600
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: 5.000000, 0.010000, 9999.000000
+GFXELEMENTID: 140
+Name: Unnamed1
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\sha.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+IsDummy: 0
+DummyEle: 
+Radius: 0.800000
+Height: 0.100000
+Pitch: 0.000000
+Sects: 0
+NoRadScale: 0
+NoHeiScale: 0
+OrgAtCenter: 1
+StartTime: 375
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 5.398223, 0.000000
+Color: -8241409
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: 0.100000, 0.010000, 9999.000000
+CtrlType: 100
+StartTime: 0.000000
+EndTime: -1.000000
+Dir: 0.000000, -1.000000, 0.000000
+Vel: 10.000000
+Acc: 0.000000
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: 5.235988
+Acc: 0.000000
+GFXELEMENTID: 140
+Name: Unnamed6
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\sha.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+IsDummy: 0
+DummyEle: 
+Radius: 0.900000
+Height: 0.100000
+Pitch: 0.000000
+Sects: 0
+NoRadScale: 0
+NoHeiScale: 0
+OrgAtCenter: 1
+StartTime: 325
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 5.398223, 0.000000
+Color: -12616194
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: 0.100000, 0.010000, 9999.000000
+CtrlType: 100
+StartTime: 0.000000
+EndTime: -1.000000
+Dir: 0.000000, -1.000000, 0.000000
+Vel: 10.000000
+Acc: 0.000000
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: 5.235988
+Acc: 0.000000
+GFXELEMENTID: 140
+Name: Unnamed7
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\sha.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+IsDummy: 0
+DummyEle: 
+Radius: 0.700000
+Height: 0.100000
+Pitch: 0.000000
+Sects: 0
+NoRadScale: 0
+NoHeiScale: 0
+OrgAtCenter: 1
+StartTime: 450
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 5.398223, 0.000000
+Color: -3466242
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: 0.100000, 0.010000, 9999.000000
+CtrlType: 100
+StartTime: 0.000000
+EndTime: -1.000000
+Dir: 0.000000, -1.000000, 0.000000
+Vel: 10.000000
+Acc: 0.000000
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: 5.235988
+Acc: 0.000000
+GFXELEMENTID: 140
+Name: Unnamed8
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\sha.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+IsDummy: 0
+DummyEle: 
+Radius: 0.600000
+Height: 0.100000
+Pitch: 0.000000
+Sects: 0
+NoRadScale: 0
+NoHeiScale: 0
+OrgAtCenter: 1
+StartTime: 525
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 5.398223, 0.000000
+Color: -115289
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: 0.100000, 0.010000, 9999.000000
+CtrlType: 100
+StartTime: 0.000000
+EndTime: -1.000000
+Dir: 0.000000, -1.000000, 0.000000
+Vel: 10.000000
+Acc: 0.000000
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: 5.235988
+Acc: 0.000000
+GFXELEMENTID: 170
+Name: Unnamed18
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+IsDummy: 0
+DummyEle: 
+Path: Skill\05Fairy\醍醐灌顶_B.wav
+SoundVer: 1
+Force2D: 0
+IsLoop: 0
+Volume: 100
+MinDist: 3.000000
+MaxDist: 8.000000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 2000
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
