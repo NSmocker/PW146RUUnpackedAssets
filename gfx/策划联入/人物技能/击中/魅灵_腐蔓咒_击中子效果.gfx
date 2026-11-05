@@ -1,0 +1,4077 @@
+MOXTVersion: 100
+IsAngelica3: 0
+DedaultScale: 1.000000
+PlaySpeed: 2.000000
+DefaultAlpha: 1.000000
+Raytrace: 0
+FaceToViewer: 0
+FadeByDist: 0
+FadeStart: 0.000000
+FadeEnd: 0.000000
+Vec: -0.973432, -0.181743, -0.704492
+Vec: 0.792377, 3.106268, 0.833513
+UseAABB: 1
+AccurateAABB: 0
+ShakeCam: 0
+ShakeDamp: 0
+NoChangeDir: 0
+2DRender: 0
+2DBackLayer: 0
+PhysExist: 0
+GFXELEMENTCOUNT: 42
+GFXELEMENTID: 152
+Name: Unnamed3
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 3
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.120000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.070000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 125
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 5
+Pos: 0.000000, 0.000000, -0.196390
+Pos: 0.067398, 0.500000, -0.499665
+Pos: -0.086194, 0.893550, -0.412718
+Pos: -0.276436, 1.241606, 0.000000
+Pos: 0.000000, 1.508794, 0.223030
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed1
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 3
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.120000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.070000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 5
+Pos: 0.000000, 0.000000, -0.196390
+Pos: 0.081182, 0.641396, -0.419580
+Pos: -0.088768, 0.973040, -0.232286
+Pos: -0.314825, 1.270620, 0.000000
+Pos: 0.000000, 1.847056, 0.280245
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed5
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 3
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 3
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.150000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.100000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 250
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 5
+Pos: 0.000000, 0.000000, -0.196390
+Pos: 0.162906, 0.500000, -0.409200
+Pos: -0.194521, 0.913036, -0.277969
+Pos: -0.224567, 1.098153, -0.139105
+Pos: -0.615083, 1.351067, -0.186072
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed6
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 3
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 3
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.130000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.080000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 250
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 4
+Pos: -0.282113, 1.319190, 0.080592
+Pos: 0.093009, 1.409473, 0.139609
+Pos: 0.218572, 1.439934, -0.128363
+Pos: 0.000000, 1.520423, -0.168789
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed7
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 3
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.300000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.100000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 125
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 5
+Pos: -0.196390, 0.000000, 0.000000
+Pos: -0.419580, 0.641396, -0.081182
+Pos: -0.232286, 0.973040, 0.088768
+Pos: 0.000000, 1.270620, 0.314825
+Pos: 0.280245, 1.847056, 0.000000
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed8
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 3
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.150000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.100000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 5
+Pos: -0.196390, 0.000000, 0.000000
+Pos: -0.499665, 0.500000, -0.067398
+Pos: -0.412718, 0.893550, 0.086194
+Pos: 0.000000, 1.241606, 0.276436
+Pos: 0.223030, 1.508794, 0.000000
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed9
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 3
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.150000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.100000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 250
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 5
+Pos: -0.196390, 0.000000, 0.000000
+Pos: -0.409200, 0.500000, -0.162906
+Pos: -0.277969, 0.913036, 0.194521
+Pos: -0.139105, 1.098153, 0.224567
+Pos: -0.186072, 1.351067, 0.615083
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed10
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 3
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 3
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.250000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.150000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 7
+Pos: -0.549118, 0.000000, -0.361518
+Pos: -0.718135, 0.004072, 0.107726
+Pos: -0.277969, -0.025969, 0.534519
+Pos: 0.277077, 0.139424, -0.099938
+Pos: -0.105518, 0.226477, -0.445750
+Pos: -0.589676, 0.539038, -0.554250
+Pos: -0.617342, 0.989408, 0.028777
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed11
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 3
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.150000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.100000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 125
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 5
+Pos: -0.549118, 0.000000, -0.361518
+Pos: -0.718135, 0.004072, 0.101245
+Pos: -0.277969, -0.025969, 0.534519
+Pos: 0.055712, 0.268174, 0.537560
+Pos: 0.376157, 0.564690, -0.495312
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed12
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 3
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.100000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.050000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 5
+Pos: 0.000000, 0.000000, -0.196390
+Pos: 0.081182, 0.641396, -0.419580
+Pos: -0.088768, 0.973040, -0.232286
+Pos: -0.314825, 1.270620, 0.000000
+Pos: 0.000000, 1.847056, 0.280245
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -10027194
+TimeSpan: 300.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed13
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.100000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.050000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 125
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 5
+Pos: 0.000000, 0.000000, -0.196390
+Pos: 0.067398, 0.500000, -0.499665
+Pos: -0.086194, 0.893550, -0.412718
+Pos: -0.276436, 1.241606, 0.000000
+Pos: 0.000000, 1.508794, 0.223030
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed14
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.100000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.050000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 300
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 5
+Pos: -0.196390, 0.000000, 0.000000
+Pos: -0.499665, 0.500000, -0.067398
+Pos: -0.412718, 0.893550, 0.086194
+Pos: 0.000000, 1.241606, 0.276436
+Pos: 0.223030, 1.508794, 0.000000
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed15
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.250000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.150000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 450
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 7
+Pos: -0.549118, 0.000000, -0.361518
+Pos: -0.718135, 0.004072, 0.107726
+Pos: -0.277969, -0.025969, 0.534519
+Pos: 0.277077, 0.113894, -0.099938
+Pos: -0.105518, 0.226477, -0.445750
+Pos: -0.589676, 0.539038, -0.554250
+Pos: -0.617342, 0.989408, 0.028777
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed16
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.100000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.050000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 250
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 5
+Pos: -0.196390, 0.000000, 0.000000
+Pos: -0.409200, 0.500000, -0.162906
+Pos: -0.277969, 0.913036, 0.194521
+Pos: -0.139105, 1.098153, 0.224567
+Pos: -0.186072, 1.351067, 0.615083
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed17
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.100000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.050000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 250
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 5
+Pos: 0.000000, 0.000000, -0.196390
+Pos: 0.162906, 0.500000, -0.409200
+Pos: -0.194521, 0.913036, -0.277969
+Pos: -0.224567, 1.098153, -0.139105
+Pos: -0.615083, 1.351067, -0.186072
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed18
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.100000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.050000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 250
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 4
+Pos: -0.282113, 1.319190, 0.080592
+Pos: 0.093009, 1.409473, 0.139609
+Pos: 0.218572, 1.439934, -0.128363
+Pos: 0.000000, 1.520423, -0.168789
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed19
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.200000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.100000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 125
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 5
+Pos: -0.196390, 0.000000, 0.000000
+Pos: -0.419580, 0.641396, -0.081182
+Pos: -0.232286, 0.973040, 0.088768
+Pos: 0.000000, 1.270620, 0.314825
+Pos: 0.280245, 1.847056, 0.000000
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed2
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.150000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.100000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 400
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 5
+Pos: -0.549118, 0.000000, -0.361518
+Pos: -0.718135, 0.004072, 0.101245
+Pos: -0.277969, -0.025969, 0.534519
+Pos: 0.055712, 0.268174, 0.537560
+Pos: 0.376157, 0.564690, -0.495312
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed4
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.200000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.100000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 125
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 5
+Pos: 0.000000, 0.000000, 0.196390
+Pos: -0.081182, 0.641396, 0.419580
+Pos: 0.088768, 0.973040, 0.232286
+Pos: 0.314825, 1.270620, 0.000000
+Pos: 0.000000, 1.847056, -0.280245
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed20
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 3
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.200000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.100000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 625
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 5
+Pos: 0.000000, 0.000000, 0.196390
+Pos: -0.081182, 0.641396, 0.419580
+Pos: 0.088768, 0.973040, 0.232286
+Pos: 0.314825, 1.270620, 0.000000
+Pos: 0.000000, 1.847056, -0.280245
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed21
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.250000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.150000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 250
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 7
+Pos: -0.361518, 0.000000, 0.549118
+Pos: 0.107726, 0.004072, 0.718135
+Pos: 0.534519, -0.025969, 0.277969
+Pos: -0.099938, 0.113894, -0.277077
+Pos: -0.445750, 0.226477, 0.105518
+Pos: -0.554250, 0.539038, 0.589676
+Pos: 0.028777, 0.989408, 0.617342
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed22
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 3
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.250000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.150000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 675
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 7
+Pos: -0.361518, 0.000000, 0.549118
+Pos: 0.107726, 0.004072, 0.718135
+Pos: 0.534519, -0.025969, 0.277969
+Pos: -0.099938, 0.113894, -0.277077
+Pos: -0.445750, 0.226477, 0.105518
+Pos: -0.554250, 0.539038, 0.589676
+Pos: 0.028777, 0.989408, 0.617342
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed24
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\shuye4.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.050000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.100000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 175
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 400
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -10027194
+TimeSpan: 300.000000
+AlphaOnly: 0
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 3
+Pos: 0.287248, 1.340415, -0.008455
+Pos: 0.433305, 1.350109, -0.005438
+Pos: 0.569353, 1.378792, 0.047564
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed25
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\shuye4.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 3
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 5
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.050000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.100000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 175
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 400
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -10027194
+TimeSpan: 300.000000
+AlphaOnly: 0
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 3
+Pos: 0.287248, 1.340415, -0.008455
+Pos: 0.433305, 1.350109, -0.005438
+Pos: 0.569353, 1.378792, 0.047564
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed26
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\shuye4.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 5
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.050000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.100000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 375
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 400
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -10027194
+TimeSpan: 300.000000
+AlphaOnly: 0
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 3
+Pos: -0.061105, 0.867880, 0.317165
+Pos: 0.084897, 0.879722, 0.479875
+Pos: 0.227592, 0.910396, 0.525683
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed27
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\shuye4.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 3
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 5
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.050000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.100000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 375
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 400
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -10027194
+TimeSpan: 300.000000
+AlphaOnly: 0
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 3
+Pos: -0.061105, 0.867880, 0.317165
+Pos: 0.084897, 0.879722, 0.479875
+Pos: 0.227592, 0.910396, 0.525683
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed28
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\shuye4.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 5
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.050000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.100000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 650
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 400
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -10027194
+TimeSpan: 300.000000
+AlphaOnly: 0
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 3
+Pos: -0.593479, 0.447441, 0.468403
+Pos: -0.637079, 0.462800, 0.661897
+Pos: -0.712787, 0.519488, 0.813382
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed29
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\shuye4.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 5
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 5
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.050000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.100000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 650
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 400
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -10027194
+TimeSpan: 300.000000
+AlphaOnly: 0
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 3
+Pos: -0.593479, 0.447441, 0.468403
+Pos: -0.637079, 0.462800, 0.661897
+Pos: -0.712787, 0.519488, 0.813382
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed30
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\shuye4.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 3
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 5
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 5
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.050000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.100000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 500
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 400
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -10027194
+TimeSpan: 300.000000
+AlphaOnly: 0
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 3
+Pos: -0.593479, 0.447441, -0.438773
+Pos: -0.796077, 0.462800, -0.403986
+Pos: -0.969084, 0.519488, -0.458260
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed31
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\shuye4.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 3
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 5
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.050000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.100000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 500
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 400
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -10027194
+TimeSpan: 300.000000
+AlphaOnly: 0
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 3
+Pos: -0.593479, 0.447441, -0.438773
+Pos: -0.796077, 0.462800, -0.403986
+Pos: -0.969084, 0.519488, -0.458260
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed32
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\shuye4.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 5
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 5
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.050000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.100000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 650
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 400
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -10027194
+TimeSpan: 300.000000
+AlphaOnly: 0
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 3
+Pos: -0.099955, 1.100131, 0.168825
+Pos: -0.264637, 1.168967, 0.205092
+Pos: -0.396627, 1.279502, 0.203892
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed33
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\shuye4.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 5
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.050000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.100000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 650
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 400
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -10027194
+TimeSpan: 300.000000
+AlphaOnly: 0
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 3
+Pos: -0.099955, 1.100131, 0.168825
+Pos: -0.264637, 1.168967, 0.205092
+Pos: -0.396627, 1.279502, 0.203892
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed34
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\shuye4.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 5
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 5
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.050000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.100000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 650
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 400
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -10027194
+TimeSpan: 300.000000
+AlphaOnly: 0
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 3
+Pos: -0.303401, 1.219567, -0.069756
+Pos: -0.311170, 1.348043, -0.181753
+Pos: -0.191856, 1.338328, -0.229261
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed35
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\shuye4.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 3
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 5
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.050000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.100000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 650
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 400
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -10027194
+TimeSpan: 300.000000
+AlphaOnly: 0
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 3
+Pos: -0.303401, 1.219567, -0.069756
+Pos: -0.311170, 1.348043, -0.181753
+Pos: -0.191856, 1.338328, -0.229261
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed36
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\shuye4.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 3
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 5
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 5
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.050000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.100000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 325
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 400
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -10027194
+TimeSpan: 300.000000
+AlphaOnly: 0
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 3
+Pos: 0.008236, 0.711266, -0.406629
+Pos: -0.095041, 0.845865, -0.518790
+Pos: -0.074848, 0.841612, -0.695958
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed37
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\shuye4.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 5
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.050000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.100000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 325
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 400
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -10027194
+TimeSpan: 300.000000
+AlphaOnly: 0
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 3
+Pos: 0.008236, 0.711266, -0.406629
+Pos: -0.095041, 0.845865, -0.518790
+Pos: -0.074848, 0.841612, -0.695958
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed38
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 3
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.250000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.150000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 675
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 7
+Pos: -0.038525, 0.179853, 0.656309
+Pos: 0.452361, 0.184243, 0.568060
+Pos: 0.601892, 0.154939, -0.026531
+Pos: -0.225087, 0.294696, -0.189987
+Pos: -0.333272, 0.406737, 0.314256
+Pos: -0.185157, 0.718615, 0.787799
+Pos: 0.333593, 1.169610, 0.520245
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed39
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.250000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.150000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 675
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 7
+Pos: -0.038525, 0.179853, 0.656309
+Pos: 0.452361, 0.184243, 0.568060
+Pos: 0.601892, 0.154939, -0.026531
+Pos: -0.225087, 0.294696, -0.189987
+Pos: -0.333272, 0.406737, 0.314256
+Pos: -0.185157, 0.718615, 0.787799
+Pos: 0.333593, 1.169610, 0.520245
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed23
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 3
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 3
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.120000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.070000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 750
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 5
+Pos: 0.000000, 0.000000, -0.196390
+Pos: 0.081182, 0.641396, -0.419580
+Pos: -0.321830, 1.418083, -0.232286
+Pos: -0.425922, 2.240149, 0.000000
+Pos: 0.000000, 3.098075, 0.280245
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed40
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 3
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.120000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.070000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 675
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 5
+Pos: 0.000000, 0.000000, -0.196390
+Pos: 0.081182, 0.641396, -0.419580
+Pos: -0.321830, 1.418083, -0.232286
+Pos: -0.425922, 2.240149, 0.000000
+Pos: 0.000000, 3.098075, 0.280245
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed41
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 3
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.300000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.100000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 975
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 5
+Pos: -0.196390, 0.000000, 0.000000
+Pos: -0.419580, 0.641396, -0.081182
+Pos: -0.232286, 1.136230, 0.088768
+Pos: 0.000000, 1.886591, 0.314825
+Pos: 0.280245, 2.462585, 0.000000
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 152
+Name: Unnamed42
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\荆棘.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 1
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 10
+LightNum: 1
+WaveLen: 1.000000
+Interval: 100
+Width: 0.300000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.100000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 1
+renderside: 0
+istaildisappear: 0
+vertslife: 1000
+tailfadeout: 0
+StartTime: 975
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 5
+Pos: -0.196390, 0.000000, 0.000000
+Pos: -0.419580, 0.641396, -0.081182
+Pos: -0.232286, 1.136230, 0.088768
+Pos: 0.000000, 1.886591, 0.314825
+Pos: 0.280245, 2.462585, 0.000000
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 1900316
+Count: 1
+Color: -13722355
+TimeSpan: 300.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
