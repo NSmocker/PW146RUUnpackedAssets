@@ -1,0 +1,270 @@
+MOXTVersion: 79
+DedaultScale: 1.000000
+PlaySpeed: 2.000000
+DefaultAlpha: 1.000000
+Raytrace: 0
+FaceToViewer: 0
+FadeByDist: 0
+FadeStart: 0.000000
+FadeEnd: 0.000000
+Vec: -5.531991, -0.197783, -6.307970
+Vec: 6.331638, 9.760780, 6.363732
+UseAABB: 1
+ShakeCam: 0
+NoChangeDir: 0
+2DRender: 0
+2DBackLayer: 0
+PhysExist: 0
+GFXELEMENTCOUNT: 3
+GFXELEMENTID: 124
+Name: Unnamed2
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 烟火\smork005.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 1
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: Unnamed1
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 1
+NoDownSample: 0
+ResetLoopEnd: 0
+TexAnimMaxTime: 0
+Quota: -1
+ParticleWidth: 0.130000
+ParticleHeight: 0.042000
+3DParticle: 1
+Facing: 1
+ScaleNoOff: 1
+NoScale: 0
+NoScale: 0
+OrgPt: 0.500000
+OrgPt: 0.500000
+IsUseParUV: 0
+IsStartOnGrnd: 0
+EmissionRate: 8.000000
+Angle: 0.000000
+Speed: 0.000000
+ParAcc: 0.000000
+AccDir: 0.000000, 0.000000, -1.000000
+Acc: 0.000000
+TTL: 2.500000
+ColorMin: -4605441
+ColorMax: -2644225
+ScaleMin: 0.200000
+ScaleMax: 1.000000
+RotMin: 0.000000
+RotMax: 0.000000
+IsSurface: 1
+IsBind: 1
+IsDrag: 0
+DragPow: 1.000000
+ParIniDir: 0.000000, 0.000000, 0.000000
+IsUseHSVInterp: 0
+AreaSize: 0.800000, 0.800000, 0.700000
+AffectorCount: 4
+CtrlType: 104
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Vel: 3.000000
+Acc: 0.000000
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Axis: 0.000000, 0.000000, 1.000000
+Vel: -5.235988
+Acc: 0.000000
+CtrlType: 100
+StartTime: 0.000000
+EndTime: -1.000000
+Dir: 0.000000, 0.000000, 1.000000
+Vel: 3.000000
+Acc: 0.000000
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 3844030
+Count: 3
+Color: -9982483
+TimeSpan: 700.000000
+Color: -5451015
+TimeSpan: 1000.000000
+Color: 11381754
+TimeSpan: 700.000000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 5500
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 0.800000
+Direction: -0.707107, 0.000000, 0.000000, 0.707107
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 5.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+GFXELEMENTID: 124
+Name: Unnamed13
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 物体\石头1.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 1
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 3
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 0
+TexAnimMaxTime: 0
+Quota: 30
+ParticleWidth: 0.100000
+ParticleHeight: 0.100000
+3DParticle: 0
+Facing: 0
+ScaleNoOff: 0
+NoScale: 0
+NoScale: 0
+OrgPt: 0.500000
+OrgPt: 0.500000
+IsUseParUV: 0
+IsStartOnGrnd: 0
+EmissionRate: 10.000000
+Angle: 0.000000
+Speed: 0.000000
+ParAcc: 0.000000
+AccDir: 0.000000, 0.000000, -1.000000
+Acc: 0.000000
+TTL: 2.500000
+ColorMin: -4605441
+ColorMax: -2644225
+ScaleMin: 0.500000
+ScaleMax: 1.500000
+RotMin: 0.000000
+RotMax: 6.283185
+IsSurface: 1
+IsBind: 1
+IsDrag: 0
+DragPow: 1.000000
+ParIniDir: 0.000000, 0.000000, 0.000000
+IsUseHSVInterp: 0
+AreaSize: 2.000000, 2.000000, 2.000000
+AffectorCount: 5
+CtrlType: 104
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Vel: 0.600000
+Acc: 0.000000
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Axis: 0.000000, 0.000000, 1.000000
+Vel: -3.490659
+Acc: 0.000000
+CtrlType: 100
+StartTime: 0.000000
+EndTime: -1.000000
+Dir: 0.000000, 0.000000, 1.000000
+Vel: 1.200000
+Acc: 0.000000
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 3
+Color: -1
+TimeSpan: 700.000000
+Color: -1
+TimeSpan: 1000.000000
+Color: 16777215
+TimeSpan: 700.000000
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: 0.500000, 0.010000, 2.000000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 5500
+Position: 0.000000, 0.480000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.707107, 0.707107, 0.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 200
+Name: Unnamed1
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 1
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 0
+TexAnimMaxTime: 0
+GfxPath: 人物\技能\刺客\旋风斩_旋风轨迹子效果.gfx
+OutColor: 0
+LoopFlag: 0
+PlaySpeed: 1.000000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 2000
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0

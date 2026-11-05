@@ -1,0 +1,259 @@
+MOXTVersion: 101
+IsAngelica3: 0
+DedaultScale: 1.500000
+PlaySpeed: 0.800000
+DefaultAlpha: 1.000000
+Raytrace: 0
+FaceToViewer: 0
+FadeByDist: 0
+FadeStart: 0.000000
+FadeEnd: 0.000000
+Vec: -3.174858, -0.060228, -3.129416
+Vec: 3.116532, 0.143101, 3.194116
+UseAABB: 1
+AccurateAABB: 0
+ShakeCam: 0
+ShakeDamp: 0
+NoChangeDir: 0
+2DRender: 0
+2DBackLayer: 0
+PhysExist: 0
+GFXELEMENTCOUNT: 3
+GFXELEMENTID: 200
+Name: Unnamed1
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+GfxPath: 人物\技能\剑灵\剑神无敌_刀光子.gfx
+OutColor: 0
+LoopFlag: 0
+PlaySpeed: 1.000000
+DummyUseGScale: 0
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 2000
+Position: 0.000000, 0.000000, 0.002085
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed3
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 序列\火焰06.tga
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 5
+TexCol: 6
+TexInterval: 20
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 2
+hNumber: 8
+0.024244 -0.033934 1.785507
+dwColor: ffffffff
+-1.233173 0.064500 1.016212
+dwColor: ffffffff
+0.262320 -0.033706 1.889374
+dwColor: ffffffff
+-0.995098 0.064728 1.120079
+dwColor: ffffffff
+0.745866 -0.033478 1.879075
+dwColor: ffffffff
+-0.518695 0.064956 1.113063
+dwColor: ffffffff
+1.243877 -0.033250 1.794714
+dwColor: ffffffff
+-0.045704 0.065185 1.075048
+dwColor: ffffffff
+1.887495 -0.033022 1.409954
+dwColor: ffffffff
+0.597914 0.065413 0.690289
+dwColor: ffffffff
+2.063092 -0.032795 0.830129
+dwColor: ffffffff
+0.773392 0.065640 0.107024
+dwColor: ffffffff
+2.206388 -0.032567 0.270005
+dwColor: ffffffff
+0.916687 0.065868 -0.453101
+dwColor: ffffffff
+2.043854 -0.032339 -0.495419
+dwColor: ffffffff
+0.754154 0.066096 -1.218524
+dwColor: ffffffff
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 525
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 225
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, -0.764329, 0.000000, 0.644826
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+InterpolateMode: 0
+TimeSpan: 1775
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500
+GFXELEMENTID: 210
+Name: Unnamed2
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 序列\火焰升起低精度.tga
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 8
+TexCol: 8
+TexInterval: 20
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 2
+hNumber: 8
+0.143339 -0.004818 1.914493
+dwColor: ffffffff
+-1.248364 0.050654 0.675823
+dwColor: ffffffff
+0.366965 -0.004306 2.017899
+dwColor: ffffffff
+-1.024739 0.051167 0.779228
+dwColor: ffffffff
+0.821161 -0.003794 2.007645
+dwColor: ffffffff
+-0.577251 0.051679 0.772242
+dwColor: ffffffff
+1.248388 -0.003282 1.754393
+dwColor: ffffffff
+-0.173526 0.052193 0.565132
+dwColor: ffffffff
+1.739853 -0.002769 1.311452
+dwColor: ffffffff
+0.317941 0.052705 0.122189
+dwColor: ffffffff
+2.077688 -0.002256 0.648672
+dwColor: ffffffff
+0.655660 0.053218 -0.544017
+dwColor: ffffffff
+2.058971 -0.001743 -0.094863
+dwColor: ffffffff
+0.636941 0.053731 -1.287553
+dwColor: ffffffff
+2.073964 -0.040152 -1.096633
+dwColor: ffffffff
+0.432628 0.089011 -1.949270
+dwColor: ffffffff
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 750
+Position: 0.000000, 0.000000, 0.000000
+Color: -922746881
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+InterpolateMode: 0
+TimeSpan: 1125
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -500

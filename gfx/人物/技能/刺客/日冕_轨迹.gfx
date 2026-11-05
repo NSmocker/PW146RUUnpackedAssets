@@ -1,0 +1,1481 @@
+MOXTVersion: 96
+IsAngelica3: 0
+DedaultScale: 1.000000
+PlaySpeed: 1.000000
+DefaultAlpha: 1.000000
+Raytrace: 0
+FaceToViewer: 0
+FadeByDist: 0
+FadeStart: 0.000000
+FadeEnd: 0.000000
+Vec: -14.569646, -7.869557, -26.250652
+Vec: 12.228714, 12.876722, 11.501616
+UseAABB: 1
+AccurateAABB: 0
+ShakeCam: 0
+ShakeDamp: 0
+NoChangeDir: 0
+2DRender: 0
+2DBackLayer: 0
+PhysExist: 0
+GFXELEMENTCOUNT: 17
+GFXELEMENTID: 110
+Name: Unnamed1
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 烟火\烟雾03.tga
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 5
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+OrgPos1: 0.700000, 0.000000, 0.000000
+OrgPos2: -0.700000, 0.000000, 0.000000
+EnableMat: 0
+EnableOrgPos1: 0
+EnableOrgPos2: 0
+SegLife: 500
+Bind: 0
+Spline: 1
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 625
+Position: 0.000000, 0.000000, 0.000000
+Color: -16383979
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 10.471975
+Acc: 0.000000
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 20
+Pos: 1.039724, -1.139053, -0.981961
+Pos: -1.111264, 0.780306, 0.000000
+Pos: -1.504177, 1.540239, 0.815468
+Pos: -1.188078, 2.051012, 1.750371
+Pos: -0.061418, 2.344415, 2.045128
+Pos: 1.099244, 2.499987, 1.147272
+Pos: 1.240000, 2.607758, -0.600000
+Pos: -0.118824, 2.743086, -1.675587
+Pos: -1.839999, 2.950403, -1.282015
+Pos: -2.558184, 3.130472, 0.260000
+Pos: -1.746658, 3.154197, 2.147141
+Pos: 0.265645, 3.579791, 2.392595
+Pos: 2.055295, 3.266968, 1.659352
+Pos: 2.727515, 3.232207, 0.000000
+Pos: 1.963303, 3.183160, -2.102954
+Pos: -0.078571, 3.394705, -3.135356
+Pos: -2.324495, 3.504205, -2.118861
+Pos: -3.269515, 3.616227, 0.263874
+Pos: -2.147753, 3.615432, 3.073512
+Pos: 0.010471, 3.576767, 3.791080
+CtrlType: 109
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 0.500000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+InterpolateMode: 0
+TimeSpan: 625
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 4
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: 5.235988
+Acc: 0.000000
+CtrlType: 100
+StartTime: 0.000000
+EndTime: -1.000000
+Dir: 1.000000, 0.000000, 0.000000
+Vel: 20.000000
+Acc: 0.000000
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -1000
+CtrlType: 100
+StartTime: 0.000000
+EndTime: -1.000000
+Dir: 0.000000, 0.000000, -1.000000
+Vel: 3.000000
+Acc: 20.000000
+GFXELEMENTID: 110
+Name: Unnamed2
+SrcBlend: 5
+DestBlend: 6
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 烟火\烟雾03.tga
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 5
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+OrgPos1: 0.000000, 0.400000, 0.400000
+OrgPos2: 0.000000, -0.800000, -0.800000
+EnableMat: 0
+EnableOrgPos1: 0
+EnableOrgPos2: 0
+SegLife: 500
+Bind: 0
+Spline: 1
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 625
+Position: 0.000000, 0.000000, 0.000000
+Color: -16383979
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 6.981317
+Acc: 0.000000
+CtrlType: 109
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 0.700000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 20
+Pos: 1.039724, -1.139053, -0.981961
+Pos: -1.111264, 0.780306, 0.000000
+Pos: -1.504177, 1.540239, 0.815468
+Pos: -1.188078, 2.051012, 1.750371
+Pos: -0.061418, 2.344415, 2.045128
+Pos: 1.099244, 2.499987, 1.147272
+Pos: 1.240000, 2.607758, -0.600000
+Pos: -0.118824, 2.743086, -1.675587
+Pos: -1.839999, 2.950403, -1.282015
+Pos: -2.558184, 3.130472, 0.260000
+Pos: -1.746658, 3.154197, 2.147141
+Pos: 0.265645, 3.579791, 2.392595
+Pos: 2.055295, 3.266968, 1.659352
+Pos: 2.727515, 3.232207, 0.000000
+Pos: 1.963303, 3.183160, -2.102954
+Pos: -0.078571, 3.394705, -3.135356
+Pos: -2.324495, 3.504205, -2.118861
+Pos: -3.269515, 3.616227, 0.263874
+Pos: -2.147753, 3.615432, 3.073512
+Pos: 0.010471, 3.576767, 3.791080
+InterpolateMode: 0
+TimeSpan: 625
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -1000
+CtrlType: 100
+StartTime: 0.000000
+EndTime: -1.000000
+Dir: 1.000000, 0.000000, 0.000000
+Vel: 20.000000
+Acc: 0.000000
+CtrlType: 100
+StartTime: 0.000000
+EndTime: -1.000000
+Dir: 0.000000, 0.000000, -1.000000
+Vel: 3.000000
+Acc: 20.000000
+GFXELEMENTID: 110
+Name: Unnamed3
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 轨迹\紫焰弹.DDS
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+OrgPos1: 0.750000, 0.000000, 0.000000
+OrgPos2: -0.750000, 0.000000, 0.000000
+EnableMat: 0
+EnableOrgPos1: 0
+EnableOrgPos2: 0
+SegLife: 500
+Bind: 0
+Spline: 0
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 625
+Position: 0.000000, 0.000000, 0.000000
+Color: -16383979
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 10.471975
+Acc: 0.000000
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 20
+Pos: 1.039724, -1.139053, -0.981961
+Pos: -1.111264, 0.780306, 0.000000
+Pos: -1.504177, 1.540239, 0.815468
+Pos: -1.188078, 2.051012, 1.750371
+Pos: -0.061418, 2.344415, 2.045128
+Pos: 1.099244, 2.499987, 1.147272
+Pos: 1.240000, 2.607758, -0.600000
+Pos: -0.118824, 2.743086, -1.675587
+Pos: -1.839999, 2.950403, -1.282015
+Pos: -2.558184, 3.130472, 0.260000
+Pos: -1.746658, 3.154197, 2.147141
+Pos: 0.265645, 3.579791, 2.392595
+Pos: 2.055295, 3.266968, 1.659352
+Pos: 2.727515, 3.232207, 0.000000
+Pos: 1.963303, 3.183160, -2.102954
+Pos: -0.078571, 3.394705, -3.135356
+Pos: -2.324495, 3.504205, -2.118861
+Pos: -3.269515, 3.616227, 0.263874
+Pos: -2.147753, 3.615432, 3.073512
+Pos: 0.010471, 3.576767, 3.791080
+InterpolateMode: 0
+TimeSpan: 625
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 4
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: 5.235988
+Acc: 0.000000
+CtrlType: 100
+StartTime: 0.000000
+EndTime: -1.000000
+Dir: 1.000000, 0.000000, 0.000000
+Vel: 20.000000
+Acc: 0.000000
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -1000
+CtrlType: 100
+StartTime: 0.000000
+EndTime: -1.000000
+Dir: 0.000000, 0.000000, -1.000000
+Vel: 3.000000
+Acc: 20.000000
+GFXELEMENTID: 110
+Name: Unnamed4
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 轨迹\紫焰弹.DDS
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+OrgPos1: 0.000000, 0.750000, 0.750000
+OrgPos2: 0.000000, -0.750000, -0.750000
+EnableMat: 0
+EnableOrgPos1: 0
+EnableOrgPos2: 0
+SegLife: 500
+Bind: 0
+Spline: 0
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 625
+Position: 0.000000, 0.000000, 0.000000
+Color: -16383979
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 6.981317
+Acc: 0.000000
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 20
+Pos: 1.039724, -1.139053, -0.981961
+Pos: -1.111264, 0.780306, 0.000000
+Pos: -1.504177, 1.540239, 0.815468
+Pos: -1.188078, 2.051012, 1.750371
+Pos: -0.061418, 2.344415, 2.045128
+Pos: 1.099244, 2.499987, 1.147272
+Pos: 1.240000, 2.607758, -0.600000
+Pos: -0.118824, 2.743086, -1.675587
+Pos: -1.839999, 2.950403, -1.282015
+Pos: -2.558184, 3.130472, 0.260000
+Pos: -1.746658, 3.154197, 2.147141
+Pos: 0.265645, 3.579791, 2.392595
+Pos: 2.055295, 3.266968, 1.659352
+Pos: 2.727515, 3.232207, 0.000000
+Pos: 1.963303, 3.183160, -2.102954
+Pos: -0.078571, 3.394705, -3.135356
+Pos: -2.324495, 3.504205, -2.118861
+Pos: -3.269515, 3.616227, 0.263874
+Pos: -2.147753, 3.615432, 3.073512
+Pos: 0.010471, 3.576767, 3.791080
+InterpolateMode: 0
+TimeSpan: 625
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -1000
+CtrlType: 100
+StartTime: 0.000000
+EndTime: -1.000000
+Dir: 1.000000, 0.000000, 0.000000
+Vel: 20.000000
+Acc: 0.000000
+CtrlType: 100
+StartTime: 0.000000
+EndTime: -1.000000
+Dir: 0.000000, 0.000000, -1.000000
+Vel: 3.000000
+Acc: 20.000000
+GFXELEMENTID: 110
+Name: Unnamed5
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\纹理54.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+OrgPos1: 0.500000, 0.000000, 0.000000
+OrgPos2: -0.500000, 0.000000, 0.000000
+EnableMat: 0
+EnableOrgPos1: 0
+EnableOrgPos2: 0
+SegLife: 500
+Bind: 0
+Spline: 0
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 625
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 10.471975
+Acc: 0.000000
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 20
+Pos: 1.039724, -1.139053, -0.981961
+Pos: -1.111264, 0.780306, 0.000000
+Pos: -1.504177, 1.540239, 0.815468
+Pos: -1.188078, 2.051012, 1.750371
+Pos: -0.061418, 2.344415, 2.045128
+Pos: 1.099244, 2.499987, 1.147272
+Pos: 1.240000, 2.607758, -0.600000
+Pos: -0.118824, 2.743086, -1.675587
+Pos: -1.839999, 2.950403, -1.282015
+Pos: -2.558184, 3.130472, 0.260000
+Pos: -1.746658, 3.154197, 2.147141
+Pos: 0.265645, 3.579791, 2.392595
+Pos: 2.055295, 3.266968, 1.659352
+Pos: 2.727515, 3.232207, 0.000000
+Pos: 1.963303, 3.183160, -2.102954
+Pos: -0.078571, 3.394705, -3.135356
+Pos: -2.324495, 3.504205, -2.118861
+Pos: -3.269515, 3.616227, 0.263874
+Pos: -2.147753, 3.615432, 3.073512
+Pos: 0.010471, 3.576767, 3.791080
+InterpolateMode: 0
+TimeSpan: 625
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 4
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: 5.235988
+Acc: 0.000000
+CtrlType: 100
+StartTime: 0.000000
+EndTime: -1.000000
+Dir: 1.000000, 0.000000, 0.000000
+Vel: 20.000000
+Acc: 0.000000
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -1000
+CtrlType: 100
+StartTime: 0.000000
+EndTime: -1.000000
+Dir: 0.000000, 0.000000, -1.000000
+Vel: 3.000000
+Acc: 20.000000
+GFXELEMENTID: 110
+Name: Unnamed6
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 轨迹\轨迹_36_td.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+OrgPos1: 0.000000, 0.500000, 0.500000
+OrgPos2: 0.000000, -0.500000, -0.500000
+EnableMat: 0
+EnableOrgPos1: 0
+EnableOrgPos2: 0
+SegLife: 500
+Bind: 0
+Spline: 0
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 625
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 6.981317
+Acc: 0.000000
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 20
+Pos: 1.039724, -1.139053, -0.981961
+Pos: -1.111264, 0.780306, 0.000000
+Pos: -1.504177, 1.540239, 0.815468
+Pos: -1.188078, 2.051012, 1.750371
+Pos: -0.061418, 2.344415, 2.045128
+Pos: 1.099244, 2.499987, 1.147272
+Pos: 1.240000, 2.607758, -0.600000
+Pos: -0.118824, 2.743086, -1.675587
+Pos: -1.839999, 2.950403, -1.282015
+Pos: -2.558184, 3.130472, 0.260000
+Pos: -1.746658, 3.154197, 2.147141
+Pos: 0.265645, 3.579791, 2.392595
+Pos: 2.055295, 3.266968, 1.659352
+Pos: 2.727515, 3.232207, 0.000000
+Pos: 1.963303, 3.183160, -2.102954
+Pos: -0.078571, 3.394705, -3.135356
+Pos: -2.324495, 3.504205, -2.118861
+Pos: -3.269515, 3.616227, 0.263874
+Pos: -2.147753, 3.615432, 3.073512
+Pos: 0.010471, 3.576767, 3.791080
+InterpolateMode: 0
+TimeSpan: 625
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -1000
+CtrlType: 100
+StartTime: 0.000000
+EndTime: -1.000000
+Dir: 1.000000, 0.000000, 0.000000
+Vel: 20.000000
+Acc: 0.000000
+CtrlType: 100
+StartTime: 0.000000
+EndTime: -1.000000
+Dir: 0.000000, 0.000000, -1.000000
+Vel: 3.000000
+Acc: 20.000000
+GFXELEMENTID: 200
+Name: Unnamed7
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+GfxPath: 人物\技能\刺客\日冕_轨迹子.gfx
+OutColor: 0
+LoopFlag: 0
+PlaySpeed: 1.000000
+DummyUseGScale: 0
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 625
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.400000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 20
+Pos: 0.000000, 0.000000, 0.000000
+Pos: -1.111264, 0.780306, 0.000000
+Pos: -1.504177, 1.540239, 0.815468
+Pos: -1.188078, 2.051012, 1.750371
+Pos: -0.061418, 2.344415, 2.045128
+Pos: 1.099244, 2.499987, 1.147272
+Pos: 1.240000, 2.607758, -0.600000
+Pos: -0.118824, 2.743086, -1.675587
+Pos: -1.839999, 2.950403, -1.282015
+Pos: -2.558184, 3.130472, 0.260000
+Pos: -1.746658, 3.154197, 2.147141
+Pos: 0.265645, 3.579791, 2.392595
+Pos: 2.055295, 3.266968, 1.659352
+Pos: 2.727515, 3.232207, 0.000000
+Pos: 1.963303, 3.183160, -2.102954
+Pos: -0.078571, 3.394705, -3.135356
+Pos: -2.324495, 3.504205, -2.118861
+Pos: -3.269515, 3.616227, 0.263874
+Pos: -2.147753, 3.615432, 3.073512
+Pos: 0.010471, 3.576767, 3.791080
+InterpolateMode: 0
+TimeSpan: 1375
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 100
+StartTime: 0.000000
+EndTime: -1.000000
+Dir: 0.000000, 0.000000, 0.000000
+Vel: 0.000000
+Acc: 0.000000
+CtrlType: 100
+StartTime: 0.000000
+EndTime: -1.000000
+Dir: 0.000000, 0.000000, -1.000000
+Vel: 3.000000
+Acc: 20.000000
+GFXELEMENTID: 200
+Name: Unnamed8
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+GfxPath: 人物\技能\刺客\日冕_球子01.gfx
+OutColor: 0
+LoopFlag: 0
+PlaySpeed: 1.000000
+DummyUseGScale: 0
+StartTime: 275
+KEYPOINTCOUNT: 3
+InterpolateMode: 0
+TimeSpan: 975
+Position: -0.542414, 3.158630, 2.362316
+Color: -1
+Scale: 6.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 106
+StartTime: 0.000000
+EndTime: 0.450000
+ScaleChage: -9.000000, 0.010000, 9999.000000
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 3
+Color: -1
+TimeSpan: 300.000000
+Color: -1
+TimeSpan: 100.000000
+Color: -1
+TimeSpan: 100.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: 175
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 3
+Pos: -0.539991, 3.152585, 2.379853
+Pos: -0.519245, 1.981710, 3.699683
+Pos: -0.485726, 0.699724, 4.999903
+InterpolateMode: 0
+TimeSpan: 75
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: 40.000000, 0.010000, 9999.000000
+GFXELEMENTID: 200
+Name: Unnamed9
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+GfxPath: 人物\技能\刺客\日冕_球子01.gfx
+OutColor: 0
+LoopFlag: 0
+PlaySpeed: 1.000000
+DummyUseGScale: 0
+StartTime: 350
+KEYPOINTCOUNT: 3
+InterpolateMode: 0
+TimeSpan: 950
+Position: 2.240959, 2.854814, 1.048796
+Color: -1
+Scale: 6.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 106
+StartTime: 0.000000
+EndTime: 0.450000
+ScaleChage: -8.000000, 0.010000, 9999.000000
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 3
+Color: -1
+TimeSpan: 300.000000
+Color: -1
+TimeSpan: 100.000000
+Color: -1
+TimeSpan: 100.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: 175
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 3
+Pos: 2.236194, 2.817283, 1.099905
+Pos: 3.737152, 1.531985, 1.535377
+Pos: 4.757176, 0.701046, 1.779089
+InterpolateMode: 0
+TimeSpan: 75
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: 40.000000, 0.010000, 9999.000000
+GFXELEMENTID: 200
+Name: Unnamed10
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+GfxPath: 人物\技能\刺客\日冕_球子01.gfx
+OutColor: 0
+LoopFlag: 0
+PlaySpeed: 1.000000
+DummyUseGScale: 0
+StartTime: 450
+KEYPOINTCOUNT: 3
+InterpolateMode: 0
+TimeSpan: 900
+Position: 0.219037, 3.498558, -2.639683
+Color: -1
+Scale: 6.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 106
+StartTime: 0.000000
+EndTime: 0.450000
+ScaleChage: -9.000000, 0.010000, 9999.000000
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 3
+Color: -1
+TimeSpan: 300.000000
+Color: -1
+TimeSpan: 100.000000
+Color: -1
+TimeSpan: 100.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: 175
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 3
+Pos: 0.240000, 3.499940, -2.637865
+Pos: 0.768839, 2.096797, -4.361003
+Pos: 1.381901, 0.701807, -6.199434
+InterpolateMode: 0
+TimeSpan: 75
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: 40.000000, 0.010000, 9999.000000
+GFXELEMENTID: 200
+Name: Unnamed11
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+GfxPath: 人物\技能\刺客\日冕_球子01.gfx
+OutColor: 0
+LoopFlag: 0
+PlaySpeed: 1.000000
+DummyUseGScale: 0
+StartTime: 550
+KEYPOINTCOUNT: 3
+InterpolateMode: 0
+TimeSpan: 725
+Position: -3.678590, 3.136092, -0.290685
+Color: -1
+Scale: 6.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 106
+StartTime: 0.000000
+EndTime: 0.450000
+ScaleChage: -8.000000, 0.010000, 9999.000000
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 3
+Color: -1
+TimeSpan: 300.000000
+Color: -1
+TimeSpan: 100.000000
+Color: -1
+TimeSpan: 100.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: 175
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 3
+Pos: -3.666697, 3.054895, -0.301164
+Pos: -5.333522, 1.574425, -1.183683
+Pos: -6.279993, 0.680766, -1.729781
+InterpolateMode: 0
+TimeSpan: 75
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: 40.000000, 0.010000, 9999.000000
+GFXELEMENTID: 200
+Name: Unnamed12
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+GfxPath: 人物\技能\刺客\日冕_球子01.gfx
+OutColor: 0
+LoopFlag: 0
+PlaySpeed: 1.000000
+DummyUseGScale: 0
+StartTime: 625
+KEYPOINTCOUNT: 3
+InterpolateMode: 0
+TimeSpan: 675
+Position: -2.089448, 4.182471, 2.361166
+Color: -1
+Scale: 6.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 106
+StartTime: 0.000000
+EndTime: 0.450000
+ScaleChage: -9.500000, 0.010000, 9999.000000
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 3
+Color: -1
+TimeSpan: 300.000000
+Color: -1
+TimeSpan: 100.000000
+Color: -1
+TimeSpan: 100.000000
+AlphaOnly: 0
+InterpolateMode: 0
+TimeSpan: 200
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 3
+Pos: -2.070252, 4.195332, 2.345380
+Pos: -3.337061, 2.719595, 3.953949
+Pos: -5.162887, 0.600004, 6.092780
+InterpolateMode: 0
+TimeSpan: 75
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: 40.000000, 0.010000, 9999.000000
+GFXELEMENTID: 200
+Name: Unnamed14
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+GfxPath: 人物\技能\刺客\日冕_施放落球爆子.gfx
+OutColor: 0
+LoopFlag: 0
+PlaySpeed: 1.000000
+DummyUseGScale: 0
+StartTime: 1225
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 1500
+Position: -0.542414, 3.158630, 2.362316
+Color: -1
+Scale: 1.800000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 200
+Name: Unnamed15
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+GfxPath: 人物\技能\刺客\日冕_施放落球爆子.gfx
+OutColor: 0
+LoopFlag: 0
+PlaySpeed: 1.000000
+DummyUseGScale: 0
+StartTime: 1275
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 1500
+Position: 2.240959, 2.854814, 1.048796
+Color: -1
+Scale: 1.800000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 200
+Name: Unnamed16
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+GfxPath: 人物\技能\刺客\日冕_施放落球爆子.gfx
+OutColor: 0
+LoopFlag: 0
+PlaySpeed: 1.000000
+DummyUseGScale: 0
+StartTime: 1325
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 1500
+Position: 0.219037, 3.498558, -2.639683
+Color: -1
+Scale: 1.800000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 200
+Name: Unnamed17
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+GfxPath: 人物\技能\刺客\日冕_施放落球爆子.gfx
+OutColor: 0
+LoopFlag: 0
+PlaySpeed: 1.000000
+DummyUseGScale: 0
+StartTime: 1250
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 1500
+Position: -3.678590, 3.136092, -0.290685
+Color: -1
+Scale: 1.800000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 200
+Name: Unnamed18
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+GfxPath: 人物\技能\刺客\日冕_施放落球爆子.gfx
+OutColor: 0
+LoopFlag: 0
+PlaySpeed: 1.000000
+DummyUseGScale: 0
+StartTime: 1275
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 1500
+Position: -2.089448, 4.182471, 2.361166
+Color: -1
+Scale: 1.800000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0

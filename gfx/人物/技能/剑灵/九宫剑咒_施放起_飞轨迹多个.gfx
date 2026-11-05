@@ -1,0 +1,325 @@
+MOXTVersion: 89
+IsAngelica3: 0
+DedaultScale: 1.000000
+PlaySpeed: 1.000000
+DefaultAlpha: 1.000000
+Raytrace: 0
+FaceToViewer: 0
+FadeByDist: 0
+FadeStart: 0.000000
+FadeEnd: 0.000000
+Vec: -3.481318, -2.269439, -3.427717
+Vec: 3.160123, 1.770208, 3.229044
+UseAABB: 1
+AccurateAABB: 0
+ShakeCam: 0
+ShakeDamp: 0
+NoChangeDir: 0
+2DRender: 0
+2DBackLayer: 0
+PhysExist: 0
+GFXELEMENTCOUNT: 4
+GFXELEMENTID: 200
+Name: Unnamed28
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 0
+TexAnimMaxTime: 0
+GfxPath: 人物\技能\剑灵\九宫剑咒_施放起_飞轨迹.gfx
+OutColor: 1
+LoopFlag: 0
+PlaySpeed: 1.000000
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 1125
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.500000
+Direction: 0.000000, -0.906308, 0.000000, -0.422618
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 1
+Count: 13
+Pos: -2.092444, 1.318662, 0.071705
+Pos: -1.492277, 0.459292, -0.911121
+Pos: -0.517924, -0.341512, -0.880695
+Pos: 0.130316, -0.637052, 0.056397
+Pos: 0.898317, -0.419988, 0.949825
+Pos: 1.840012, 0.059999, 1.180000
+Pos: 2.524178, 0.542520, 0.927574
+Pos: 2.797024, 0.897767, 0.317545
+Pos: 2.694734, 0.979338, -0.475878
+Pos: 2.067372, 0.600112, -1.093075
+Pos: 1.239782, 0.220606, -1.238274
+Pos: 0.419925, 0.039966, -0.845601
+Pos: 0.011700, 0.000000, -0.003718
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: -1.000000, 0.010000, 9999.000000
+CtrlType: 105
+StartTime: 0.200000
+EndTime: -1.000000
+ColorDelta: 0, -80, -80, 0
+InterpolateMode: 0
+TimeSpan: 375
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 200
+Name: Unnamed3
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 0
+TexAnimMaxTime: 0
+GfxPath: 人物\技能\剑灵\九宫剑咒_施放起_飞轨迹.gfx
+OutColor: 1
+LoopFlag: 0
+PlaySpeed: 1.000000
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 1125
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.500000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 1
+Count: 13
+Pos: 1.152779, -2.188217, 0.071705
+Pos: 1.062704, -1.143897, -0.911121
+Pos: 0.619291, 0.036796, -0.880695
+Pos: 0.205669, 0.616861, 0.056397
+Pos: -0.567971, 0.812879, 0.949825
+Pos: -1.623497, 0.868045, 1.180000
+Pos: -2.457262, 0.792253, 0.927574
+Pos: -2.871177, 0.621023, 0.317545
+Pos: -2.823377, 0.499236, -0.475878
+Pos: -2.090453, 0.513973, -1.093075
+Pos: -1.183985, 0.428841, -1.238274
+Pos: -0.383649, 0.175351, -0.845601
+Pos: -0.010132, 0.005850, -0.003718
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: -1.000000, 0.010000, 9999.000000
+CtrlType: 105
+StartTime: 0.200000
+EndTime: -1.000000
+ColorDelta: 0, -80, -80, 0
+InterpolateMode: 0
+TimeSpan: 375
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 200
+Name: Unnamed1
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 0
+TexAnimMaxTime: 0
+GfxPath: 人物\技能\剑灵\九宫剑咒_施放起_飞轨迹.gfx
+OutColor: 1
+LoopFlag: 0
+PlaySpeed: 1.000000
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 1125
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.500000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 1
+Count: 13
+Pos: 0.071705, -2.188217, -1.152779
+Pos: -0.911121, -1.143897, -1.062704
+Pos: -0.880695, 0.036796, -0.619291
+Pos: 0.056397, 0.616861, -0.205669
+Pos: 0.949825, 0.812879, 0.567971
+Pos: 1.180000, 0.868045, 1.623497
+Pos: 0.927574, 0.792253, 2.457262
+Pos: 0.317545, 0.621023, 2.871177
+Pos: -0.475878, 0.499236, 2.823377
+Pos: -1.093075, 0.513973, 2.090453
+Pos: -1.238274, 0.428841, 1.183985
+Pos: -0.845601, 0.175351, 0.383649
+Pos: -0.003718, 0.005850, 0.010132
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: -1.000000, 0.010000, 9999.000000
+CtrlType: 105
+StartTime: 0.200000
+EndTime: -1.000000
+ColorDelta: 0, -80, -80, 0
+InterpolateMode: 0
+TimeSpan: 375
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 200
+Name: Unnamed4
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 0
+TexAnimMaxTime: 0
+GfxPath: 人物\技能\剑灵\九宫剑咒_施放起_飞轨迹.gfx
+OutColor: 1
+LoopFlag: 0
+PlaySpeed: 1.000000
+StartTime: 0
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 1125
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.500000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 1
+Count: 13
+Pos: 0.071705, 1.318662, 2.092444
+Pos: -0.911121, 0.459292, 1.492277
+Pos: -0.880695, -0.341512, 0.517924
+Pos: 0.056397, -0.637052, -0.130316
+Pos: 0.949825, -0.419988, -0.898317
+Pos: 1.180000, 0.059999, -1.840012
+Pos: 0.927574, 0.542520, -2.524178
+Pos: 0.317545, 0.897767, -2.797024
+Pos: -0.475878, 0.979338, -2.694734
+Pos: -1.093075, 0.600112, -2.067372
+Pos: -1.238274, 0.220606, -1.239782
+Pos: -0.845601, 0.039966, -0.419925
+Pos: -0.003718, 0.000000, -0.011700
+CtrlType: 106
+StartTime: 0.000000
+EndTime: -1.000000
+ScaleChage: -1.000000, 0.010000, 9999.000000
+CtrlType: 105
+StartTime: 0.200000
+EndTime: -1.000000
+ColorDelta: 0, -80, -80, 0
+InterpolateMode: 0
+TimeSpan: 375
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
