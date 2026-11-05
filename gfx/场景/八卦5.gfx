@@ -1,0 +1,472 @@
+MOXTVersion: 30
+DedaultScale: 1.000000
+PlaySpeed: 1.000000
+DefaultAlpha: 1.000000
+Raytrace: 0
+FadeByDist: 0
+FadeStart: 0.000000
+FadeEnd: 0.000000
+Vec: -7.192423, -0.000002, -4.504199
+Vec: 7.349348, 19.999998, 4.504199
+ShakeCam: 0
+GFXELEMENTCOUNT: 10
+GFXELEMENTID: 100
+Name: Unnamed1
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 图案\八卦内圈.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+Width: 2.000000
+Height: 2.000000
+RotFromView: 0
+GrndNormOnly: 0
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -32704
+Scale: 1.000000
+Direction: -0.707107, 0.000000, 0.000000, 0.707107
+Rad_2D: 0.000000
+CtrlMethodCount: 3
+CtrlType: 107
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 500.000000
+WaveLen: 10
+Persistence: 0.250000
+OctaveNum: 5
+BaseColor: 1849469177
+CtrlType: 109
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 0.200000
+WaveLen: 1000
+Persistence: 0.250000
+OctaveNum: 5
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 0.174533
+Acc: 0.000000
+GFXELEMENTID: 140
+Name: Unnamed9
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: 圆环光\circle030.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+Radius: 1.900000
+Height: 15.000000
+Pitch: 0.000000
+Sects: 0
+NoRadScale: 1
+NoHeiScale: 0
+OrgAtCenter: 0
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -8355585
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: 0.872665
+Acc: 0.000000
+GFXELEMENTID: 121
+Name: 1
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 10
+RepeatDelay: 0
+TexFile: 粒子\xing4.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+Quota: -1
+ParticleWidth: 0.600000
+ParticleHeight: 0.600000
+3DParticle: 0
+Facing: 0
+ScaleNoOff: 0
+EmissionRate: 3.000000
+Angle: 0.000000
+Speed: 0.100000
+ParAcc: 0.000000
+AccDir: 0.000000, 0.000000, 0.000000
+Acc: 0.000000
+TTL: 10.000000
+ColorMin: -1
+ColorMax: -1
+ScaleMin: 0.200000
+ScaleMax: 0.100000
+RotMin: 0.000000
+RotMax: 0.000000
+IsSurface: 0
+IsBind: 1
+AreaSize: 7.000000, 7.000000, 3.000000
+AffectorCount: 3
+CtrlType: 104
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 1.000000, 1.000000, 1.000000
+Vel: 0.100000
+Acc: 0.000000
+CtrlType: 107
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 400.000000
+WaveLen: 100
+Persistence: 0.250000
+OctaveNum: 5
+BaseColor: -1593835521
+CtrlType: 100
+StartTime: 0.000000
+EndTime: -1.000000
+Dir: 0.000000, 1.000000, 0.000000
+Vel: 0.300000
+Acc: 0.000000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 4.762370, -0.041420
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.999048, 0.000000, 0.043619
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 0.052360
+Acc: 0.000000
+GFXELEMENTID: 140
+Name: Unnamed7
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: 圆环光\maoci2.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+Radius: 3.500000
+Height: 20.000000
+Pitch: 0.000000
+Sects: 8
+NoRadScale: 1
+NoHeiScale: 0
+OrgAtCenter: 0
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 1150
+Position: 0.000000, 0.000000, 0.000000
+Color: -8355585
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 200, 200, 200, 200
+GFXELEMENTID: 100
+Name: Unnamed10
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 图案\八卦外圈.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+Width: 3.250000
+Height: 3.250000
+RotFromView: 0
+GrndNormOnly: 0
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -32704
+Scale: 1.000000
+Direction: -0.707107, 0.000000, 0.000000, 0.707107
+Rad_2D: 0.349066
+CtrlMethodCount: 2
+CtrlType: 107
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 500.000000
+WaveLen: 10
+Persistence: 0.250000
+OctaveNum: 5
+BaseColor: 1849469177
+CtrlType: 109
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 0.200000
+WaveLen: 1000
+Persistence: 0.250000
+OctaveNum: 5
+GFXELEMENTID: 121
+Name: Unnamed12
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 10
+RepeatDelay: 0
+TexFile: 粒子\xing4.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+Quota: -1
+ParticleWidth: 0.600000
+ParticleHeight: 0.600000
+3DParticle: 0
+Facing: 0
+ScaleNoOff: 0
+EmissionRate: 3.000000
+Angle: 0.000000
+Speed: 0.100000
+ParAcc: 0.000000
+AccDir: 0.000000, 0.000000, 0.000000
+Acc: 0.000000
+TTL: 10.000000
+ColorMin: -1
+ColorMax: -1
+ScaleMin: 0.200000
+ScaleMax: 0.100000
+RotMin: 0.000000
+RotMax: 0.000000
+IsSurface: 0
+IsBind: 1
+AreaSize: 7.000000, 7.000000, 3.000000
+AffectorCount: 3
+CtrlType: 104
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 1.000000, 1.000000, 1.000000
+Vel: 0.100000
+Acc: 0.000000
+CtrlType: 107
+StartTime: 0.000000
+EndTime: -1.000000
+BufLen: 256
+Amplitude: 400.000000
+WaveLen: 100
+Persistence: 0.250000
+OctaveNum: 5
+BaseColor: -1593835521
+CtrlType: 100
+StartTime: 0.000000
+EndTime: -1.000000
+Dir: 0.000000, 1.000000, 0.000000
+Vel: 0.300000
+Acc: 0.000000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 4.762370, -0.041420
+Color: -1
+Scale: 1.000000
+Direction: -0.368639, 0.109076, 0.337796, 0.859129
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 0.034907
+Acc: 0.000000
+GFXELEMENTID: 140
+Name: Unnamed13
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 0
+TexFile: 圆环光\circle032.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+Radius: 1.900000
+Height: 15.000000
+Pitch: 0.000000
+Sects: 0
+NoRadScale: 1
+NoHeiScale: 0
+OrgAtCenter: 0
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -8355585
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: 0.872665
+Acc: 0.000000
+GFXELEMENTID: 102
+Name: Unnamed17
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 图案\八卦外圈.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+Width: 2.500000
+Height: 2.500000
+RotFromView: 0
+GrndNormOnly: 0
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 6.099761, 0.000000
+Color: -16711681
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 1.745329
+Acc: 0.000000
+GFXELEMENTID: 100
+Name: Unnamed18
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 图案\八卦内圈.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+Width: 1.750000
+Height: 1.750000
+RotFromView: 0
+GrndNormOnly: 0
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 6.262045, 0.000000
+Color: -15338771
+Scale: 1.000000
+Direction: 0.000000, 0.707107, 0.000000, 0.707107
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 101
+StartTime: 0.000000
+EndTime: -1.000000
+Vel: 1.745329
+Acc: 0.000000
+GFXELEMENTID: 150
+Name: Unnamed19
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 4
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 0
+LightNum: 0
+WaveLen: 0.000000
+Interval: 100
+Width: 0.000000
+Width: 0.000000
+Alpha: 1.000000
+Alpha: 1.000000
+Amplitude: 0.000000
+Pos1Enable: 0
+Pos2Enable: 0
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 2000
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0

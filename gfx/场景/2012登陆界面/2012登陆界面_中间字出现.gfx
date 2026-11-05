@@ -1,0 +1,735 @@
+MOXTVersion: 101
+IsAngelica3: 0
+DedaultScale: 1.000000
+PlaySpeed: 1.000000
+DefaultAlpha: 1.000000
+Raytrace: 0
+FaceToViewer: 0
+FadeByDist: 0
+FadeStart: 10.000000
+FadeEnd: 50.000000
+Vec: -6.944672, -1.926695, -6.805758
+Vec: 9.515336, 5.016617, 17.114807
+UseAABB: 1
+AccurateAABB: 0
+ShakeCam: 0
+ShakeDamp: 0
+NoChangeDir: 0
+2DRender: 0
+2DBackLayer: 0
+PhysExist: 0
+GFXELEMENTCOUNT: 9
+GFXELEMENTID: 200
+Name: Unnamed16
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+GfxPath: 场景\2012登陆界面\2012登陆界面_中间字出现子效果01.gfx
+OutColor: 0
+LoopFlag: 0
+PlaySpeed: 1.000000
+DummyUseGScale: 0
+StartTime: 0
+KEYPOINTCOUNT: 3
+InterpolateMode: 0
+TimeSpan: 1800
+Position: 0.000000, 0.000000, -5.000000
+Color: -1
+Scale: 4.000000
+Direction: -0.000000, 1.000000, -0.000000, 0.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 102
+StartTime: 0.000000
+EndTime: 1.800000
+Pos: 0.000000, 0.000000, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: -1.745329
+Acc: 0.000000
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 1
+Color: -1
+TimeSpan: 1000.000000
+AlphaOnly: 1
+InterpolateMode: 0
+TimeSpan: 1325
+Position: 0.000000, 0.000000, 5.000000
+Color: -1
+Scale: 4.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 100
+StartTime: 0.000000
+EndTime: 1.475000
+Dir: 1.000000, 0.000000, 0.000000
+Vel: -3.000000
+Acc: 3.900000
+InterpolateMode: 0
+TimeSpan: 1000
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -1200
+GFXELEMENTID: 200
+Name: Unnamed17
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+GfxPath: 场景\2012登陆界面\2012登陆界面_中间字出现子效果02.gfx
+OutColor: 0
+LoopFlag: 0
+PlaySpeed: 1.000000
+DummyUseGScale: 0
+StartTime: 750
+KEYPOINTCOUNT: 3
+InterpolateMode: 0
+TimeSpan: 1800
+Position: 0.000000, 0.000000, -5.000000
+Color: -1
+Scale: 4.000000
+Direction: 0.000000, 1.000000, 0.000000, 0.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 102
+StartTime: 0.000000
+EndTime: 1.800000
+Pos: 0.000000, 0.000000, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: -1.745329
+Acc: 0.000000
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 1
+Color: -1
+TimeSpan: 1000.000000
+AlphaOnly: 1
+InterpolateMode: 0
+TimeSpan: 575
+Position: 0.000000, 0.000000, 5.000000
+Color: -1
+Scale: 4.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 100
+StartTime: 0.000000
+EndTime: 1.475000
+Dir: 1.000000, 0.000000, 0.000000
+Vel: -3.000000
+Acc: 9.000000
+InterpolateMode: 0
+TimeSpan: 1000
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -1000
+GFXELEMENTID: 200
+Name: Unnamed18
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 5
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+GfxPath: 场景\2012登陆界面\2012登陆界面_中间字出现子效果03.gfx
+OutColor: 0
+LoopFlag: 0
+PlaySpeed: 1.400000
+DummyUseGScale: 0
+StartTime: 1350
+KEYPOINTCOUNT: 3
+InterpolateMode: 0
+TimeSpan: 1200
+Position: 0.000000, 0.000000, -5.000000
+Color: -1
+Scale: 4.000000
+Direction: 0.000000, 1.000000, 0.000000, 0.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 2
+CtrlType: 102
+StartTime: 0.000000
+EndTime: -1.000000
+Pos: 0.000000, 0.000000, 0.000000
+Axis: 0.000000, 1.000000, 0.000000
+Vel: -2.617994
+Acc: 0.000000
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 1
+Color: -1
+TimeSpan: 1000.000000
+AlphaOnly: 1
+InterpolateMode: 0
+TimeSpan: 475
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+InterpolateMode: 0
+TimeSpan: 1125
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -800
+GFXELEMENTID: 210
+Name: Unnamed2
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 序列\水眩光_6x5-1.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 6
+TexCol: 5
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 4
+-3.856230 -0.819775 5.183254
+dwColor: ffffff
+-4.619280 0.720957 5.183254
+dwColor: ffffff
+-4.619282 2.883388 5.183254
+dwColor: ffffff
+-3.170423 3.916809 5.183254
+dwColor: ffffff
+-1.538000 -1.597391 5.183254
+dwColor: ffffff
+-1.538000 0.720958 5.183254
+dwColor: ffffffff
+-1.538001 2.883388 5.183254
+dwColor: ffffffff
+-1.538001 4.248062 5.183254
+dwColor: ffffff
+1.543284 -1.597392 5.183254
+dwColor: ffffff
+1.543284 0.720958 5.183254
+dwColor: ffffffff
+1.543284 2.883388 5.183254
+dwColor: ffffffff
+1.543284 4.248059 5.183254
+dwColor: ffffff
+3.344719 -0.570748 5.183254
+dwColor: ffffff
+3.264718 1.302293 5.183254
+dwColor: ffffff
+4.901148 2.883388 5.183254
+dwColor: ffffff
+4.624566 5.016617 5.183254
+dwColor: ffffff
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 2750
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 875
+Position: 0.000000, 0.000000, 0.000000
+Color: -1762628578
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 1
+Color: -1
+TimeSpan: 600.000000
+AlphaOnly: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -400
+GFXELEMENTID: 210
+Name: Unnamed12
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 序列\水眩光_6x5-1.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 6
+TexCol: 5
+TexInterval: 70
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 1
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 4
+-5.796926 -1.171359 5.183252
+dwColor: ffffff
+-6.944669 0.325227 5.183252
+dwColor: ffffff
+-6.944672 2.425699 5.183252
+dwColor: ffffff
+-4.765367 3.429508 5.183252
+dwColor: ffffff
+-2.309954 -1.926694 5.183252
+dwColor: ffffff
+-2.309954 0.325228 5.183252
+dwColor: ffffffff
+-2.309955 2.425699 5.183252
+dwColor: ffffffff
+-2.309955 4.236376 5.183252
+dwColor: ffffff
+2.324767 -1.926695 5.183252
+dwColor: ffffff
+2.324767 0.325228 5.183252
+dwColor: ffffffff
+2.324767 2.425699 5.183252
+dwColor: ffffffff
+2.324767 4.577478 5.183252
+dwColor: ffffff
+5.034400 -0.929467 5.183252
+dwColor: ffffff
+4.914066 0.889906 5.183252
+dwColor: ffffff
+7.375506 2.425699 5.183252
+dwColor: ffffff
+6.959485 4.497805 5.183252
+dwColor: ffffff
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 2750
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 1125
+Position: 0.000000, 0.000000, 0.000000
+Color: 2029022238
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 1
+Color: -1
+TimeSpan: 400.000000
+AlphaOnly: 1
+InterpolateMode: 0
+TimeSpan: 1000
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -400
+GFXELEMENTID: 210
+Name: Unnamed13
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 序列\水眩光_6x5-1.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 6
+TexCol: 5
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 1
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+wNumber: 4
+hNumber: 4
+-3.856230 -0.916446 5.183254
+dwColor: ffffff
+-4.619280 0.624286 5.183254
+dwColor: ffffff
+-4.619282 2.786717 5.183254
+dwColor: ffffff
+-3.170423 3.820138 5.183254
+dwColor: ffffff
+-1.538000 -1.694062 5.183254
+dwColor: ffffff
+-1.538000 0.624287 5.183254
+dwColor: ffffffff
+-1.538001 2.786717 5.183254
+dwColor: ffffffff
+-1.538001 4.151391 5.183254
+dwColor: ffffff
+1.543284 -1.694063 5.183254
+dwColor: ffffff
+1.543284 0.624287 5.183254
+dwColor: ffffffff
+1.543284 2.786717 5.183254
+dwColor: ffffffff
+1.543284 4.151388 5.183254
+dwColor: ffffff
+3.344719 -0.667419 5.183254
+dwColor: ffffff
+3.264718 1.205622 5.183254
+dwColor: ffffff
+4.901148 2.786717 5.183254
+dwColor: ffffff
+4.624566 4.919946 5.183254
+dwColor: ffffff
+fGridSize: 0.500000
+fZOffset: 0.000000
+keyNumber: 0
+AffByScl: 0
+RotFromView: 0
+fOffsetHeight: 0.100000
+StartTime: 2750
+KEYPOINTCOUNT: 2
+InterpolateMode: 0
+TimeSpan: 975
+Position: 0.000000, 0.000000, 0.000000
+Color: 33554431
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 108
+StartTime: 0.000000
+EndTime: -1.000000
+Color: 16777215
+Count: 1
+Color: 100663295
+TimeSpan: 600.000000
+AlphaOnly: 1
+InterpolateMode: 0
+TimeSpan: 1000
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 105
+StartTime: 0.000000
+EndTime: -1.000000
+ColorDelta: 0, 0, 0, -400
+GFXELEMENTID: 200
+Name: Unnamed4
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+GfxPath: 场景\2012登陆界面\2012登陆界面_中间字出现子效果04.gfx
+OutColor: 0
+LoopFlag: 0
+PlaySpeed: 1.000000
+DummyUseGScale: 0
+StartTime: 2750
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 2000
+Position: -1.195204, 1.516568, 5.066791
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.707107, 0.000000, 0.707107
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 200
+Name: Unnamed5
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+GfxPath: 场景\2012登陆界面\2012登陆界面_中间字出现子效果04.gfx
+OutColor: 0
+LoopFlag: 0
+PlaySpeed: 1.000000
+DummyUseGScale: 0
+StartTime: 2800
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 2000
+Position: 1.149147, 2.924275, 5.066791
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.707107, 0.000000, 0.707107
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 200
+Name: Unnamed6
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 1
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+PSFileVersion: 1
+ShaderFile: 
+ShaderTex: 
+PSConstCount: 0
+CanDoFadeOut: 1
+GfxPath: 场景\2012登陆界面\2012登陆界面_中间字出现子效果04.gfx
+OutColor: 0
+LoopFlag: 0
+PlaySpeed: 1.000000
+DummyUseGScale: 0
+StartTime: 3150
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 2000
+Position: 0.016489, -0.261318, 5.066791
+Color: -1
+Scale: 0.900000
+Direction: 0.000000, 0.707107, 0.000000, 0.707107
+Rad_2D: 0.000000
+CtrlMethodCount: 0
