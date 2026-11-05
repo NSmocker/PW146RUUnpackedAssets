@@ -1,0 +1,486 @@
+MOXTVersion: 90
+IsAngelica3: 0
+DedaultScale: 1.000000
+PlaySpeed: 1.000000
+DefaultAlpha: 1.000000
+Raytrace: 0
+FaceToViewer: 0
+FadeByDist: 0
+FadeStart: 0.000000
+FadeEnd: 0.000000
+Vec: -0.081083, -0.252468, -0.536739
+Vec: 0.081083, 1.575764, 0.326953
+UseAABB: 1
+AccurateAABB: 0
+ShakeCam: 0
+ShakeDamp: 0
+NoChangeDir: 0
+2DRender: 0
+2DBackLayer: 0
+PhysExist: 0
+GFXELEMENTCOUNT: 7
+GFXELEMENTID: 152
+Name: Unnamed1
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 500
+TexFile: 闪电\lightning009.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.250000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 30
+LightNum: 1
+WaveLen: 50.000000
+Interval: 100
+Width: 0.005000
+Width: 0.005000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.005000
+Alpha: 1.000000
+Amplitude: 0.020000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 0
+renderside: 0
+istaildisappear: 1
+vertslife: 1000
+tailfadeout: 0
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 250
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 16
+Pos: 0.000000, 0.992537, -0.266619
+Pos: 0.000000, 1.010082, -0.297155
+Pos: 0.000000, 0.993820, -0.309328
+Pos: 0.000000, 0.993759, -0.323328
+Pos: 0.000000, 1.021356, -0.331706
+Pos: 0.000000, 1.032293, -0.322507
+Pos: 0.000000, 1.056927, -0.323614
+Pos: 0.000000, 1.064116, -0.316359
+Pos: 0.000000, 1.088643, -0.309564
+Pos: 0.000000, 1.096328, -0.293464
+Pos: 0.000000, 1.107491, -0.281446
+Pos: 0.000000, 1.090795, -0.239996
+Pos: 0.000000, 1.072706, -0.243046
+Pos: 0.000000, 1.060531, -0.273763
+Pos: 0.000000, 1.033591, -0.278378
+Pos: 0.000000, 1.007535, -0.257222
+GFXELEMENTID: 152
+Name: Unnamed2
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: -1
+RepeatDelay: 600
+TexFile: 闪电\闪电红色.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+BufLen: 256
+Amplitude: 2.000000
+WaveLen: 1
+Persistence: 0.300000
+OctaveNum: 5
+StartPos: 0.000000, 0.000000, 0.000000
+EndPos: 0.000000, 0.000000, 0.000000
+Segs: 35
+LightNum: 1
+WaveLen: 50.000000
+Interval: 100
+Width: 0.003000
+Width: 0.002000
+Alpha: 1.000000
+Alpha: 1.000000
+Width: 0.002000
+Alpha: 1.000000
+Amplitude: 0.030000
+Pos1Enable: 0
+Pos2Enable: 0
+UseNormal: 0
+Normal: 0.000000, 0.000000, 0.000000
+Filter: 1
+isappend: 0
+renderside: 0
+istaildisappear: 1
+vertslife: 1000
+tailfadeout: 1
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: 250
+Position: 0.000000, 0.000000, 0.000000
+Color: -1
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 1
+CtrlType: 110
+StartTime: 0.000000
+EndTime: -1.000000
+CalcDir: 0
+Count: 16
+Pos: 0.000000, 0.972018, -0.266619
+Pos: 0.000000, 0.994080, -0.297155
+Pos: 0.000000, 0.977809, -0.309328
+Pos: 0.000000, 0.993759, -0.315875
+Pos: 0.000000, 1.021356, -0.331706
+Pos: 0.000000, 1.032293, -0.312512
+Pos: 0.000000, 1.056927, -0.323614
+Pos: 0.000000, 1.064116, -0.316359
+Pos: 0.000000, 1.088643, -0.309564
+Pos: 0.000000, 1.081983, -0.293464
+Pos: 0.000000, 1.080140, -0.281446
+Pos: 0.000000, 1.090795, -0.239996
+Pos: 0.000000, 1.072706, -0.243046
+Pos: 0.000000, 1.060531, -0.269760
+Pos: 0.000000, 1.033591, -0.256372
+Pos: 0.000000, 0.985492, -0.237223
+GFXELEMENTID: 210
+Name: Unnamed63
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\humianbowen.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: 1.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+wNumber: 3
+hNumber: 3
+-0.002096 0.945144 -0.251947
+dwColor: ffffff
+-0.013237 0.953768 -0.239919
+dwColor: ffffff
+-0.005508 0.957501 -0.226934
+dwColor: ffffff
+-0.001153 0.928353 -0.245338
+dwColor: ffffff
+-0.015243 0.934188 -0.233478
+dwColor: ffffffff
+-0.004598 0.942238 -0.220072
+dwColor: ffffff
+-0.000472 0.912421 -0.239976
+dwColor: ffffff
+-0.014076 0.917888 -0.224766
+dwColor: ffffff
+-0.005113 0.929193 -0.212344
+dwColor: ffffff
+fGridSize: 0.100000
+fZOffset: 0.000000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -27876
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed78
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\波纹流动橙色_td.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: 1.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+wNumber: 3
+hNumber: 3
+-0.002096 0.945144 -0.251947
+dwColor: ffffff
+-0.013237 0.953768 -0.239919
+dwColor: ffffff
+-0.005508 0.957501 -0.226934
+dwColor: ffffff
+-0.001153 0.928353 -0.245338
+dwColor: ffffff
+-0.015243 0.934188 -0.233478
+dwColor: ffffffff
+-0.004598 0.942238 -0.220072
+dwColor: ffffff
+-0.000472 0.912421 -0.239976
+dwColor: ffffff
+-0.014076 0.917888 -0.224766
+dwColor: ffffff
+-0.005113 0.929193 -0.212344
+dwColor: ffffff
+fGridSize: 0.100000
+fZOffset: 0.000000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -27876
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed79
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\humianbowen.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: 1.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+wNumber: 3
+hNumber: 3
+0.002096 0.945144 -0.251947
+dwColor: ffffff
+0.013237 0.953768 -0.239919
+dwColor: ffffff
+0.005508 0.957501 -0.226934
+dwColor: ffffff
+0.001153 0.928353 -0.245338
+dwColor: ffffff
+0.015243 0.934188 -0.233478
+dwColor: ffffffff
+0.004598 0.942238 -0.220072
+dwColor: ffffff
+0.000472 0.912421 -0.239976
+dwColor: ffffff
+0.014076 0.917888 -0.224766
+dwColor: ffffff
+0.005113 0.929193 -0.212344
+dwColor: ffffff
+fGridSize: 0.100000
+fZOffset: 0.000000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -27876
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 210
+Name: Unnamed80
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 纹理\波纹流动橙色_td.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 1
+TexSpeed: 0.000000
+TexSpeed: 1.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+wNumber: 3
+hNumber: 3
+0.002096 0.945144 -0.251947
+dwColor: ffffff
+0.013237 0.953768 -0.239919
+dwColor: ffffff
+0.005508 0.957501 -0.226934
+dwColor: ffffff
+0.001153 0.928353 -0.245338
+dwColor: ffffff
+0.015243 0.934188 -0.233478
+dwColor: ffffffff
+0.004598 0.942238 -0.220072
+dwColor: ffffff
+0.000472 0.912421 -0.239976
+dwColor: ffffff
+0.014076 0.917888 -0.224766
+dwColor: ffffff
+0.005113 0.929193 -0.212344
+dwColor: ffffff
+fGridSize: 0.100000
+fZOffset: 0.000000
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.000000, 0.000000
+Color: -27876
+Scale: 1.000000
+Direction: 0.000000, 0.000000, 0.000000, 1.000000
+Rad_2D: 0.000000
+CtrlMethodCount: 0
+GFXELEMENTID: 100
+Name: Unnamed3
+SrcBlend: 5
+DestBlend: 2
+RepeatCount: 1
+RepeatDelay: 0
+TexFile: 粒子\SmallGlowOrange副本.dds
+BindEle: 
+ZEnable: 1
+MatchGrnd: 0
+GroundHeight: 0
+TexRow: 1
+TexCol: 1
+TexInterval: 50
+Priority: 2
+IsDummy: 0
+DummyEle: 
+Warp: 0
+TileMode: 0
+TexSpeed: 0.000000
+TexSpeed: 0.000000
+UReverse: 0
+VReverse: 0
+UVExchg: 0
+RenderLayer: 0
+NoDownSample: 0
+ResetLoopEnd: 1
+TexAnimMaxTime: 0
+Width: 0.075000
+Height: 1.000000
+RotFromView: 1
+GrndNormOnly: 0
+NoScale: 0
+NoScale: 0
+OrgPt: 0.500000
+OrgPt: 0.500000
+ZOffset: 0.000000
+MatchSurface: 0
+SurfaceUseParentDir: 0
+MaxExtent: 1.500000
+YawEffect: 0
+StartTime: 0
+KEYPOINTCOUNT: 1
+InterpolateMode: 0
+TimeSpan: -1
+Position: 0.000000, 0.661648, -0.104893
+Color: -5060
+Scale: 1.000000
+Direction: 0.538755, -0.006322, 0.003023, 0.842434
+Rad_2D: 0.000000
+CtrlMethodCount: 0
