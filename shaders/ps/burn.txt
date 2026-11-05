@@ -1,0 +1,27 @@
+;  burn pixel shader
+
+; t0, diffuse map
+; t1, mask map
+; c0, burn threshold
+; c1, edge weight
+; c2, edge inside color
+
+ps.1.4
+
+def c6, 1, 0, 0, 1
+
+texld r0, t0
+texld r1, t0
+
+mul r0, r0, v0
+
+sub r2.r, c0.r, r1.r        ; set edge
+add r2.g, r2.r, c1.r        ; set alpha edge
+sub_sat r2.b, c1.r, r2.g    ; set alpha value
+
+mov_x8 r3.a, r2.b
+mad r3.rgb, r3.a, c2, c6    ; set color value
+
+cmp r0, r2.g, r3, r0
+cmp r0.a, r2.r, c6.b, r0.a
+

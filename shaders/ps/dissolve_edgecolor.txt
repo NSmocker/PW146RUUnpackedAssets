@@ -1,0 +1,32 @@
+;  dissolve pixel shader
+
+; t0, diffuse map
+; t1, mask map
+; c0, dissolve threshold
+; c1, edge weight
+; c2, edge color
+
+ps.1.4
+
+def c6, 0, 0, 0, 1
+
+texld r0, t0
+texld r1, t0
+
+mul r0, r0, v0
+
+sub r2.r, c0.r, r1.r        ; set edge
+add r2.g, r2.r, c1.r        ; set color edge
+sub_sat r2.b, c1.r, r2.g    ; set alpha value
+
+; Normal color
+; mov r3.rgb, c2              ; set color value
+; mov r3.a, c6.a
+
+; Alpha color
+mov_x8 r3.a, r2.b           ; set alpha value
+mad r3.rgb, r3.a, c2, c2    ; set color value
+
+cmp r0, r2.g, r3, r0
+cmp r0.a, r2.r, c6.r, r0.a
+

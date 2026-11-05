@@ -1,0 +1,41 @@
+;  expensive water pixel shader used by A3DTerrainWater. 
+
+; t0, bump map, not used
+; t1, normal map for water surface
+; t2, reflect map
+; t3, reflect vector in world space, packed to [0.0, 1.0]
+; t4, refract map
+
+ps.1.4
+
+def c1, 0.08, 0.04, 0.0, 0.7
+def c2, 0.0, 0.0, 0.0, 0.9
+def c3, 0.7, 0.7, 0.7, 1.0
+
+texld	r1, t1
+texcrd	r2.xy, t2_dw.xyw
+texcrd	r3.xyz, t3.xyz
+
+mov r0.r, r1.r
+mov r0.g, r1.b
+mov r4.rg, r2
+
+mad r2.rg, r0_bx2, c1.x, r2	// perturb coords by the normal
+mad r4.rg, r0_bx2, c1.y, r4
+mov r2.b, c3.a
+mov r4.b, c3.a
+
+phase
+
+texld r2, r2
+texld r4, r4
+
+// calculate fresnel effects : R0 + (1-R0) (1-cos(q))^5
+dp3_sat r1.rgba, r3_bx2, r1_bx2
+mul r0.a, 1-r1.a, 1-r1.a			// squared
+mul r0.a, r0.a, r0.a				// quartic
+mul r0.rgb, r2, c3				// reflect color
++mul_sat r0.a, r0.a, 1-r1.a			// quintic
+
+lrp r0.rgb, r0.a, r0, r4
++mov r0.a, c3.a
